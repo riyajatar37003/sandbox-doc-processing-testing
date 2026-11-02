@@ -39,6 +39,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import threading
 import time
 import uuid
@@ -333,6 +334,13 @@ class ChatKitClient:
             att_id = attachment_ref.get("id") or attachment_ref.get("attachment_id") or attachment_ref.get("file_id")
             if not att_id:
                 raise RuntimeError(f"No download_url or id in attachment reference: {attachment_ref}")
+            user, pw = os.environ.get("GLIDE_API_USERNAME"), os.environ.get("GLIDE_API_PASSWORD")
+            if user and pw:
+                # Generated files live on the instance, not in the local stack: pull via the Attachment API.
+                inst = self.session.get("instanceName", "")
+                r = self.client.get(f"https://{inst}.service-now.com/api/now/attachment/{att_id}/file", auth=(user, pw))
+                r.raise_for_status()
+                return r.content
             url = f"{self.base}/api/chatkit/download?id={att_id}"
         r = self.client.get(url, headers=self._headers())
         r.raise_for_status()
@@ -378,6 +386,8 @@ def process_file(
             try:
                 attachment = client.upload(conversation_id, source_file)
                 attachments = [attachment]
+                for extra in turn.get("attach_files", []):
+                    attachments.append(client.upload(conversation_id, Path(extra)))
             except Exception as e:  # noqa: BLE001
                 log(f"  FAILED to upload source file: {type(e).__name__}: {e}", log_file)
                 ok = False

@@ -1,20 +1,29 @@
 {
-  "description": "Ordered list of turns sent to the agent for each source file. All turns run on the SAME thread, in array order. Add/remove/reorder entries here to change the flow — no code changes needed. The script does not hardcode a turn count.",
+  "description": "Ordered list of turns sent to the agent for each source file. All turns run on the SAME thread, in array order. Add/remove/reorder entries here to change the flow — no code changes needed. The script does not hardcode a turn count. This set exercises generate-word-document: a first build from the attached content, then two revisions on the same thread (contents page + running header, then table captions moved below). Every turn must come back with a .docx attachment; save_as keeps each one as a separate file so the three can be compared.",
   "turns": [
     {
-      "id": "extract",
-      "label": "Key point extraction",
-      "utterance": "Extract the important key points, concepts, and details from the attached file, including all table info, figure info, and chart info (with their exact values). Summarize in your own words -- do not just copy sentences or headers verbatim from the file. Ignore anything that is pipeline/extraction metadata about the file itself (e.g. a '# Source Package:' header line, a page/chart-count note, or '## Page N' markers) -- that is not real content and must not appear in your extraction.",
+      "id": "generate_docx",
+      "label": "Word document from the attached content",
+      "utterance": "Create a Word document from the attached file. Use only this content: keep its headings and their order, don't add, expand, rewrite or summarise anything, and don't invent any figures or data. Render each markdown table as a real Word table with its own caption, and put page numbers in the footer as \"Page X of Y\". Ignore anything that is pipeline/extraction metadata about the file itself (a \"# Source Package:\" header line, a page/chart-count note, or \"## Page N\" markers) -- that is not real content and must not appear in the document. Tell me the page count of what you produced.",
       "attach_source_file": true,
-      "expect_file_attachment": false
+      "expect_file_attachment": true,
+      "save_as": "docx"
     },
     {
-      "id": "generate_pdf",
-      "label": "PDF generation",
-      "utterance": "Generate a PDF from the key points you just extracted. Give every page its own headline derived from the actual topic on that page -- never a source filename, a page number, or a page/chart-count note.",
+      "id": "add_contents",
+      "label": "Add a contents page and a running header",
+      "utterance": "Add a contents page at the front of that document, with the page number for each section, and put the document title in the header on every page. Keep everything else exactly as it is.",
       "attach_source_file": false,
       "expect_file_attachment": true,
-      "save_as": "pdf"
+      "save_as": "contents.docx"
+    },
+    {
+      "id": "captions_below",
+      "label": "Move the table captions below their tables",
+      "utterance": "Put the caption underneath each table instead of above it, and make the table header rows bold. Don't change anything else.",
+      "attach_source_file": false,
+      "expect_file_attachment": true,
+      "save_as": "captions-below.docx"
     }
   ]
 }

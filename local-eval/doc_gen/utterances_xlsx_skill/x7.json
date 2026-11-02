@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x7",
+   "utterance": "Create an Excel file (.xlsx) with a bar chart of headcount by department. Use the 8 departments in the attached headcount_by_department.csv.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

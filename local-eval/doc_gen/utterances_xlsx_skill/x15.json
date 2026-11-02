@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x15",
+   "utterance": "Create an Excel file (.xlsx) with a chart made from the numbers in the attached CSV.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

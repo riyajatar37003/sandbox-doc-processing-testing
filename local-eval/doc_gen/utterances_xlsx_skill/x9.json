@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x9",
+   "utterance": "Create an Excel file (.xlsx) with a bar chart and a pie chart of the same revenue data on one sheet. Use the revenue data in the attached revenue_context.md.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

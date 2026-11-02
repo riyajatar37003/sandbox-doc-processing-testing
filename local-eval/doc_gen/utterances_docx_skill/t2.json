@@ -1,0 +1,21 @@
+{
+ "turns": [
+  {
+   "id": "generate_docx",
+   "label": "t2",
+   "utterance": "Create a Word document from the attached content_figs_10p.md. Use only this content. Place each attached image, chart and table where the content says \"[Insert \u2026]\", with the given captions; put solar_panel.png and wind_turbine.png side by side. Add page numbers in the footer as \"Page X of Y\".",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "docx",
+   "attach_files": [
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/test_attach/chart_production_by_source.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/test_attach/chart_cost_by_technology.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/test_attach/chart_capacity_additions.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/test_attach/solar_panel.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/test_attach/wind_turbine.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/test_attach/solar_farm.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/test_attach/table_renewables_comparison.csv"
+   ]
+  }
+ ]
+}

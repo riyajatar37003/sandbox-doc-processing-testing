@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x10",
+   "utterance": "Create an Excel file (.xlsx) with two sheets, one per region (EMEA and APAC), each with a table and a chart. Use the attached regional_sales.csv.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

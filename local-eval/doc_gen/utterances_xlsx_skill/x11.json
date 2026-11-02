@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x11",
+   "utterance": "Create an Excel file (.xlsx) with a table of leave policies and no chart. Use the policies in the attached leave_policies.md.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

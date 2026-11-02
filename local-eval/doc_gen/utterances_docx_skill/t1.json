@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_docx",
+   "label": "t1",
+   "utterance": "Create a Word document from the attached content_text_10p.md. Use only this content, keep its headings and order, and add page numbers in the footer as \"Page X of Y\".",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "docx"
+  }
+ ]
+}

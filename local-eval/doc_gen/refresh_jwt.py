@@ -9,9 +9,9 @@ import time
 
 import requests
 
-CERTS_DIR = os.path.expanduser("~/Library/CloudStorage/OneDrive-ServiceNow/offglide-services/agent-orchestrator-v2/va_agentic/configs/mosaic_certs_lab")
-COMPOSE_CWD = "/Users/riyaj.atar/Library/CloudStorage/OneDrive-ServiceNow/offglide-services/conversation-server"
-ENV_FILE = "/Users/riyaj.atar/Library/CloudStorage/OneDrive-ServiceNow/offglide-services/agent-orchestrator-v2/.env"
+CERTS_DIR = "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/va_agentic/configs/mosaic_certs_lab"
+COMPOSE_CWD = "/Users/riyaj.atar/Documents/offglide/conversation-server"
+ENV_FILE = "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/.env"
 CONTAINER_NAME = "conversation-server-agent-orchestrator-v2-1"
 
 

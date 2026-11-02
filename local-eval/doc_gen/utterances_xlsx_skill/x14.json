@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x14",
+   "utterance": "Create an Excel file (.xlsx) with a chart of 40 products by sales. Use the attached products_sales_40.csv.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

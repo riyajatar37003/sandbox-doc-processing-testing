@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x5",
+   "utterance": "Create an Excel file (.xlsx) comparing the top 6 cloud providers by market share and show it visually. Use the market share table in the attached cloud_context.md.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

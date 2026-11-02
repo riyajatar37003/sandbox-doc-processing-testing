@@ -1,0 +1,30 @@
+{
+ "turns": [
+  {
+   "id": "generate_docx",
+   "label": "t5",
+   "utterance": "Create a Word document from the attached content_large_figs_25p.md. Use only this content. Place each attached image, chart and table where the content says \"[Insert \u2026]\", with the given captions; put img_treatment_plant.png and img_reservoir.png side by side. Add page numbers in the footer as \"Page X of Y\". Tell me the page count.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "docx",
+   "attach_files": [
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_supply_by_region.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_loss_by_region.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_demand_by_sector.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_spending_stack.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_pipe_age_scatter.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_outage_hist.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_rainfall_heatmap.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/chart_capital_programme.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/img_treatment_plant.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/img_reservoir.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/img_pipeline.png",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/table_regions.csv",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/table_assets.csv",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/table_tariffs.csv",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/table_quality.csv",
+    "/Users/riyaj.atar/Documents/offglide/agent-orchestrator-v2/evals/test-docx-skill/mode_c_large/table_projects.csv"
+   ]
+  }
+ ]
+}

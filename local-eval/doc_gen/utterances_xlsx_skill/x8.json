@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x8",
+   "utterance": "Create an Excel file (.xlsx) with a chart comparing the revenue of Microsoft ($245B), ServiceNow ($13B) and Workday ($9B). The figures are in the attached wide_spread_revenue.md.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x6_inline",
+   "utterance": "Create an Excel file (.xlsx) reporting monthly ticket volume by category, with a chart. Data (Incident, Request, Change): Jan 520, 610, 140; Feb 480, 590, 150; Mar 560, 640, 170; Apr 600, 700, 160; May 580, 660, 180; Jun 620, 720, 190.",
+   "attach_source_file": false,
+   "expect_file_attachment": true,
+   "save_as": "xlsx"
+  }
+ ]
+}

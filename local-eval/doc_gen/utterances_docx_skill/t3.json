@@ -1,0 +1,12 @@
+{
+ "turns": [
+  {
+   "id": "generate_docx",
+   "label": "t3",
+   "utterance": "Create a Word document from the attached content_short.md. Use only this content.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "docx"
+  }
+ ]
+}

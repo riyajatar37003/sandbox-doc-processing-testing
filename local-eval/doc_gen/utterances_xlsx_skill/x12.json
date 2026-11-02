@@ -1,0 +1,15 @@
+{
+ "turns": [
+  {
+   "id": "generate_xlsx",
+   "label": "x12",
+   "utterance": "Create an Excel file (.xlsx) summarising the revenue figures in the attached revenue_context.md, with my logo (the attached company_logo.png) at the top.",
+   "attach_source_file": true,
+   "expect_file_attachment": true,
+   "save_as": "xlsx",
+   "attach_files": [
+    "/Users/riyaj.atar/Documents/offglide/sandbox-doc-processing-testing/local-eval/doc_gen/utterances_xlsx_skill/context/company_logo.png"
+   ]
+  }
+ ]
+}
