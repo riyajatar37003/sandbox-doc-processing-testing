@@ -54,9 +54,13 @@ from pathlib import Path
 
 import httpx
 
+from doc_features import features_from_path
+from metadata_dump import write_dump
 from trace_request import build_trace
 
 AGENT_OUTPUT_ROOT = Path(__file__).parent / "results" / "agent_output_runs"
+# Run folders live with the router pipeline that consumes them (labels, models).
+RUNS_DIR = Path(os.getenv("RUNS_DIR", str(Path(__file__).parent / "router" / "runs")))
 INVOICE_HEADER_FIELDS = [
     "supplier_invoice_number", "supplier", "supplier_tax_id", "invoice_date",
     "purchase_order", "supplier_bank_name", "account_number", "ach_routing_number",
@@ -85,6 +89,12 @@ DEBUG_DIR = HERE / "debug"
 
 AO_V2_CONTAINER = "conversation-server-agent-orchestrator-v2-1"
 CAPTURE_MARKER = "[SANDBOX_EVAL_CAPTURE]"
+GATE_EVENT_MARKER = "[GATE_DATASET]"
+# --direct: an empty file named <conversation_id> here makes AO-v2 run that one
+# conversation with the sandbox off (eval_capture.force_direct in AO-v2). The
+# folder is AO-v2's va_agentic/, which the local stack volume-mounts.
+AO_V2_VA_AGENTIC = Path(os.getenv("AO_V2_VA_AGENTIC", str(HERE.parents[2] / "agent-orchestrator-v2" / "va_agentic")))
+FORCE_DIRECT_DIR = AO_V2_VA_AGENTIC / ".eval_direct"
 
 MIME = {
     ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -624,6 +634,9 @@ def read_sandbox_runs(conversation_id: str, since_epoch: float) -> list[dict]:
             continue
         runs.append({
             "code": rec.get("code", ""),
+            "description": rec.get("description", ""),
+            "tool_call_id": rec.get("tool_call_id", ""),
+            "timed_out": rec.get("timed_out", False),
             "stdout": rec.get("stdout", ""),
             "stderr": rec.get("stderr", ""),
             "exit_code": rec.get("exit_code", ""),
@@ -655,6 +668,44 @@ def read_sandbox_runs(conversation_id: str, since_epoch: float) -> list[dict]:
     if truncated_count:
         print(f"  [warn] {truncated_count} sandbox output(s) truncated (>200KB cap)")
     return runs
+
+
+def read_gate_events(conversation_id: str, since_epoch: float) -> list[dict]:
+    """[GATE_DATASET] events AO-v2 logged for this conversation (dare/eval_capture.py):
+    load_attachment (query, access hint, ids), attachment_fetched (name, type, size,
+    buffered/streamed) and classifier_decision (the existing classifier's lane/intent,
+    only when its mode is shadow or enforce). Empty when capture is off."""
+    events = []
+    for line in _container_logs(since_epoch).splitlines():
+        if GATE_EVENT_MARKER not in line or conversation_id not in line:
+            continue
+        m = re.search(r"\{.*\}", line)
+        if not m:
+            continue
+        try:
+            rec = json.loads(m.group())
+        except json.JSONDecodeError:
+            continue
+        if rec.get("conversation_id") == conversation_id:
+            events.append(rec)
+    return events
+
+
+def file_features(file_paths: list, gate_events: list) -> list:
+    """Routing features per file (doc_features: the same code AO-v2 can run). The
+    mime type is the one AO-v2 itself saw for the file, when it was logged."""
+    seen = {e.get("name"): e.get("mimetype") or "" for e in gate_events if e.get("event") == "attachment_fetched"}
+    return [features_from_path(p, mime=seen.get(Path(p).name, "")) for p in file_paths]
+
+
+def _mark_direct(conversation_id: str, on: bool) -> None:
+    """--direct: set or clear AO-v2's per-conversation sandbox-off marker."""
+    marker = FORCE_DIRECT_DIR / conversation_id
+    if on:
+        FORCE_DIRECT_DIR.mkdir(parents=True, exist_ok=True)
+        marker.touch()
+    elif marker.exists():
+        marker.unlink()
 
 
 # --------------------------------------------------------------------------- #
@@ -891,6 +942,9 @@ def main() -> None:
     ap.add_argument("--rerun-zero", default="",
                     help="path to existing .jsonl — re-run cases with 0 sandbox runs or empty final answer, update in-place")
     ap.add_argument("--out", default=str(HERE / "eval_responses.xlsx"))
+    ap.add_argument("--direct", action="store_true",
+                    help="run each case on the direct path: sandbox off for that conversation only "
+                         "(needs SANDBOX_EVAL_CAPTURE on in AO-v2); results go to <...>_direct/")
     args = ap.parse_args()
 
     cases_path = Path(args.cases)
@@ -955,6 +1009,8 @@ def main() -> None:
                 provider_info = {"provider": "", "provider_type": ""}
                 skills_used: list[str] = []
                 qa_latency_s = None
+                conversation_id = ""
+                gate_events: list[dict] = []
                 t0 = time.time()
                 try:
                     missing = [str(p) for p in file_paths if not p.exists()]
@@ -963,6 +1019,8 @@ def main() -> None:
                     conversation_id = session["conversationId"] if args.reuse_conversation else _retry_transient(
                         client.create_thread, args.retries, 2.0, "create_thread", client=client)
                     print(f"  [{cid}] conversation: {conversation_id}")
+                    if args.direct:
+                        _mark_direct(conversation_id, True)
                     attachments = [client.upload(conversation_id, p) for p in file_paths]
                     print(f"  [{cid}] uploaded {len(attachments)} attachment(s) ({file_size}): {[a.get('id') for a in attachments]}")
                     qa_t0 = time.time()
@@ -971,6 +1029,7 @@ def main() -> None:
                     )
                     qa_latency_s = round(time.time() - qa_t0, 1)
                     runs = read_sandbox_runs(conversation_id, t0)
+                    gate_events = read_gate_events(conversation_id, t0)
                     provider_info = read_provider(conversation_id, t0)
                     skills_used = read_skills(conversation_id, t0)
                     write_trace(conversation_id, t0, DEBUG_DIR / f"{cid}_rerun.trace")
@@ -985,6 +1044,8 @@ def main() -> None:
                 except Exception as e:  # noqa: BLE001
                     err = f"{type(e).__name__}: {e}"
                     print(f"  [{cid}] ERROR: {err}")
+                if args.direct and conversation_id:
+                    _mark_direct(conversation_id, False)
                 elapsed_s = round(time.time() - t0, 1)
                 print(f"  [{cid}] elapsed: {elapsed_s}s")
                 all_pass = bool(runs) and all(str(r["exit_code"]) == "0" for r in runs)
@@ -998,8 +1059,12 @@ def main() -> None:
                     "skills_used": skills_used,
                     "num_runs": len(runs), "all_runs_passed": all_pass, "error": err,
                     "elapsed_s": elapsed_s, "qa_latency_s": qa_latency_s,
+                    "conversation_id": conversation_id, "path": "direct" if args.direct else "sandbox",
+                    "file_meta": file_features(file_paths, gate_events),
+                    "gate_events": gate_events,
                     "runs": [
-                        {"run_index": ri, "code": r["code"], "stdout": r["stdout"], "stderr": r["stderr"],
+                        {"run_index": ri, "code": r["code"], "description": r.get("description", ""),
+                         "timed_out": r.get("timed_out", False), "stdout": r["stdout"], "stderr": r["stderr"],
                          "exit_code": r["exit_code"], "duration_ms": r["duration_ms"],
                          "truncated": r.get("truncated", False), "output_bytes": r.get("output_bytes", 0),
                          "output_pct": r.get("output_pct", ""),
@@ -1031,6 +1096,7 @@ def main() -> None:
             # XLSX name: strip the .jsonl suffix (file is something.xlsx.jsonl)
             xlsx_path = jsonl_file.with_suffix("") if str(jsonl_file).endswith(".xlsx.jsonl") else jsonl_file.with_suffix(".xlsx")
             write_xlsx(xlsx_path, _records_to_sheets(list(records_by_id_rerun.values())))
+            write_dump(jsonl_file.parent / "metadata_dump.json", list(records_by_id_rerun.values()))
             rerun_elapsed = round(time.time() - rerun_t0, 1)
             still_zero = sum(1 for cid in zero_ids if records_by_id_rerun.get(cid, {}).get("num_runs", 0) == 0)
             print(f"  {len(rerun_cases)} re-run, {still_zero} still zero | total time: {rerun_elapsed}s -> {jsonl_file.name}")
@@ -1115,7 +1181,8 @@ def main() -> None:
         run_suffix = f"_run{run_num}" if args.runs > 1 else ""
         ts = time.strftime("%Y%m%d_%H%M%S")
         if args.out == str(HERE / "eval_responses.xlsx"):
-            run_dir = PROJECT_ROOT / "results" / run_label / skills_label / f"{ts}{run_suffix}"
+            path_label = f"{skills_label}_direct" if args.direct else skills_label
+            run_dir = RUNS_DIR / run_label / path_label / f"{ts}{run_suffix}"
             run_dir.mkdir(parents=True, exist_ok=True)
             out_path = run_dir / "responses.xlsx"
         else:
@@ -1215,6 +1282,8 @@ def main() -> None:
             provider_info = {"provider": "", "provider_type": ""}
             skills_used: list[str] = []
             qa_latency_s = None
+            conversation_id = ""
+            gate_events: list[dict] = []
             t0 = time.time()
             try:
                 missing = [str(p) for p in file_paths if not p.exists()]
@@ -1228,6 +1297,8 @@ def main() -> None:
                     conversation_id = _retry_transient(
                         client.create_thread, args.retries, 2.0, "create_thread", client=client)
                 print(f"  [{cid}] conversation: {conversation_id}")
+                if args.direct:
+                    _mark_direct(conversation_id, True)
                 attachments = [client.upload(conversation_id, p) for p in file_paths]
                 print(f"  [{cid}] uploaded {len(attachments)} attachment(s) ({file_size}): {[a.get('id') for a in attachments]}")
                 qa_t0 = time.time()
@@ -1236,6 +1307,7 @@ def main() -> None:
                 )
                 qa_latency_s = round(time.time() - qa_t0, 1)
                 runs = read_sandbox_runs(conversation_id, t0)
+                gate_events = read_gate_events(conversation_id, t0)
                 provider_info = read_provider(conversation_id, t0)
                 skills_used = read_skills(conversation_id, t0)
                 write_trace(conversation_id, t0, DEBUG_DIR / f"{cid}{run_suffix}.trace")
@@ -1250,6 +1322,8 @@ def main() -> None:
             except Exception as e:  # noqa: BLE001
                 err = f"{type(e).__name__}: {e}"
                 print(f"  [{cid}] ERROR: {err}")
+            if args.direct and conversation_id:
+                _mark_direct(conversation_id, False)
 
             elapsed_s = round(time.time() - t0, 1)
             print(f"  [{cid}] elapsed: {elapsed_s}s")
@@ -1264,8 +1338,12 @@ def main() -> None:
                 "skills_used": skills_used,
                 "num_runs": len(runs), "all_runs_passed": all_pass, "error": err,
                 "elapsed_s": elapsed_s, "qa_latency_s": qa_latency_s, "run_number": run_num,
+                "conversation_id": conversation_id, "path": "direct" if args.direct else "sandbox",
+                "file_meta": file_features(file_paths, gate_events),
+                "gate_events": gate_events,
                 "runs": [
-                    {"run_index": ri, "code": r["code"], "stdout": r["stdout"], "stderr": r["stderr"],
+                    {"run_index": ri, "code": r["code"], "description": r.get("description", ""),
+                         "timed_out": r.get("timed_out", False), "stdout": r["stdout"], "stderr": r["stderr"],
                      "exit_code": r["exit_code"], "duration_ms": r["duration_ms"],
                      "truncated": r.get("truncated", False), "output_bytes": r.get("output_bytes", 0),
                      "output_pct": r.get("output_pct", ""),
@@ -1278,6 +1356,7 @@ def main() -> None:
                     f.write(json.dumps(record, ensure_ascii=False) + "\n")
                 records_by_id[cid] = record
                 write_xlsx(out_path, _records_to_sheets(list(records_by_id.values())))
+                write_dump(out_path.parent / "metadata_dump.json", list(records_by_id.values()))
             write_invoice_agent_output(cid, final_answer, agent_run_dir)
             write_classification_output(cid, final_answer, agent_run_dir)
             return record
@@ -1286,7 +1365,7 @@ def main() -> None:
             """Retry cases that got 0 sandbox runs or 0-char final_answer.
             Image cases go through vision, not sandbox — zero sandbox runs is
             expected, so only retry on zero-char final_answer for that category."""
-            if cat == "image":
+            if cat == "image" or args.direct:  # direct runs have 0 sandbox runs by design
                 zero_ids = [
                     cid for cid, r in records_by_id.items()
                     if r["category"] == cat and not r.get("final_answer")

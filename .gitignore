@@ -31,6 +31,7 @@ Thumbs.db
 
 # Eval dataset (large binary files, fetched separately -- not committed)
 qna_eval/dataset/
+local-eval/doc_qna/dataset/pdfbench/
 
 # Results and outputs (keep folder structure via .gitkeep, ignore data)
 qna_eval/results/*
@@ -52,3 +53,12 @@ local-eval/doc_qna/session.json
 local-eval/doc_qna/session.json.bak
 local-eval/doc_gen/session.json
 local-eval/doc_gen/session.json.bak
+
+# Env file variants with secrets (.env.instance.<instance>)
+.env.instance*
+
+# Trained router checkpoints (hundreds of MB, over GitHub's 100 MB file limit)
+local-eval/doc_qna/router/checkpoints/
+
+# MCP server run output (answers, traces)
+mcp-server-doc-process/output/

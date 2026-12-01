@@ -1,0 +1,137 @@
+Subject: Request: help sourcing large scanned documents for sandbox document-processing benchmarking
+
+
+Hi ,
+
+THE ASK: we need help sourcing a set of well distributed, scanned, real-world
+enterprise documents so we can benchmark what our sandbox document processing
+can and cannot handle. Neither our current evaluation set nor the available
+public benchmarks can answer that question for the use cases now coming in.
+
+
+WHERE WE STAND TODAY
+--------------------
+
+Our document evaluation set covers PDF, Office, and mixed-format documents
+- 34 files and 107 test cases. It is where our current quality numbers come from.
+
+The gaps are specific and measurable:
+
+    +-------------------------------------+------------------------------------------+
+    | Dimension                           | Current state                            |
+    +-------------------------------------+------------------------------------------+
+    | Files above 100 MB                  | 0  (largest is 61.6 MB)                  |
+    | Scanned documents                   | 0  - every document is digitally         |
+    |                                     |    generated                             |
+    | Multi-document test cases           | 0  - all 107 cases query a single file   |
+    +-------------------------------------+------------------------------------------+
+
+
+WHAT CHANGED
+------------
+
+Recent use cases [invoice team / intelligent approval] involve scanned/large
+PDFs approaching or exceeding 100 MB. Because every large document we hold is a
+clean digital export, we cannot currently answer with evidence:
+
+  - whether extraction quality holds up on scanned pages at length, or degrades
+    part-way through
+  - where processing time, memory, and timeout limits sit, and what
+    infrastructure sizing the sandbox needs
+  - how the pipeline behaves on real scan artifacts - skew, noise, handwriting,
+    stamps, signatures, mixed orientation, photocopied generations
+  - how retrieval behaves across a set of documents, which no current case
+    exercises
+  - which failures are quality gaps versus infrastructure limits - an important
+    distinction, because the two have very different fixes
+
+
+WHY THE PUBLIC BENCHMARKS DON'T CLOSE THE GAP
+---------------------------------------------
+
+We surveyed the major open document-QA benchmarks and profiled them rather than
+assuming: MP-DocVQA, DUDE, SlideVQA, TAT-DQA, DocBench, MMLongBench-Doc,
+FinanceBench, RealDoc-Bench, UniDoc-Bench, ViDoRe-V3, OHR-Bench and others
+- 6,387 PDFs and ~34,000 questions measured page by page. We have not run
+evaluations on them; the survey was to see whether they could substitute for
+enterprise data. They cannot, for three concrete reasons:
+
+  1. The documents are small. Median size 0.54 MB, 90th percentile 3.5 MB.
+     Only 10 of 6,387 documents exceed 50 MB; only 3 exceed 100 MB.
+
+  2. "Scanned" in these benchmarks largely isn't real scanning. The bulk of
+     scanned-labelled content comes from MP-DocVQA, DUDE and SlideVQA, which
+     ship page images rather than PDFs - the documents are reconstructed from
+     images, so they carry none of the skew, noise, stamps, handwriting or
+     photocopy degradation that real scanned enterprise documents have.
+
+  3. Long AND scanned barely exists. Across all 6,387 documents, only 20 are
+     both scanned and long-form, just 4 of those exceed 50 MB, and exactly 1 is
+     scanned and in the largest size tier. That intersection - large, scanned,
+     long - is precisely our incoming use case.
+
+Measured profile of the public corpora:
+
+    +----------------------------------------------+----------------------------+
+    | Measure (6,387 public PDFs)                  | Value                      |
+    +----------------------------------------------+----------------------------+
+    | Median document size                         | 0.54 MB                    |
+    | 90th percentile size                         | 3.5 MB                     |
+    | Documents over 50 MB                         | 10                         |
+    | Documents over 100 MB                        | 3                          |
+    | Scanned AND long-form                        | 20                         |
+    | Scanned AND long-form AND over 50 MB         | 4                          |
+    | Scanned AND largest size tier                | 1                          |
+    +----------------------------------------------+----------------------------+
+
+Document mix by type and length (public corpora, document counts):
+
+    +-----------+---------+----------+---------+-------+---------+
+    | Type      |   Small |   Medium |   Large |    XL |   Total |
+    +-----------+---------+----------+---------+-------+---------+
+    | Native    |   3,450 |      952 |     212 |    27 |   4,641 |
+    | Hybrid    |      10 |       53 |      24 |     8 |      95 |
+    | Scanned   |   1,148 |      483 |      19 |     1 |   1,651 |
+    +-----------+---------+----------+---------+-------+---------+
+     Small 1-10 pages | Medium 11-60 | Large 61-300 | XL 301+
+
+Content coverage is also a poor match: the corpora skew to Wikipedia pages,
+academic papers, and SEC filings, while enterprise-relevant domains are thin
+(in our balanced subset, 8 questions for software/IT and 23 for legal). They are
+usable as a smoke test. They are not a basis for a capability or sizing decision.
+
+
+WHAT WE'RE REQUESTING
+---------------------
+
+Help identifying and obtaining - through the appropriate data-handling and
+privacy approvals - a representative sample of large enterprise documents,
+ideally:
+
+  1. Genuinely scanned PDFs of roughly 50 MB and above, including some past
+     100 MB
+  2. Real scan quality rather than clean exports or image reconstructions - the
+     artifacts above are the point
+  3. Long-form scanned documents specifically, since that combination is
+     unobtainable publicly
+  4. Document types matching actual customer use cases, with the owning teams or
+     accounts as the likely source
+  5. Related document sets, so we can test cross-document retrieval
+  6. Any volumes customers or field teams have already shared that we may reuse
+     under existing agreements
+
+Properly redacted or anonymised samples work for our purposes; we do not need
+live customer data, and we are happy to work within whatever handling model
+Legal and Privacy prefer.
+
+
+WHY IT MATTERS NOW
+------------------
+
+Without this, any statement we make about sandbox document-processing capability
+at enterprise scale is an assumption rather than a measured result. With it, we
+can produce a clear benchmark of current capability, a prioritised list of
+processing gaps, and a concrete infrastructure sizing recommendation.
+
+Happy to collaborate.
+

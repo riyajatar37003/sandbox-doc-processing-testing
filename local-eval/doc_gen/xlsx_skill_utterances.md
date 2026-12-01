@@ -256,3 +256,42 @@ Create an Excel file (.xlsx) with a table of SLA compliance by team and no chart
 ```
 
 **Check:** No chart; real conditional format rules (not static fills); % format applied.
+
+## 4. Series-name tests (legend must show real names, not "Series1, Series2")
+
+### S1. Stacked columns, rows as series
+
+```
+Create an Excel file (.xlsx) with a stacked column chart of support tickets by priority for Q1–Q4. P1: 40, 35, 50, 45; P2: 120, 110, 140, 130; P3: 300, 280, 320, 310. Add a Total row under the table using SUM formulas.
+```
+
+**Check:** Legend reads P1, P2, P3 (not Series1–3); quarters on the X axis; Total row not plotted; legend below the chart, clear of the axis.
+
+### S2. Clustered columns, regions as rows
+
+```
+Create an Excel file (.xlsx) with a clustered column chart comparing quarterly sales (USD k) by region. North: 210, 240, 260, 280; South: 180, 175, 200, 220; West: 150, 190, 210, 230. Quarters are Q1–Q4.
+```
+
+**Check:** Legend reads North, South, West; three bars per quarter; one chart, not split into one per region.
+
+### S3. Several series as columns (same unit)
+
+```
+Create an Excel file (.xlsx) with a line chart of website visits per month for Jan–Jun, one line per channel: Organic 1200, 1350, 1400, 1520, 1610, 1700; Paid 800, 820, 900, 950, 1010, 1080; Referral 300, 320, 310, 360, 390, 410.
+```
+
+**Check:** Legend reads Organic, Paid, Referral; three straight (not curved) lines on one axis; legend at the bottom.
+
+
+Create an Excel file (.xlsx) named "Quarterly Business Review" with five sheets, each with a table and the chart(s) described. Keep every chart clear of its table and of other charts.
+
+Sheet "Revenue": monthly revenue (USD M) and margin (%) for Jan–Jun: revenue 4.2, 4.8, 5.1, 4.9, 5.6, 6.0; margin 18, 21, 19, 22, 24, 25. Plot revenue as columns and margin as a line on a secondary axis.
+
+Sheet "Tickets": support tickets by priority for Q1–Q4. P1: 40, 35, 50, 45; P2: 120, 110, 140, 130; P3: 300, 280, 320, 310. Add a Total row using SUM formulas. Show a stacked column chart of the three priorities.
+
+Sheet "Profit": year-over-year profit change (%) by business unit: Global Infrastructure and Site Reliability Engineering +12.5, Enterprise Customer Success and Renewals -8.2, Security Operations and Threat Intelligence +27.0, Corporate Finance and Strategic Planning -3.4, Partner Alliances and Channel Development +4.1. Format the change as a percentage and show a horizontal bar chart sorted highest at the top.
+
+Sheet "Users": daily active users on 2026-01-01 1200, 2026-01-03 1350, 2026-01-08 1280, 2026-01-15 1600, 2026-01-22 1720, 2026-02-01 1900. Store the dates as real Excel dates and show a line chart.
+
+Sheet "Summary": a pie chart of revenue share for Microsoft 245, Oracle 53, Salesforce 38, SAP 34, ServiceNow 13 (USD billions), and below it a column chart of subscribers by plan: Free 12,450,000; Basic 3,200,500; Pro 845,300; Enterprise 52,100, with thousands separators on the axis.

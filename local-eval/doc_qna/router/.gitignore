@@ -1,0 +1,10 @@
+# Run outputs, labels and trained models contain user questions, sandbox code and
+# document content -- local only, never committed.
+.venv/
+runs/
+data/
+artifacts/
+
+# self-contained copy of data + models for hand-over: same rule, never committed
+bundle/
+models/

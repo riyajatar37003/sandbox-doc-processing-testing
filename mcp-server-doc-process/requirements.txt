@@ -1,0 +1,6 @@
+mcp>=2,<3
+uvicorn>=0.30
+requests>=2.31.0
+python-dotenv>=1.0.0
+pyotp>=2.9.0
+urllib3>=2.0.0

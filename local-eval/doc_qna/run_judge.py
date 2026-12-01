@@ -85,49 +85,11 @@ def load_judge_prompt() -> str:
 
 
 def call_judge(cases: list[dict]) -> list[dict]:
-    judge_prompt = load_judge_prompt()
+    """Judge on the Claude gateway (claude_judge.py): same prompt, same input and
+    output shape as the gpt-4.1 judge this replaced."""
+    from claude_judge import call_judge as claude_call_judge
 
-    user_content = json.dumps([
-        {
-            "question_id": c["case_id"],
-            "question": c["question"],
-            "predicted_answer": c["bot_response"],
-            "ground_truth": c["gold_standard"],
-        }
-        for c in cases
-    ], indent=2)
-
-    payload = {
-        "messages": [
-            {"role": "system", "content": judge_prompt},
-            {"role": "user", "content": user_content},
-        ],
-        "max_tokens": 4096,
-        "temperature": 0,
-        "seed": 0,
-    }
-
-    max_retries = 3
-    for attempt in range(1, max_retries + 1):
-        try:
-            response = requests.post(API_URL, headers=API_HEADERS, json=payload, verify=False, timeout=600)
-            response.raise_for_status()
-            raw = response.json()
-
-            text = raw["choices"][0]["message"]["content"].strip()
-            if text.startswith("```"):
-                text = text.split("```")[1]
-                if text.startswith("json"):
-                    text = text[4:]
-            parsed = json.loads(text.strip())
-            return parsed["evaluations"]
-        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
-            if attempt < max_retries:
-                wait = 10 * attempt
-                print(f"    Retry {attempt}/{max_retries} after timeout ({wait}s wait)...")
-                time.sleep(wait)
-            else:
-                raise
+    return claude_call_judge(cases)
 
 
 def main():

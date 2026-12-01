@@ -1,0 +1,4802 @@
+[
+ {
+  "id": "ScopeTest__f100_q1_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are listed anywhere in this manual, and what are their figure numbers and titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 360,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q1_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are listed anywhere in this manual, and what are their figure numbers and titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q2_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-5, are there any figures shown or listed? If so, give me each one.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 360,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q2_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-5, are there any figures shown or listed? If so, give me each one.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q3_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "List every table mentioned in the document, including the table number, title, and page where it appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "long",
+   "pages": 360,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q3_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "List every table mentioned in the document, including the table number, title, and page where it appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q4_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "Within pages 1-5 only, count the table-related entries you can find and name them.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "long",
+   "pages": 360,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q4_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "Within pages 1-5 only, count the table-related entries you can find and name them.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q5_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Which headings in the manual include the term \"INTRODUCTION\"? Give all of them and where they appear.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 360,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q5_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Which headings in the manual include the term \"INTRODUCTION\"? Give all of them and where they appear.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q6_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Looking just at pages 1-5, what headings contain the word \"INTRODUCTION\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 360,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f100_q6_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_1-1A-9.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_1-1A-9.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Looking just at pages 1-5, what headings contain the word \"INTRODUCTION\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f100_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are there in the entire document, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are there in the entire document, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-5, which figures appear? Give the figure numbers and titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-5, which figures appear? Give the figure numbers and titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "List every page in the report where the term “vancomycin” is mentioned.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "List every page in the report where the term “vancomycin” is mentioned.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-5, on which page or pages does “vancomycin” show up?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-5, on which page or pages does “vancomycin” show up?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "What years are mentioned across the full document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "What years are mentioned across the full document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "From pages 1-5 only, give me all the years that appear.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f101_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Antimicrobial_Resistance__The_Silent_Pandemic_Threatening_Modern_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "From pages 1-5 only, give me all the years that appear.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f101_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are there in the entire report, and what are their figure numbers?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 39,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are there in the entire report, and what are their figure numbers?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-8, which figures are mentioned or shown? Give me the figure numbers and the page where each appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 39,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-8, which figures are mentioned or shown? Give me the figure numbers and the page where each appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every chapter heading used across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 39,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every chapter heading used across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or section titles appear on pages 1 through 8?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 39,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or section titles appear on pages 1 through 8?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the whole PDF, how many times is the term \"Gross Domestic Product\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 39,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the whole PDF, how many times is the term \"Gross Domestic Product\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the mentions of \"Gross Domestic Product\" on pages 1-8 only.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 39,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f102_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Degrowth_and_Post-GDP_Economics__Rethinking_Prosperity_Beyond_Growth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the mentions of \"Gross Domestic Product\" on pages 1-8 only.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f102_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q1_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every ITEM heading that appears in the annual report’s table of contents and main sections.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 104,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q1_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every ITEM heading that appears in the annual report’s table of contents and main sections.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q2_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-5, which section or subsection headings are shown under ITEM 1 in the table of contents?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 104,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q2_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-5, which section or subsection headings are shown under ITEM 1 in the table of contents?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q3_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "How many tables are included across the full NIKE 2019 10-K?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "long",
+   "pages": 104,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q3_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "How many tables are included across the full NIKE 2019 10-K?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q4_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "Between pages 1 and 5, count the tables shown and name them if they have titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "long",
+   "pages": 104,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q4_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "Between pages 1 and 5, count the tables shown and name them if they have titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q5_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Give me all pages in the document where the term \"Converse\" is mentioned.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 104,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q5_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Give me all pages in the document where the term \"Converse\" is mentioned.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q6_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-5, on which pages does \"Converse\" appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 104,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f103_q6_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__NIKE_2019_10K.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__NIKE_2019_10K.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-5, on which pages does \"Converse\" appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f103_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are included in the report, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 31,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are included in the report, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 4-6, which figures appear? Give the figure numbers and titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 31,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 4-6, which figures appear? Give the figure numbers and titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full document, how many times is the term \"generative AI\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 31,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full document, how many times is the term \"generative AI\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count every mention of \"generative AI\" on pages 5-8.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 31,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count every mention of \"generative AI\" on pages 5-8.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "List all percentage values mentioned anywhere in the document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "long",
+   "pages": 31,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "List all percentage values mentioned anywhere in the document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Which percentages show up on pages 7-8? Give me all of them.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "long",
+   "pages": 31,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f104_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Automation_and_the_Labor_Market__Which_Jobs_AI_Displaces__Which_It_Augments_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Which percentages show up on pages 7-8? Give me all of them.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f104_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q1_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "How many tables are there in the entire annual report?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "long",
+   "pages": 143,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q1_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "How many tables are there in the entire annual report?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q2_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "On pages 1-8, which pages contain tables?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "long",
+   "pages": 143,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q2_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "On pages 1-8, which pages contain tables?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q3_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every main section heading shown across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 143,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q3_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every main section heading shown across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q4_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Give me all the headings that appear on pages 1 through 8.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 143,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q4_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Give me all the headings that appear on pages 1 through 8.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q5_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the whole PDF, how many times is the term “Berkshire” mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 143,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q5_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the whole PDF, how many times is the term “Berkshire” mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q6_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the mentions of “Berkshire” on pages 1-8 only.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 143,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f105_q6_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_BRK-A_2021.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_BRK-A_2021.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the mentions of “Berkshire” on pages 1-8 only.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f105_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "What are all the numbered section headings in this report?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 66,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "What are all the numbered section headings in this report?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-5, list every heading and subheading that appears, including the abstract label if it’s shown.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 66,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-5, list every heading and subheading that appears, including the abstract label if it’s shown.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "How many times does the term “ARIMA” appear across the entire document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 66,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "How many times does the term “ARIMA” appear across the entire document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 2 and 4, count the mentions of “ARIMA.”",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 66,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 2 and 4, count the mentions of “ARIMA.”",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "Give me all years mentioned anywhere in the PDF.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "long",
+   "pages": 66,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "Give me all years mentioned anywhere in the PDF.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Which years are mentioned on pages 2-5?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "long",
+   "pages": 66,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f106_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Foundation_Models_for_Time-Series_Forecasting__Zero-Shot_Prediction_Across_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Which years are mentioned on pages 2-5?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f106_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q1_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "How many tables are included in the entire 10-Q?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "long",
+   "pages": 217,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q1_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "How many tables are included in the entire 10-Q?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q2_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "On pages 1-9, how many tables appear, and which pages are they on?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "long",
+   "pages": 217,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q2_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "On pages 1-9, how many tables appear, and which pages are they on?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q3_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every heading and subheading in this document’s table of contents.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 217,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q3_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every heading and subheading in this document’s table of contents.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q4_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Give me all the headings visible from pages 1 through 9, including section titles like Introduction or Business Developments.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 217,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q4_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Give me all the headings visible from pages 1 through 9, including section titles like Introduction or Business Developments.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q5_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full filing, which pages mention “First Republic”?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 217,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q5_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full filing, which pages mention “First Republic”?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q6_long",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/long/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-9 only, on what page or pages does the term “First Republic” show up?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 217,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f107_q6_short",
+  "category": "pdf",
+  "file_name": "FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_path": "router/data/synth_scope/short/FinanceBench__JPMORGAN_2023Q2_10Q.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-9 only, on what page or pages does the term “First Republic” show up?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "FinanceBench",
+   "mirrors": "ScopeTest__f107_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "How many section headings are there in the entire document, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 78,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "How many section headings are there in the entire document, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-7, list every heading or subheading that appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 78,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-7, list every heading or subheading that appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full report, how many times is the term \"Multidimensional Poverty Index\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 78,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full report, how many times is the term \"Multidimensional Poverty Index\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-7 only, count the mentions of \"Multidimensional Poverty Index\" and tell me which page(s) it shows up on.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 78,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 1-7 only, count the mentions of \"Multidimensional Poverty Index\" and tell me which page(s) it shows up on.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "Give me all the years mentioned anywhere in this PDF.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "long",
+   "pages": 78,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "Give me all the years mentioned anywhere in this PDF.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Looking just at pages 1 through 7, which years are mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "long",
+   "pages": 78,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f108_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Poverty_Dynamics_and_Capability_Deprivation__Beyond_Income_to_Multidimensional_Human_Development_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Looking just at pages 1 through 7, which years are mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f108_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q1_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are listed in this manual altogether?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 383,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q1_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are listed in this manual altogether?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q2_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "Within pages 1-9, what is the count of figures shown or referenced?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 383,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q2_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "Within pages 1-9, what is the count of figures shown or referenced?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q3_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "List every table mentioned anywhere in the document, including where each one appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "long",
+   "pages": 383,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q3_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "whole_tables",
+  "test_query": "List every table mentioned anywhere in the document, including where each one appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "tables",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q4_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "On pages 1-9, give me all table references or table-related headings you can find.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "long",
+   "pages": 383,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q4_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "local_tables",
+  "test_query": "On pages 1-9, give me all table references or table-related headings you can find.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "tables",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q5_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Which pages contain the heading \"TABLE OF CONTENTS\" in this PDF?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 383,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q5_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Which pages contain the heading \"TABLE OF CONTENTS\" in this PDF?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q6_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Between pages 1 and 9, where does the heading \"TABLE OF CONTENTS\" appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 383,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f109_q6_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_36-1-191.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_36-1-191.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Between pages 1 and 9, where does the heading \"TABLE OF CONTENTS\" appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f109_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are included in the full report, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 48,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are included in the full report, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 5-8, list every figure shown and give the page where each one appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 48,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 5-8, list every figure shown and give the page where each one appears.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the entire document, which pages mention the term \"Stuxnet\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 48,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the entire document, which pages mention the term \"Stuxnet\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 5-8 only, where does \"Stuxnet\" appear? Give me the page number(s).",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 48,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 5-8 only, where does \"Stuxnet\" appear? Give me the page number(s).",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Can you list all section headings used throughout the document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 48,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Can you list all section headings used throughout the document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or section labels are present on pages 1-8?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 48,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f110_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__The_Industrial_Internet_of_Things__Connected_Infrastructure__Smart_Sensors__and_Security_Risks_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or section labels are present on pages 1-8?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f110_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q1_long",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/long/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every chapter and section heading that appears anywhere in this manual.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 40,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q1_short",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/short/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every chapter and section heading that appears anywhere in this manual.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q2_long",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/long/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 8-9, what headings and subsection titles are shown under Chapter 2: Operating the Device?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 40,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q2_short",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/short/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 8-9, what headings and subsection titles are shown under Chapter 2: Operating the Device?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q3_long",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/long/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "whole_images",
+  "test_query": "How many images are in the entire PDF?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "images",
+   "size": "long",
+   "pages": 40,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q3_short",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/short/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "whole_images",
+  "test_query": "How many images are in the entire PDF?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "images",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q4_long",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/long/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "local_images",
+  "test_query": "Count the images on pages 1 through 9.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "images",
+   "size": "long",
+   "pages": 40,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q4_short",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/short/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "local_images",
+  "test_query": "Count the images on pages 1 through 9.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "images",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q5_long",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/long/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "Give me all part numbers mentioned across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "long",
+   "pages": 40,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q5_short",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/short/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "Give me all part numbers mentioned across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q6_long",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/long/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Which part numbers are listed on page 4, and how many are there?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "long",
+   "pages": 40,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f111_q6_short",
+  "category": "pdf",
+  "file_name": "MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_path": "router/data/synth_scope/short/MMLongBenchDoc__91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Which part numbers are listed on page 4, and how many are there?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "MMLongBench-Doc",
+   "mirrors": "ScopeTest__f111_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q1_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "whole_images",
+  "test_query": "Combien d’images y a-t-il au total dans tout le PDF ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "images",
+   "size": "long",
+   "pages": 41,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q1_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "whole_images",
+  "test_query": "Combien d’images y a-t-il au total dans tout le PDF ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "images",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q2_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "local_images",
+  "test_query": "Sur les pages 1 à 8, peux-tu compter toutes les images présentes ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "images",
+   "size": "long",
+   "pages": 41,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q2_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "local_images",
+  "test_query": "Sur les pages 1 à 8, peux-tu compter toutes les images présentes ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "images",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q3_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Liste tous les titres ou intertitres de diapositives visibles dans l’ensemble du document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 41,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q3_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Liste tous les titres ou intertitres de diapositives visibles dans l’ensemble du document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q4_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Quels sont les intitulés de section ou de diapositive qu’on voit entre les pages 1 et 8 ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 41,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q4_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Quels sont les intitulés de section ou de diapositive qu’on voit entre les pages 1 et 8 ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q5_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Donne-moi toutes les pages du document où le mot « système » ou « systèmes » est mentionné.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 41,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q5_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Donne-moi toutes les pages du document où le mot « système » ou « systèmes » est mentionné.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q6_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Entre les pages 1 et 8 seulement, sur quelles pages apparaît le terme « système » ou « systèmes » ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 41,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f112_q6_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__Autrement_Ch-2-Des-particules-aux-systemes.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Entre les pages 1 et 8 seulement, sur quelles pages apparaît le terme « système » ou « systèmes » ?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 8,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f112_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q1_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "What are all of the main section headings listed across the annual report, from the cover materials through the glossary and sustainability pages?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 141,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q1_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "What are all of the main section headings listed across the annual report, from the cover materials through the glossary and sustainability pages?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q2_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-6, which headings or titled sections appear? Please list each one.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 141,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q2_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-6, which headings or titled sections appear? Please list each one.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q3_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "whole_footnotes",
+  "test_query": "How many footnotes are in the document altogether, and where do they appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "footnotes",
+   "size": "long",
+   "pages": 141,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q3_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "whole_footnotes",
+  "test_query": "How many footnotes are in the document altogether, and where do they appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "footnotes",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q4_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "local_footnotes",
+  "test_query": "Count the footnotes on page 2 and give me the footnote markers shown there.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "footnotes",
+   "size": "long",
+   "pages": 141,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q4_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "local_footnotes",
+  "test_query": "Count the footnotes on page 2 and give me the footnote markers shown there.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "footnotes",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q5_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "whole_images",
+  "test_query": "Which pages in this PDF contain images or graphics? Give me every page that has at least one.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "images",
+   "size": "long",
+   "pages": 141,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q5_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "whole_images",
+  "test_query": "Which pages in this PDF contain images or graphics? Give me every page that has at least one.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "images",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q6_long",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/long/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "local_images",
+  "test_query": "Between pages 1 and 6, what is the number of images on each page?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "images",
+   "size": "long",
+   "pages": 141,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f113_q6_short",
+  "category": "pdf",
+  "file_name": "DocBench__NYSE_PM_2020.pdf",
+  "file_path": "router/data/synth_scope/short/DocBench__NYSE_PM_2020.pdf",
+  "file_exists": true,
+  "query_type": "local_images",
+  "test_query": "Between pages 1 and 6, what is the number of images on each page?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "images",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "DocBench",
+   "mirrors": "ScopeTest__f113_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are in the entire report, and what are their figure numbers if they’re labeled?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 62,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are in the entire report, and what are their figure numbers if they’re labeled?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 6–9, which figure labels appear? Give me every figure mentioned in that page range.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 62,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 6–9, which figure labels appear? Give me every figure mentioned in that page range.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List all section headings used across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 62,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List all section headings used across the full document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or title-style labels show up on pages 1–2?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 62,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or title-style labels show up on pages 1–2?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Count every mention of the term \"NISQ\" in the document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 62,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Count every mention of the term \"NISQ\" in the document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 2 and 8, how many times does \"NISQ\" appear, and on which pages does it show up?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 62,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f114_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Quantum_Computing_in_2026__Practical_Applications_and_the_Road_to_Quantum_Advantage_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 2 and 8, how many times does \"NISQ\" appear, and on which pages does it show up?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 9,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f114_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List all the section headings used throughout the document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List all the section headings used throughout the document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-5, what headings or section titles appear? Give me every one you can find.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "On pages 1-5, what headings or section titles appear? Give me every one you can find.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "How many specific years are mentioned across the full report?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_numbers",
+  "test_query": "How many specific years are mentioned across the full report?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "numbers",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Count the year mentions on pages 1-5 only.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_numbers",
+  "test_query": "Count the year mentions on pages 1-5 only.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "numbers",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Which pages mention the term \"boycott\" or \"boycotts\" anywhere in the document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Which pages mention the term \"boycott\" or \"boycotts\" anywhere in the document?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 1 and 5, which pages contain the word \"boycott\" or \"boycotts\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 52,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f115_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Sports__Identity__and_Geopolitics__Nationalism__Sportswashing__and_the_Politics_of_Mega-Events_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 1 and 5, which pages contain the word \"boycott\" or \"boycotts\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 5,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f115_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are in this report altogether, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 30,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are in this report altogether, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 5-6, which figures appear? Give me each figure number and title.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 30,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 5-6, which figures appear? Give me each figure number and title.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every major section heading used across the entire document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 30,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every major section heading used across the entire document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or subheadings show up on pages 1-4?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 30,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or subheadings show up on pages 1-4?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full PDF, how many times is the term \"Taiwan\" mentioned, and on which pages does it appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 30,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the full PDF, how many times is the term \"Taiwan\" mentioned, and on which pages does it appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 2-3 only, count the mentions of \"Taiwan\" and tell me where it shows up.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 30,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f116_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__US-China_Strategic_Competition__Technology__Trade__and_the_Contest_for_Global_Influence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Within pages 2-3 only, count the mentions of \"Taiwan\" and tell me where it shows up.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 6,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f116_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are included in the report overall, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 68,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are included in the report overall, and what are their titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-7, which figures appear? Give the figure numbers and titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 68,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-7, which figures appear? Give the figure numbers and titles.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every chapter or major section heading used across the entire document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 68,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "List every chapter or major section heading used across the entire document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or section titles show up on pages 1 through 7?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 68,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "What headings or section titles show up on pages 1 through 7?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Which pages in the full PDF mention the phrase \"technological unemployment\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 68,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Which pages in the full PDF mention the phrase \"technological unemployment\"?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 1 and 7, where does the term \"technological unemployment\" appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 68,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f117_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Labor_Market_Transitions_and_Reskilling__Navigating_Job_Displacement_in_the_Age_of_Automation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Between pages 1 and 7, where does the term \"technological unemployment\" appear?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f117_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q1_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are in the full PDF, and what are their figure numbers or titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 65,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q1_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are in the full PDF, and what are their figure numbers or titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q2_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-7, are there any figures? If so, list each one with its caption or title.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 65,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q2_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On pages 1-7, are there any figures? If so, list each one with its caption or title.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q3_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Give me all chapter or section headings that appear throughout the entire document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 65,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q3_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Give me all chapter or section headings that appear throughout the entire document.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q4_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Which headings show up on pages 1 through 7? Please list them exactly as written.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 65,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q4_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "Which headings show up on pages 1 through 7? Please list them exactly as written.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q5_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the whole report, how many times is the term \"confidential computing\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 65,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q5_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the whole report, how many times is the term \"confidential computing\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q6_long",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/long/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the mentions of \"confidential computing\" just within pages 1-7.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 65,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f118_q6_short",
+  "category": "pdf",
+  "file_name": "SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "router/data/synth_scope/short/SynthDocBench__Confidential_Computing__Securing_Sensitive_Data_During_Processing_in_the_Cloud_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the mentions of \"confidential computing\" just within pages 1-7.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 7,
+   "file_dataset": "SynthDocBench",
+   "mirrors": "ScopeTest__f118_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q1_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are listed in this manual, and what are their figure numbers and titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "long",
+   "pages": 130,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q1_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "whole_figures",
+  "test_query": "How many figures are listed in this manual, and what are their figure numbers and titles?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "figures",
+   "size": "short",
+   "pages": 10,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q1"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q2_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On page 10, list every illustration entry shown in the List of Illustrations, including the figure number and title.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "long",
+   "pages": 130,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q2_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "local_figures",
+  "test_query": "On page 10, list every illustration entry shown in the List of Illustrations, including the figure number and title.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "figures",
+   "size": "short",
+   "pages": 10,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q2"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q3_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Which chapter headings appear in the table of contents for the document? Give me the chapter numbers and names.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "long",
+   "pages": 130,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q3_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "whole_headings",
+  "test_query": "Which chapter headings appear in the table of contents for the document? Give me the chapter numbers and names.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "headings",
+   "size": "short",
+   "pages": 10,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q3"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q4_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "From pages 4 through 9, what chapter or section headings are visible in the table of contents excerpts?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "long",
+   "pages": 130,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q4_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "local_headings",
+  "test_query": "From pages 4 through 9, what chapter or section headings are visible in the table of contents excerpts?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "headings",
+   "size": "short",
+   "pages": 10,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q4"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q5_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the entire PDF, how many times is the term \"TCTO\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "long",
+   "pages": 130,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q5_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "whole_term",
+  "test_query": "Across the entire PDF, how many times is the term \"TCTO\" mentioned?",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "whole",
+   "object": "term",
+   "size": "short",
+   "pages": 10,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q5"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q6_long",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/long/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the occurrences of the term \"TCTO\" on pages 1-10 only, and break the count down by page.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "long",
+   "pages": 130,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q6"
+  }
+ },
+ {
+  "id": "ScopeTest__f119_q6_short",
+  "category": "pdf",
+  "file_name": "ViDoReV3__TO_00-5-15.pdf",
+  "file_path": "router/data/synth_scope/short/ViDoReV3__TO_00-5-15.pdf",
+  "file_exists": true,
+  "query_type": "local_term",
+  "test_query": "Count the occurrences of the term \"TCTO\" on pages 1-10 only, and break the count down by page.",
+  "gold_standard": "",
+  "source": {
+   "dataset": "ScopeTest",
+   "generator": "gpt-5.4",
+   "scope": "local",
+   "object": "term",
+   "size": "short",
+   "pages": 10,
+   "file_dataset": "ViDoRe-V3",
+   "mirrors": "ScopeTest__f119_q6"
+  }
+ }
+]

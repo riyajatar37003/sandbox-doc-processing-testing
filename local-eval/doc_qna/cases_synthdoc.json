@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "SynthDocBench__chart_10",
+  "category": "pdf",
+  "file_name": "Animal_Sentience_and_Moral_Consideration__The_Science_and_Ethics_of_Non-Human_Minds_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Animal_Sentience_and_Moral_Consideration__The_Science_and_Ethics_of_Non-Human_Minds_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_comparison",
+  "test_query": "Based on Figure 18 ('Cage-Free Laying Hens: 2012 vs 2023'), which region had the highest percentage of cage-free hens in 2023, and what was the percentage difference compared to the United States in that same year?",
+  "gold_standard": "The United Kingdom had the highest percentage of cage-free hens in 2023 at 65%. This is 27 percentage points higher than the United States, which had 38% in 2023.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_10",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 45,
+   "size_mb": 9.614,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    35
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_20",
+  "category": "pdf",
+  "file_name": "Biodiversity_Loss_and_the_30x30_Target__Measuring_and_Reversing_Ecosystem_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Biodiversity_Loss_and_the_30x30_Target__Measuring_and_Reversing_Ecosystem_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 16 ('Pollinator Deficit vs. Agricultural Yield Reduction'), what is the overall trend or relationship between the Pollinator Deficit Severity Index and the Percentage Change in Agricultural Yields?",
+  "gold_standard": "There is a strong negative correlation; as the Pollinator Deficit Severity Index increases (from 10 up to 98), the agricultural yields experience a progressively larger reduction (dropping from -2% down to -32%).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_20",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 37,
+   "size_mb": 1.604,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    22
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_47",
+  "category": "pdf",
+  "file_name": "Education_Reform_and_Learning_Science__What_Cognitive_Research_Says_About_How_We_Should_Teach_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/education/Education_Reform_and_Learning_Science__What_Cognitive_Research_Says_About_How_We_Should_Teach_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 6 ('N-Back Task Error Rates by Sequence Level'), what is the overall trend in error rates as the sequence level increases from n=1 to n=5?",
+  "gold_standard": "The error rate steadily increases as the sequence level goes up, starting at 5% for n=1 and rising to 75% at n=5, with a particularly sharp spike occurring after n=3.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_47",
+   "dataset": "SynthDocBench",
+   "domain": "education",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 48,
+   "size_mb": 10.42,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    14
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_56",
+  "category": "pdf",
+  "file_name": "Feeding_the_Future__Precision_Agriculture__Vertical_Farming__and_Cultured_Meat_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Feeding_the_Future__Precision_Agriculture__Vertical_Farming__and_Cultured_Meat_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 31 ('Projected Global Meat Market Share (2024-2050)'), what is the overall trend in market share for Alternative Proteins versus Conventional Meat between 2024 and 2050?",
+  "gold_standard": "The market share for Alternative Proteins shows a consistent upward trend, growing from 2% in 2024 to 47.5% in 2050. Conversely, Conventional Meat's market share steadily declines from 98% in 2024 to 52.5% by 2050.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_56",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 42,
+   "size_mb": 1.286,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    42
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_62",
+  "category": "pdf",
+  "file_name": "Freshwater_Scarcity_and_the_Coming_Water_Security_Crisis_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Freshwater_Scarcity_and_the_Coming_Water_Security_Crisis_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 11 ('Western Cape Water Supply System Combined Dam Levels (%)'), what is the overall pattern of the combined dam levels between 2015 and September 2018?",
+  "gold_standard": "The combined dam levels experienced a severe decline from 75% in 2015 down to a critical low of 13.5% in Early 2018, before sharply recovering to 71% by September 2018.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_62",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 40,
+   "size_mb": 1.429,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    23
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_74",
+  "category": "pdf",
+  "file_name": "Gentrification_and_Community_Displacement__Urban_Sociology_and_the_Politics_of_Neighborhood_Change_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Gentrification_and_Community_Displacement__Urban_Sociology_and_the_Politics_of_Neighborhood_Change_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Based on the scatter plot in Figure 22 ('Impact of Trust-Owned Land Concentration on Legacy Resident Retention'), what is the overall pattern or relationship between trust-owned land concentration and legacy resident retention?",
+  "gold_standard": "There is a strong positive trend; as the concentration of trust-owned land increases (from a low of 1.5% to a high of 20.0%), the retention rate of legacy residents consistently rises (from 42.1% up to 92.1%).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_74",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 7.507,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    36
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_77",
+  "category": "pdf",
+  "file_name": "Global_Pandemic_Preparedness__Lessons_from_COVID-19_and_the_Infrastructure_Still_Needed_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Global_Pandemic_Preparedness__Lessons_from_COVID-19_and_the_Infrastructure_Still_Needed_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 25 ('mRNA Vaccine Production Capacity Growth (2020)'), what is the overall trend in production batch volume from January to December 2020?",
+  "gold_standard": "The production batch volume shows an exponential upward trend throughout the year, starting at just 0.001 in January and increasing every single month to reach 2,000,000 by December.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_77",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 64,
+   "size_mb": 8.269,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    54
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_80",
+  "category": "pdf",
+  "file_name": "Human_Migration_History_and_Population_Genetics__Ancient_DNA_and_the_Story_of_How_We_Spread_Across_the_Globe_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Human_Migration_History_and_Population_Genetics__Ancient_DNA_and_the_Story_of_How_We_Spread_Across_the_Globe_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 2 ('Decline in Genetic Diversity with Geographic Distance from East Africa'), what is the overall trend in the Heterozygosity Index as geographic distance from East Africa increases from 0 km to 20,000 km?",
+  "gold_standard": "The Heterozygosity Index strictly declines as the geographic distance from East Africa increases, starting at a high of 0.85 at 0 km and dropping steadily to a low of 0.58 at 20,000 km (Americas).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_80",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 40,
+   "size_mb": 1.661,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    5
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_122",
+  "category": "pdf",
+  "file_name": "The_Erosion_of_Institutional_Trust__Why_People_Have_Stopped_Believing_in_Governments__Media__and_Science_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/The_Erosion_of_Institutional_Trust__Why_People_Have_Stopped_Believing_in_Governments__Media__and_Science_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 9 ('Shift in Content Exposure Over 72 Hours'), what are the opposing trends in content exposure between the baseline and the 72-hour mark?",
+  "gold_standard": "Over the 72-hour period, exposure to Scientific Consensus drops sharply from an index of 100 to 12, while exposure to Anti-Institutional Narratives spikes dramatically from 100 to 520.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_122",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 1.655,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    18
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_134",
+  "category": "pdf",
+  "file_name": "The_Global_Refugee_Crisis__Displacement_Drivers__Border_Policies__and_Humanitarian_Shortfalls_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/The_Global_Refugee_Crisis__Displacement_Drivers__Border_Policies__and_Humanitarian_Shortfalls_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 19 ('Devaluation of the Lebanese Pound (Percentage of 2019 Value)'), what is the overall trend of the Lebanese Pound's value between 2019 and 2023, and between which two consecutive years did it experience the sharpest decline?",
+  "gold_standard": "The overall trend is a severe and continuous decline, dropping from 100% of its value in 2019 down to just 1.5% in 2023. The sharpest decline occurred between 2019 and 2020, where the value plummeted by 81.25 percentage points (from 100% to 18.75%).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_134",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 45,
+   "size_mb": 1.8,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    30
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_143",
+  "category": "pdf",
+  "file_name": "The_Hubble_Tension_and_Cracks_in_the_Standard_Cosmological_Model_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/The_Hubble_Tension_and_Cracks_in_the_Standard_Cosmological_Model_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 18 ('Photometric Noise Progression by Cosmic Distance: HST vs. JWST'), what is the overall trend in relative photometric noise for both telescopes as cosmic distance increases from 24 Mly to 130 Mly?",
+  "gold_standard": "For both telescopes, the relative photometric noise steadily increases as cosmic distance increases. Specifically, HST's noise rises from 1.0 at 24 Mly to 2.5 at 130 Mly, while JWST's noise rises from 0.4 at 24 Mly to 1.0 at 130 Mly.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_143",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 51,
+   "size_mb": 2.48,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    31
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_170",
+  "category": "pdf",
+  "file_name": "Zoonosis_and_the_Ecology_of_Infectious_Disease__How_Land_Use_Change_Creates_Pandemic_Risk_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Zoonosis_and_the_Ecology_of_Infectious_Disease__How_Land_Use_Change_Creates_Pandemic_Risk_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 15 ('Cumulative Human Deaths: 2013-2016 West African Ebola Outbreak'), what is the overall trend in cumulative deaths from 2013 to 2016?",
+  "gold_standard": "Cumulative deaths escalated rapidly from 0 in 2013 to 7,900 in 2014 and 11,200 in 2015, before plateauing at 11,325 in 2016.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_170",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 48,
+   "size_mb": 10.034,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    23
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_19",
+  "category": "pdf",
+  "file_name": "Biodiversity_Loss_and_the_30x30_Target__Measuring_and_Reversing_Ecosystem_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Biodiversity_Loss_and_the_30x30_Target__Measuring_and_Reversing_Ecosystem_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text mentions that the Ramsar Convention and CITES were established in 1971 and 1973, respectively. According to Figure 2 ('Chronological Evolution of International Conservation Treaties (1500-2030)'), what specific category of conservation treaty do these two agreements represent in the historical timeline?",
+  "gold_standard": "The text states the Ramsar Convention was adopted in 1971 and CITES in 1973. According to Figure 2, these specific treaties from the early 1970s fall under the category of 'Bifurcated mechanisms'.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_19",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 37,
+   "size_mb": 1.604,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    5
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_20",
+  "category": "pdf",
+  "file_name": "Biodiversity_Loss_and_the_30x30_Target__Measuring_and_Reversing_Ecosystem_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Biodiversity_Loss_and_the_30x30_Target__Measuring_and_Reversing_Ecosystem_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text states that at the end of the Aichi Period in 2020, the most common protected area coverage bracket was 10-15% and a majority of countries failed to meet the 17% terrestrial target. While the text provides the number of countries in the most common bracket (45), what does Figure 1 ('Distribution of National Protected Area Coverage at the End of the Aichi Period (2020)') reveal about the number of countries in the lowest coverage bracket (0-5%), and how many countries successfully achieved a coverage of 20% or higher?",
+  "gold_standard": "The text highlights the 10-15% bracket and the failure to meet the 17% target. Figure 1 complements this by showing that 30 countries were in the lowest coverage bracket (0-5%). Furthermore, the chart reveals that a total of 46 countries achieved a coverage of 20% or higher by summing the bins for 20-25% (20 countries), 25-30% (15 countries), 30-35% (7 countries), and 35-40% (4 countries).",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_20",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 37,
+   "size_mb": 1.604,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    3
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_24",
+  "category": "pdf",
+  "file_name": "Climate_Grief_and_Eco-Anxiety__The_Psychological_Toll_of_Environmental_Crisis_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Climate_Grief_and_Eco-Anxiety__The_Psychological_Toll_of_Environmental_Crisis_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text notes that Glenn Albrecht conceptualized 'solastalgia' in 2003 and formally published the definition in 2005. Based on Figure 1 ('Rising Prominence of Environmental Distress Terms (2000-2022)'), did the term experience a sudden, sharp spike in prominence upon its publication in 2005, or did it exhibit a different growth pattern leading up to 2010?",
+  "gold_standard": "The text states that Albrecht published the definition of 'solastalgia' in 2005. However, Figure 1 shows that instead of a sudden sharp spike, the term experienced steady, gradual growth, rising from a prominence value of 10 in 2003 to 20 in 2005, and continuing to rise steadily to 35 by 2010.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_24",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 56,
+   "size_mb": 1.927,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    4
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_51",
+  "category": "pdf",
+  "file_name": "Exoplanet_Atmospheres_and_the_Search_for_Life_Beyond_Earth_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Exoplanet_Atmospheres_and_the_Search_for_Life_Beyond_Earth_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text states that M-type red dwarfs make up 75% of the Milky Way's stars and provide 15% of the habitable zone planetary flow out of a total 17.5%. Based on Figure 4 ('Planetary Demographics: The M-Dwarf Advantage'), what is the exact contribution of G-Type and other stars to this habitable zone flow, and does the chart confirm the 75% M-dwarf stellar population claim?",
+  "gold_standard": "Yes, the chart confirms that M-Dwarf stars account for exactly 75% of the total Milky Way stars. Furthermore, the chart reveals that G-Type & Other Stars contribute 2.5% to the Habitable Zone Rocky Planets, which, when added to the M-Dwarfs' 15%, accounts for the 17.5% total mentioned in the text.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_51",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 48,
+   "size_mb": 8.887,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    6
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_64",
+  "category": "pdf",
+  "file_name": "Gen_Z_and_Political_Realignment__Civic_Engagement__Party_Loyalty__and_Global_Protest_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Gen_Z_and_Political_Realignment__Civic_Engagement__Party_Loyalty__and_Global_Protest_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text notes that roughly 70% of Generation Z cite the cost of living, inflation, and housing affordability as their primary day-to-day concerns. According to Figure 12 ('Structural Drivers of Gen Z Political Realignment'), in which specific countries do these 'materialist concerns' act as the primary youth political issues, and how does this contrast with the primary youth issues driving realignment in the United States?",
+  "gold_standard": "By linking the text's description of Gen Z's materialist concerns (cost of living, inflation) with Figure 12, we can see that these materialist concerns are the primary youth issues driving political realignment in Germany, France, and Poland. In contrast, Figure 12 shows that youth in the United States are primarily driven by social issues, specifically citing abortion access and climate change, rather than materialist concerns.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_64",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 59,
+   "size_mb": 8.778,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    30
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_66",
+  "category": "pdf",
+  "file_name": "Gender_Equality_and_Feminist_Politics__Progress__Backlash__and_Reproductive_Rights_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/legal/Gender_Equality_and_Feminist_Politics__Progress__Backlash__and_Reproductive_Rights_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text notes that Latin America's 'Green Wave' dismantled abortion bans while the US Dobbs decision erased protections. Based on Figure 3: Diverging Trajectories of Reproductive Rights Access (2017 vs 2023), how do the specific index scores for the United States and Argentina verify and quantify these opposing legal trends between 2017 and 2023?",
+  "gold_standard": "The text states that the US erased abortion protections while Latin America dismantled bans. Figure 3 explicitly verifies and quantifies this divergence: the United States' reproductive rights index dropped sharply from 80 in 2017 to 30 in 2023 following the Dobbs Decision, whereas Argentina's index increased significantly from 20 to 85 following its legalization efforts.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_66",
+   "dataset": "SynthDocBench",
+   "domain": "legal",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 36,
+   "size_mb": 2.162,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    5
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_74",
+  "category": "pdf",
+  "file_name": "Gentrification_and_Community_Displacement__Urban_Sociology_and_the_Politics_of_Neighborhood_Change_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Gentrification_and_Community_Displacement__Urban_Sociology_and_the_Politics_of_Neighborhood_Change_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text highlights that capital in Miami is flowing into higher-elevation neighborhoods like Little Haiti (capital inflow index 85) compared to low-elevation areas like Miami Beach (index 25). While the text provides elevation and capital inflow data, what additional metric does Figure 1 ('Climate Gentrification Dynamics in Miami') provide for these two neighborhoods, and what are their respective values?",
+  "gold_standard": "While the text focuses on elevation and capital inflow indices, Figure 1 provides an additional 'vulnerability' metric in its metadata, showing that Little Haiti has a high vulnerability score of 80, whereas Miami Beach has a lower vulnerability score of 20.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_74",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 7.507,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    3
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_87",
+  "category": "pdf",
+  "file_name": "Journalism__Trust__and_Sustainable_Media__Local_News_Collapse_and_the_Search_for_New_Models_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Journalism__Trust__and_Sustainable_Media__Local_News_Collapse_and_the_Search_for_New_Models_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text states that U.S. print advertising revenue plummeted by roughly half from $49.4 billion in 2005 to approximately $25 billion in 2010. Looking at Figure 6: Evaporation of Newspaper Advertising Revenue (2005-2022), does the chart confirm that this collapse continued, and what was the total revenue loss and final current value by 2022?",
+  "gold_standard": "Yes, the chart confirms the collapse continued significantly beyond 2010. While the text notes a drop to $25 billion by 2010, Figure 6 shows that by 2022, the industry experienced a total revenue loss of $39 billion from the 2005 baseline, leaving the current 2022 revenue at just $10 billion.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_87",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 55,
+   "size_mb": 1.632,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    13
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_124",
+  "category": "pdf",
+  "file_name": "The_Future_of_Multilateralism__Reforming_Global_Institutions_for_a_Fragmented_World_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/The_Future_of_Multilateralism__Reforming_Global_Institutions_for_a_Fragmented_World_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text notes that the United Nations started with 51 founding member states in 1945. Based on the 1945 Original Charter data in Figure 16 ('Historical Expansion of UN Councils'), what proportion (in absolute numbers) of those original 51 member states were able to hold seats on the Security Council versus the Economic and Social Council (ECOSOC) at the UN's founding?",
+  "gold_standard": "According to the text, the UN was founded by 51 member states in 1945. Figure 16 shows that under the 1945 Original Charter, 11 of those 51 states held seats on the Security Council, while 18 of those 51 states held seats on the Economic and Social Council (ECOSOC).",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_124",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 40,
+   "size_mb": 7.035,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    23
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_155",
+  "category": "pdf",
+  "file_name": "The_Sleep_Deprivation_Crisis__Public_Health_Consequences_of_a_Society_That_Does_Not_Rest_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/The_Sleep_Deprivation_Crisis__Public_Health_Consequences_of_a_Society_That_Does_Not_Rest_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text describes the 1942 average nightly sleep duration of 7.9 hours as a \"biological baseline\" before modern disruptions caused it to plummet. How does this 1942 baseline compare to the earliest historical data point provided in Figure 5: Historical Decline in Average Human Sleep Duration?",
+  "gold_standard": "While the text identifies 7.9 hours in 1942 as the biological baseline, Figure 5 shows that during the \"Pre-industrial Agrarian\" era, the average human sleep duration was significantly higher at 9 hours. This reveals a complementary difference: the 1942 \"baseline\" had actually already declined by 1.1 hours compared to pre-industrial agrarian times.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_155",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 48,
+   "size_mb": 7.011,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    9
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_164",
+  "category": "pdf",
+  "file_name": "Universal_Health_Coverage_in_Low-Income_Countries__Financing_Models__Lessons__and_Remaining_Gaps_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Universal_Health_Coverage_in_Low-Income_Countries__Financing_Models__Lessons__and_Remaining_Gaps_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "Text fact 12 outlines the three sequential steps of the Standardized Provider Payment Assessment Tool. When comparing this text description to Figure 6 ('Standardized Provider Payment Assessment Tool'), what specific payment options or methodologies are detailed in the chart that are omitted from the text's high-level summary?",
+  "gold_standard": "The text only lists the three broad sequential steps (Identify Payment Unit, Analyze Price-Setting Methodology, Evaluate Performance-Based Incentives). In contrast, Figure 6 additionally details specific options evaluated within the tool, which are: Fee-for-service, Capitation, Global budgets, Diagnosis-related groups (DRGs), Costing studies, and Historical budgets.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_164",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 62,
+   "size_mb": 1.802,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    16
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_165",
+  "category": "pdf",
+  "file_name": "Youth_Mental_Health_and_Digital_Overload__Social_Media__Sleep__and_Adolescent_Well-Being_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Youth_Mental_Health_and_Digital_Overload__Social_Media__Sleep__and_Adolescent_Well-Being_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text states that researchers cite 2012 as the inflection point where rates of sleep deprivation began a steep upward trajectory. Looking at Figure 10: Technology Adoption and Sleep Loss Over Time (2012-2023), what was the percentage of adolescents with insufficient sleep in 2012 compared to 2023, and does the chart data confirm this steep upward trend?",
+  "gold_standard": "The chart confirms the text's claim of a steep upward trajectory starting around 2012. According to Figure 10, insufficient sleep among adolescents was at 45% in 2012 and steadily increased to 73% by 2023, which correlates strongly with the expansion of smartphone ownership during the same period.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_165",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 48,
+   "size_mb": 1.625,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    17
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_17",
+  "category": "pdf",
+  "file_name": "Beyond_COVID__The_Expanding_Frontier_of_mRNA_Therapeutics_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Beyond_COVID__The_Expanding_Frontier_of_mRNA_Therapeutics_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_reception",
+  "test_query": "The rapid scale-up of COVID-19 mRNA vaccines to 3.0 billion doses by late 2022, achieved after an unprecedented 11-month development cycle, established a massive financial footprint for the industry. Looking beyond the pandemic's peak, how is the mRNA market valuation projected to change by 2030, and what specific financial adjustments account for this trajectory? Additionally, what new complex pathogens and chronic conditions is the scientific community targeting to drive this multi-billion dollar expansion?",
+  "gold_standard": "The mRNA market valuation is projected to grow from its 2021 pandemic peak of $50 billion to $72 billion by 2030. This financial trajectory accounts for an inevitable $7.5 billion post-COVID revenue drop, which will be more than offset by a massive $29.5 billion market expansion driven by diversification into non-COVID therapeutics. To achieve this growth and build upon the legacy of the 11-month COVID-19 vaccine development and its 3.0 billion administered doses, the scientific community is expanding mRNA applications to tackle complex pathogens like malaria, targeted oncology for cancer eradication, and chronic treatments for rare genetic disorders.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_17",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 57,
+   "size_mb": 1.769,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_24",
+  "category": "pdf",
+  "file_name": "Climate_Grief_and_Eco-Anxiety__The_Psychological_Toll_of_Environmental_Crisis_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Climate_Grief_and_Eco-Anxiety__The_Psychological_Toll_of_Environmental_Crisis_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "The field of environmental psychology has evolved significantly since Willy Hellpach first coined the term in 1911 to study how weather influences mood. Following this early observation, how did the theoretical equation introduced in 1936 and the academic milestone achieved in 1968 formally establish the discipline? Furthermore, how did the terminology shift in the 21st century to reflect modern environmental crises, specifically regarding the timeline from the conceptualization of localized environmental grief in 2003 to the broader cultural emergence of a new dominant term by 2017?",
+  "gold_standard": "Following Hellpach's 1911 introduction of the term, the discipline was formally established through Kurt Lewin's 1936 foundational equation B = f(P, E) (proposing behavior is a function of the person and their environment) and the establishment of the world's first doctoral program in environmental psychology at the City University of New York in 1968. In the 21st century, the terminology shifted to reflect acute crises: in 2003, Glenn Albrecht conceptualized 'solastalgia' to describe localized grief from environmental destruction (specifically researching coal mining and drought). By 2015, the broader term 'eco-anxiety' saw a sharp spike in prominence, eventually overtaking 'solastalgia' in frequency by 2017 and reaching its peak prominence in 2022.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_24",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 56,
+   "size_mb": 1.927,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_38",
+  "category": "pdf",
+  "file_name": "Deglobalization_and_Geoeconomic_Fragmentation__How_Trade_Blocs_Are_Reshaping_the_World_Economy_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Deglobalization_and_Geoeconomic_Fragmentation__How_Trade_Blocs_Are_Reshaping_the_World_Economy_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_reception",
+  "test_query": "The global economy has transitioned away from the unipolar Washington Consensus into a fragmented landscape of competing US, EU, and Chinese geoeconomic blocs, fundamentally altering the production networks originally rewired by China's 2001 WTO accession. How did China's domestic response to the 2008 financial crisis begin to undermine free-market dynamics, and what specific examples of supply chain restructuring in the US and EU illustrate the current shift toward mitigating geopolitical risks?",
+  "gold_standard": "China's response to the 2008 crisis undermined free-market dynamics through a massive $586 billion domestic stimulus program that heavily subsidized its state-owned enterprises. In the current fragmented landscape that replaced the Washington Consensus and the production networks established after China joined the WTO in 2001, the US and EU are restructuring to mitigate risks; this is illustrated by the US shifting reliance to Mexico (which now accounts for over 15 percent of US imports compared to 180 other nations contributing less than 3 percent each) and the EU moving away from its severe pre-2022 vulnerability of relying on Russia for 40 percent of its natural gas supply.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_38",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 8.389,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_42",
+  "category": "pdf",
+  "file_name": "Digital_Twins__Simulating_the_Physical_World_for_Industry__Cities__and_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Digital_Twins__Simulating_the_Physical_World_for_Industry__Cities__and_Medicine_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "The evolution of the digital twin concept spans several decades, beginning with NASA's use of 15 networked physical simulators to rescue astronauts during the Apollo 13 mission in 1970. Considering the 32-year gap that followed before Dr. Michael Grieves and John Vickers established the theoretical roots in 2002, when and by whom was the actual term 'Digital Twin' officially coined? Furthermore, what specific technological advancements between 2014 and 2017 finally allowed these theoretical models to dramatically accelerate into practical, widespread use?",
+  "gold_standard": "The term 'Digital Twin' was officially coined in 2010 by NASA's John Vickers in the NASA Draft Space Technology Roadmap. The dramatic acceleration of these theoretical models into practical use between 2014 and 2017 was driven by plummeting micro-sensor costs, cloud computing, and the explosive growth of the Internet of Things (IoT).",
+  "source": {
+   "qa_id": "SynthDocBench:complex_42",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 59,
+   "size_mb": 1.689,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_50",
+  "category": "pdf",
+  "file_name": "Epigenetics_and_the_Heritable_Environment__How_Stress__Nutrition__and_Toxins_Alter_Gene_Expression_Across_Generations_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Epigenetics_and_the_Heritable_Environment__How_Stress__Nutrition__and_Toxins_Alter_Gene_Expression_Across_Generations_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_reception",
+  "test_query": "The completion of the Human Genome Project in 2003 is recognized as a historical milestone that highlighted the limitations of strict genetic determinism, paving the way for a paradigm shift in how the scientific community views inheritance and the legacy of early biological theories. How did the 1984 discovery regarding mammalian pronuclei foreshadow this shift, and how do the methodologies of the 2001 Overkalix study and the 2005 Vinclozolin rat study collectively provide a nuanced vindication of the core idea behind Lamarck's 1809 publication?",
+  "gold_standard": "The 1984 discovery by Solter and McGrath foreshadowed the shift away from strict genetic determinism by proving genomic imprinting; they demonstrated that a mammalian embryo requires exactly one maternal and one paternal pronucleus to survive, meaning identical genetic sequences function differently depending on their parent of origin. This limitation of genetic determinism, formally highlighted by the Human Genome Project in 2003, is further supported by modern studies that provide a nuanced vindication of Lamarck's 1809 theory of inherited acquired characteristics. Specifically, the 2001 Overkalix study (which correlated the health outcomes of 1890, 1905, and 1920 cohorts with their ancestors' prepubertal food availability) and the 2005 Vinclozolin study (which showed reproductive abnormalities persisting at over 90% across four successive generations of rats) demonstrate that physiological adaptations to environmental stressors can indeed be passed down to subsequent generations, validating Lamarck's core concept.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_50",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 44,
+   "size_mb": 2.109,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_108",
+  "category": "pdf",
+  "file_name": "Solar_Geoengineering__Science__Risks__and_the_Contested_Governance_of_Climate_Intervention_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/legal/Solar_Geoengineering__Science__Risks__and_the_Contested_Governance_of_Climate_Intervention_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "How does the historical evolution of geoengineering field tests from 2011 to 2021 align with the proposed deployment altitudes for Stratospheric Aerosol Injection (SAI)? Given that global temperatures in 2023 reached unprecedented historical levels, how do the historical volcanic analogues of the 1991 Mount Pinatubo and Tambora eruptions demonstrate both the potential duration and the non-linear scalability of stratospheric cooling?",
+  "gold_standard": "The target altitude for geoengineering field tests evolved dramatically from 1 kilometer in the 2011 SPICE project to 20 kilometers in the 2021 SCoPEx project, which perfectly aligns with the proposed SAI deployment altitude of 20 to 25 kilometers. Against the backdrop of 2023 reaching approximately 1.45 degrees Celsius above pre-industrial levels to become the hottest year on record, historical volcanic analogues show that stratospheric aerosols remain suspended for a limited time, as seen when Pinatubo's 20 million tons of sulfur dioxide cooled the Earth by 0.5°C for nearly two years. However, scalability is non-linear and exhibits diminishing returns, as demonstrated by the historical Tambora eruption, which injected nearly four times the material (75 million tons) but only achieved a marginal additional cooling drop to 0.55°C.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_108",
+   "dataset": "SynthDocBench",
+   "domain": "legal",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 67,
+   "size_mb": 2.591,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_120",
+  "category": "pdf",
+  "file_name": "The_Erosion_of_Institutional_Trust__Why_People_Have_Stopped_Believing_in_Governments__Media__and_Science_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/The_Erosion_of_Institutional_Trust__Why_People_Have_Stopped_Believing_in_Governments__Media__and_Science_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Tracing the historical evolution of institutional trust from the mid-20th century to the present, how does the multi-decade decline in U.S. federal government trust since the early 1960s parallel the historical shifts in political polarization from the 1970s to the 2020s? Furthermore, following the primary catalyst event of the late-2000s, how has the trajectory of public faith in economic elites diverged by 2023 compared to the historical trend of Americans expressing zero confidence in mass media since the early 2000s?",
+  "gold_standard": "The historical decline in U.S. federal government trust, which plummeted from nearly 75% in the early 1960s to a historic low of 16% by spring 2023, directly parallels a severe, multi-decade increase in political polarization. Between the 1970s and the 2020s, Americans' ratings of their own political party remained stable at 75, but their ratings for the opposing party dropped significantly from 48 to 19, suggesting this deepening partisanship evolved alongside the collapse in federal trust. Furthermore, following the late-2000s global financial crisis—which served as the primary catalyst for eroding public faith in economic elites—the trajectory of business trust surprisingly rebounded over the next decade. By 2023, business emerged as the only global institution viewed as competent and ethical, commanding a 62% trust level. In stark contrast, over a similar historical period starting in the early 2000s, the percentage of Americans expressing zero confidence in mass media more than doubled, reaching a record high of 39% in 2023.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_120",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 1.655,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_158",
+  "category": "pdf",
+  "file_name": "US-China_Strategic_Rivalry__Trade__Technology__Military_Posture__and_Indo-Pacific_Competition_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/US-China_Strategic_Rivalry__Trade__Technology__Military_Posture__and_Indo-Pacific_Competition_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_reception",
+  "test_query": "The legacy of the 1979 Taiwan Relations Act legally obligated Washington to provide defensive arms to Taipei, a commitment easily backed by unipolar military dominance during the 1995-1996 crisis. How has China's subsequent development of specific regional denial capabilities impacted the US's ability to operate in the Indo-Pacific today? In response to this shifting military posture and to counter China's bilateral pacts, what specific diplomatic strategy did the US formalize in 2017, and what types of alliance structures is it currently building to maintain its regional influence?",
+  "gold_standard": "The US legal obligation to defend Taiwan, established by the 1979 Taiwan Relations Act, was easily supported during the 1995-1996 crisis due to US unipolar dominance; however, this strategic legacy has been severely impacted by China's modern development of Anti-Access/Area-Denial (A2/AD) capabilities, which challenge US military posture in the Indo-Pacific today. To counter this shifting military balance and China's reliance on targeted bilateral security pacts and the Belt and Road Initiative, the US formalized its Free and Open Indo-Pacific (FOIP) strategy in 2017. Under this strategy, the US has impacted regional diplomacy by building networked 'minilateral' alliances, such as the Quad and AUKUS, to sustain its influence and deterrence in the region.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_158",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 47,
+   "size_mb": 8.674,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_160",
+  "category": "pdf",
+  "file_name": "Universal_Basic_Income_in_Practice__Evidence_from_Global_Pilots_on_Labor_and_Well-Being_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Universal_Basic_Income_in_Practice__Evidence_from_Global_Pilots_on_Labor_and_Well-Being_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "When analyzing the quantitative data and methodological rigor of various basic income pilots, what remarkably consistent statistical pattern emerged regarding labor hour reductions for married men and women in the historical New Jersey and Seattle-Denver experiments? Conversely, what specific numerical imbalances and methodological challenges compromised the data reliability of the modern Finnish experiment, particularly when comparing its survey response rates to the Stockton Economic Empowerment Demonstration?",
+  "gold_standard": "In both the 1968 New Jersey experiment and the Seattle-Denver experiment, a remarkably consistent statistical pattern emerged: labor hours declined by exactly 9% for husbands/married men and 20% for wives/married women. Conversely, the modern Finnish experiment suffered from severe numerical and methodological issues, notably a massive sample imbalance with only 2,000 treatment participants compared to 173,000 eligible individuals in the control group. Furthermore, the Finnish trial's data reliability was compromised by the introduction of the Activation Model in January 2018 (exactly halfway through the trial) as a confounding variable, and it achieved a poor survey response rate of only 31% using uncompensated mail/phone methods, which pales in comparison to the 73% response rate achieved by the Stockton pilot's compensated and community-engaged approach.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_160",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 50,
+   "size_mb": 8.877,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_47",
+  "category": "pdf",
+  "file_name": "Algorithmic_Management_in_the_Workplace__Surveillance__Automation__and_Worker_Rights_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/legal/Algorithmic_Management_in_the_Workplace__Surveillance__Automation__and_Worker_Rights_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 3 ('Evolution of Workplace Surveillance Architectures (2019-2024)'), what is the overall trend in the adoption percentage for 'Autonomous Systems & Predictive Analytics' from 2019 to 2024?",
+  "gold_standard": "The adoption percentage for 'Autonomous Systems & Predictive Analytics' shows a continuous upward trend, rising steadily every year from 15% in 2019 to 65% in 2024.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_47",
+   "dataset": "SynthDocBench",
+   "domain": "legal",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 69,
+   "size_mb": 8.464,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    17
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_62",
+  "category": "pdf",
+  "file_name": "Big_Tech_Antitrust__Regulatory_Battles_Over_Search__Platforms__and_AI_in_the_US_and_EU_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/legal/Big_Tech_Antitrust__Regulatory_Battles_Over_Search__Platforms__and_AI_in_the_US_and_EU_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 6 ('Estimated Training Cost of Frontier AI Models (in Millions USD)'), what is the overall trend in training costs between 2019 and 2024?",
+  "gold_standard": "The estimated training costs show a continuous, exponential upward trend, rising consistently each year from $1.5 million in 2019 to a peak of $100 million in 2024.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_62",
+   "dataset": "SynthDocBench",
+   "domain": "legal",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 39,
+   "size_mb": 5.17,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    29
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_80",
+  "category": "pdf",
+  "file_name": "Central_Bank_Digital_Currencies__Design_Choices__Privacy_Trade-offs__and_Global_Adoption_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Central_Bank_Digital_Currencies__Design_Choices__Privacy_Trade-offs__and_Global_Adoption_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 16 ('Decline of Global Physical Cash Usage (2018-2035)'), what is the overall trend in cash as a percentage of global POS transaction value from 2018 to 2035?",
+  "gold_standard": "There is a consistent and sharp downward trend in global physical cash usage, dropping from 32% in 2018 to 16% in 2023, 9% in 2027, and projected to fall to just 4.5% by 2035.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_80",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 30,
+   "size_mb": 6.594,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    27
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_92",
+  "category": "pdf",
+  "file_name": "Climate_Shocks_and_Global_Food_System_Fragility__Supply_Chains__Yields__and_Famine_Risk_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Climate_Shocks_and_Global_Food_System_Fragility__Supply_Chains__Yields__and_Famine_Risk_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 3 ('Projected Global Maize Yield Trajectory Under High-Emission Scenarios (%)'), what is the overall trend in maize yield change from 2024 to 2030?",
+  "gold_standard": "The trend shows a steady, linear decline in global maize yields, dropping by exactly 4% each year, starting from 0% in 2024 and reaching -24% by 2030.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_92",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 47,
+   "size_mb": 1.312,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    6
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_122",
+  "category": "pdf",
+  "file_name": "Deep-Sea_Ecosystems_and_Marine_Biodiversity__Exploration__Vulnerability__and_Mining_Threats_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Deep-Sea_Ecosystems_and_Marine_Biodiversity__Exploration__Vulnerability__and_Mining_Threats_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 10 ('Shifts in Deep-Sea Endemism Estimates'), what is the overall pattern of change between historical and modern endemism estimates across the three featured ecosystems?",
+  "gold_standard": "The pattern shows a sharp downward shift for Seamounts (decreasing from 35% to 11%), while the endemism estimates for both Hydrothermal Vents (remaining at 80%) and Abyssal Plains (remaining at 5%) stayed completely stable over time.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_122",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 71,
+   "size_mb": 1.393,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    40
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_134",
+  "category": "pdf",
+  "file_name": "Democratic_Backsliding_and_the_Global_Retreat_of_Civil_Liberties_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Democratic_Backsliding_and_the_Global_Retreat_of_Civil_Liberties_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 6 ('Global Oil Prices Trajectory (1998-2008)'), what is the overall trend in the price per barrel of oil between 2002 and 2008?",
+  "gold_standard": "The price per barrel of oil shows a continuous, steep upward trend from 2002 ($22.81) to its peak in 2008 ($140.00).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_134",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 39,
+   "size_mb": 1.148,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    26
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_140",
+  "category": "pdf",
+  "file_name": "Demographic_Collapse__Falling_Birth_Rates__Population_Decline__and_Economic_Consequences_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Demographic_Collapse__Falling_Birth_Rates__Population_Decline__and_Economic_Consequences_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to the scatter plot in Figure 6 ('Workforce Aging vs. New Business Formation Rate'), what general trend or pattern exists between a country's workforce median age and its new business formation rate?",
+  "gold_standard": "There is a clear negative correlation (or inverse relationship) between the two variables: countries with a higher median workforce age generally exhibit lower new business formation rates. For example, Japan has the oldest workforce (48.4 years) and the lowest formation rate (4.5%), whereas countries with younger workforces like the USA (38.5 years) and the UK (40.2 years) have much higher formation rates (8.5% and 10.5%, respectively).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_140",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 49,
+   "size_mb": 6.786,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    36
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_172",
+  "category": "pdf",
+  "file_name": "Global_Value_Chains_and_Labor_Standards__Supply_Chain_Due_Diligence__Modern_Slavery__and_Fair_Trade_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Global_Value_Chains_and_Labor_Standards__Supply_Chain_Due_Diligence__Modern_Slavery__and_Fair_Trade_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_comparison",
+  "test_query": "Based on Figure 8 ('Compliant Tier-One vs. Shadow Facilities Socioeconomic Profile (Indexed)'), which socioeconomic indicator shows the largest gap in index score between Compliant Tier-One facilities and Shadow Facilities, and what are their respective scores?",
+  "gold_standard": "Structural Safety shows the largest gap, with Compliant Tier-One facilities scoring 100 and Shadow Facilities scoring 20.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_172",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 52,
+   "size_mb": 7.124,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    46
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_179",
+  "category": "pdf",
+  "file_name": "Graph_Neural_Networks__Learning_from_Relational_Data_in_Science_and_Industry_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/software_it/Graph_Neural_Networks__Learning_from_Relational_Data_in_Science_and_Industry_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 10 ('GCN Accuracy Degradation Due to Oversmoothing'), what is the overall trend in model accuracy as the number of network layers increases from 2 to 6+ layers?",
+  "gold_standard": "The model accuracy consistently decreases as the number of layers increases, dropping steadily from a peak of 82.5% at 2 layers down to 28.0% at 6+ layers.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_179",
+   "dataset": "SynthDocBench",
+   "domain": "software_it",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 44,
+   "size_mb": 1.556,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    35
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_206",
+  "category": "pdf",
+  "file_name": "Information_Warfare_and_Cognitive_Security__How_Disinformation_Shapes_Geopolitics_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Information_Warfare_and_Cognitive_Security__How_Disinformation_Shapes_Geopolitics_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 10 ('Primary Sources of News and Alerts in Ukraine (Pre-War vs. Late 2022)'), what trend is visible in the population's reliance on Telegram versus Traditional Television between the Pre-War period and Late 2022?",
+  "gold_standard": "Reliance on Telegram surged significantly from 20% Pre-War to 85% in Late 2022, while reliance on Traditional Television declined from 73% Pre-War to 42% in Late 2022.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_206",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 81,
+   "size_mb": 9.184,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    46
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_215",
+  "category": "pdf",
+  "file_name": "Is_the_AI_Bubble_Real__Evaluating_Hype__Valuations__and_the_Risk_of_a_Market_Correction_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Is_the_AI_Bubble_Real__Evaluating_Hype__Valuations__and_the_Risk_of_a_Market_Correction_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 6 ('OpenAI Private Market Valuation Trajectory (Billions USD)'), between which two consecutive timeframes did OpenAI experience the largest absolute increase in its valuation?",
+  "gold_standard": "The largest absolute increase occurred between Early 2023 and Early 2024, where the valuation grew by $57 billion (from $29 billion to $86 billion).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_215",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 37,
+   "size_mb": 1.496,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    22
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_251",
+  "category": "pdf",
+  "file_name": "Ocean_Geopolitics__Maritime_Disputes__Deep-Sea_Mining__and_the_Sea_as_Strategic_Arena_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Ocean_Geopolitics__Maritime_Disputes__Deep-Sea_Mining__and_the_Sea_as_Strategic_Arena_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 5 ('Escalation of Gray-Zone Tactics at Second Thomas Shoal'), what is the overall trend for the tracked tactics between the Pre-2023 and 2023-2024 periods, and which specific tactic shows the largest absolute increase in incidents?",
+  "gold_standard": "The overall trend is a significant escalation (increase) across all tracked tactics. Water Cannon Deployments show the largest absolute increase, rising by 13 incidents (from 2 in Pre-2023 to 15 in 2023-2024).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_251",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 40,
+   "size_mb": 1.03,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    12
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_254",
+  "category": "pdf",
+  "file_name": "On-Device_and_Edge_AI__Moving_Intelligence_Closer_to_the_User_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/software_it/On-Device_and_Edge_AI__Moving_Intelligence_Closer_to_the_User_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to the slope chart in Figure 3 ('Architectural Shift of AI Workloads (2012 vs 2025)'), what are the opposing trends for Centralized Cloud AI and Decentralized AI (Edge/Device) workload shares between 2012 and 2025?",
+  "gold_standard": "Centralized Cloud AI trends downward, decreasing from a 100 share in 2012 to 25 in 2025. Conversely, Decentralized AI (Edge/Device) trends upward, growing from a 0 share in 2012 to 75 in 2025.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_254",
+   "dataset": "SynthDocBench",
+   "domain": "software_it",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 63,
+   "size_mb": 0.893,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    15
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_266",
+  "category": "pdf",
+  "file_name": "Photonic_Computing__How_Light-Based_Systems_Are_Challenging_Silicon_Dominance_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Photonic_Computing__How_Light-Based_Systems_Are_Challenging_Silicon_Dominance_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 5 ('Data Center Interconnect Volume Forecast (2020-2030)'), in what year is the volume share of Hybrid Co-Packaged Optics (CPO) projected to exactly equal the volume share of Traditional Copper?",
+  "gold_standard": "The volume shares are projected to be exactly equal in the year 2026, with both Hybrid Co-Packaged Optics (CPO) and Traditional Copper at 50%.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_266",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 79,
+   "size_mb": 1.317,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    28
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_272",
+  "category": "pdf",
+  "file_name": "Platform_Governance_and_Social_Media_Regulation__Content__Algorithms__and_Teen_Safety_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/legal/Platform_Governance_and_Social_Media_Regulation__Content__Algorithms__and_Teen_Safety_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 3 ('Estimated Growth of Global Users Covered by EU-style Standards (Brussels Effect)'), what is the trend for 'Global Voluntary Spillover' from 2023 to 2026, and how does it contrast with 'EU Mandated Compliance'?",
+  "gold_standard": "From 2023 to 2026, 'Global Voluntary Spillover' shows a rapid upward trend, growing exponentially from a value of 10 to 200. In contrast, 'EU Mandated Compliance' remains completely flat at a value of 45 throughout the same period.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_272",
+   "dataset": "SynthDocBench",
+   "domain": "legal",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 42,
+   "size_mb": 0.955,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    18
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_275",
+  "category": "pdf",
+  "file_name": "Post-Quantum_Cryptography__Preparing_the_World_s_Encryption_for_the_Quantum_Era_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/software_it/Post-Quantum_Cryptography__Preparing_the_World_s_Encryption_for_the_Quantum_Era_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 1 ('Expert Predictions for Q-Day (Emergence of Cryptographically Relevant Quantum Computer)'), which predicted year range has the highest concentration of expert predictions, and how does the distribution trend before and after this peak?",
+  "gold_standard": "The highest concentration of expert predictions is in the 2035-2039 range with 35 predictions. The distribution trends upward leading to this peak (from 5 in 2025-2029 to 25 in 2030-2034) and then trends downward after the peak (dropping to 20 in 2040-2044 and 15 in 2045+).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_275",
+   "dataset": "SynthDocBench",
+   "domain": "software_it",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 32,
+   "size_mb": 1.398,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    2
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_284",
+  "category": "pdf",
+  "file_name": "Psychedelic-Assisted_Therapy__Clinical_Evidence__Regulatory_Status__and_Access_Challenges_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Psychedelic-Assisted_Therapy__Clinical_Evidence__Regulatory_Status__and_Access_Challenges_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 8 ('Racial and Ethnic Breakdown of Psychedelic Research Participants (1993-2017)'), what is the overall distribution pattern of participants' race and ethnicity?",
+  "gold_standard": "The distribution is heavily skewed toward White participants, who make up the vast majority at 82.3%. In contrast, minority groups represent a very small fraction of the population, with Black (2.5%), Hispanic/Latino (2.1%), and Indigenous (0.18%) participants each accounting for 2.5% or less.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_284",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 39,
+   "size_mb": 1.51,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    33
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_305",
+  "category": "pdf",
+  "file_name": "Science_Communication_and_Public_Trust__Why_Consensus_Fails_to_Persuade_and_What_Works_Instead_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Science_Communication_and_Public_Trust__Why_Consensus_Fails_to_Persuade_and_What_Works_Instead_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Looking at Figure 3 ('Rate of Climate Science Rejection by Political Identity and Scientific Literacy'), what trend is visible in the rate of climate science rejection among Conservatives as their scientific literacy increases?",
+  "gold_standard": "Among Conservatives, the rate of climate science rejection increases as scientific literacy increases, rising steadily from 45% at Low literacy to 60% at Medium literacy, and peaking at 75% at High literacy.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_305",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 35,
+   "size_mb": 7.875,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    5
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_314",
+  "category": "pdf",
+  "file_name": "Smart_Cities_and_Urban_Intelligence__IoT__Data__and_the_Future_of_Urban_Life_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Smart_Cities_and_Urban_Intelligence__IoT__Data__and_the_Future_of_Urban_Life_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "According to Figure 11 ('Proposed Mass Timber Building Heights Distribution'), what is the overall trend in the number of proposed buildings as the building height increases?",
+  "gold_standard": "There is a clear inverse relationship (downward trend); as the building height increases, the number of proposed buildings decreases, dropping from 15 buildings in the 1-10 stories bracket to just 3 buildings in the 21-30 stories bracket.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_314",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 48,
+   "size_mb": 1.061,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    34
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_364",
+  "category": "pdf",
+  "file_name": "The_Foreign_Aid_Contraction_and_Its_Human_Cost__Mortality__Food_Insecurity__and_Health_Access_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/The_Foreign_Aid_Contraction_and_Its_Human_Cost__Mortality__Food_Insecurity__and_Health_Access_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_comparison",
+  "test_query": "Based on Figure 9 ('Routine Immunization Coverage Rates: Pre- vs. Post-Contraction'), which region experienced the largest percentage point drop in immunization coverage between the pre-contraction (2019) and post-contraction (2022) periods?",
+  "gold_standard": "DRC (North Kivu/Ituri) experienced the largest drop, falling 47 percentage points from 95% in 2019 to 48% in 2022. (Compared to a 35-point drop in Nigeria and a 27-point drop in Somalia).",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_364",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 51,
+   "size_mb": 1.217,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    40
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_386",
+  "category": "pdf",
+  "file_name": "The_Informal_and_Gig_Economy__Scale__Protections__and_the_Future_of_Platform_Labor_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/The_Informal_and_Gig_Economy__Scale__Protections__and_the_Future_of_Platform_Labor_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Based on Figure 3 ('Frequency Distribution of Informal Employment Rates Globally'), what pattern is visible in the frequency of countries/regions across the different informal employment rate brackets?",
+  "gold_standard": "The distribution displays a bimodal pattern with peaks at the extremes. The highest frequency is in the 80-100% bracket (50 countries/regions), followed by a secondary peak in the 0-20% bracket (35), while the middle brackets dip, reaching a low of 20 in the 20-40% bracket.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_386",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 71,
+   "size_mb": 1.15,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    26
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__chart_v2_401",
+  "category": "pdf",
+  "file_name": "The_Psychology_of_Radicalization__Pathways_In__Evidence_on_Deradicalization__and_Online_Ecosystems_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/The_Psychology_of_Radicalization__Pathways_In__Evidence_on_Deradicalization__and_Online_Ecosystems_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "chart_trend_or_pattern",
+  "test_query": "Based on Figure 3 ('Age Distribution of Radicalized Individuals'), what pattern emerges regarding the percentage of radicalized individuals as age increases from the 15-19 age group through the 35+ age group?",
+  "gold_standard": "The percentage of radicalized individuals peaks at 35% for both the 15-19 and 20-24 age groups, and then displays a sharp, steady decline as age increases, dropping to 15% for ages 25-29, 7% for ages 30-34, and finally just 3% for ages 35 and older.",
+  "source": {
+   "qa_id": "SynthDocBench:chart_v2_401",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 31,
+   "size_mb": 5.614,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    4
+   ],
+   "answer_source_types": [
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_17",
+  "category": "pdf",
+  "file_name": "AI_Sovereignty_and_National_AI_Strategies__The_Global_Race_for_Domestic_AI_Capability_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/AI_Sovereignty_and_National_AI_Strategies__The_Global_Race_for_Domestic_AI_Capability_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text explicitly scores Taiwan's capability in advanced semiconductor manufacturing compared to the US and China. How does the text quantify Taiwan's dominance in this specific domain, and how does Figure 8 ('TSMC Market Dominance in Semiconductor Foundry (Late 2023)') complement this by showing the exact market share percentage that TSMC controls for advanced nodes?",
+  "gold_standard": "The text quantifies Taiwan's dominance by giving it a maximum score of 10 out of 10 in Advanced Logic Manufacturing (<5nm), which far outpaces the US (3) and China (4). Figure 8 complements this capability score by revealing the real-world market impact, showing that TSMC controls a near-monopoly of 90% of the global market for advanced nodes (5nm & 3nm).",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_17",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 50,
+   "size_mb": 6.631,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    35
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_20",
+  "category": "pdf",
+  "file_name": "AI_as_a_Lab_Partner__How_Machine_Learning_Is_Accelerating_Scientific_Discovery_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/software_it/AI_as_a_Lab_Partner__How_Machine_Learning_Is_Accelerating_Scientific_Discovery_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text states that machine learning algorithms are replacing 'slow physical high-throughput screening with efficient predictive models' (Fact 12). How does Figure 6 ('Comparison of Materials Discovery Approaches: Time vs. Output') complement this qualitative description by quantifying the difference in speed and output between AI models and traditional experimental methods?",
+  "gold_standard": "While the text provides a qualitative description that AI predictive models are more efficient than slow physical screening, Figure 6 quantitatively illustrates this massive gap. It shows that the AI model (GNoME) achieved an output of 380,000 stable materials in just 1 year, whereas the Traditional Experimental (Human Lab Equivalent) method would take an estimated 800 years to produce the exact same output.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_20",
+   "dataset": "SynthDocBench",
+   "domain": "software_it",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 68,
+   "size_mb": 8.082,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    37
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_26",
+  "category": "pdf",
+  "file_name": "Adapting_to_Extreme_Weather__Infrastructure_Resilience_in_a_Changing_Climate_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Adapting_to_Extreme_Weather__Infrastructure_Resilience_in_a_Changing_Climate_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text describes the probability of catastrophic failure for coastal electrical substations increasing exponentially from 5% at a 1.0-meter flood depth to 95% at a 3.5-meter flood depth. How does Figure 2 ('Coastal Electrical Substation Failure Probabilities by Flood Depth') complement this description to better illustrate the non-linear nature of the risk?",
+  "gold_standard": "While the text only provides the minimum (1.0m at 5%) and maximum (3.5m at 95%) failure probabilities, Figure 2 complements this by showing an intermediate data point: at a 2.5-meter flood depth, the failure probability is 50%. This middle data point visually maps the exponential, non-linear curve described in the text, showing how rapidly the risk escalates between 2.5m and 3.5m compared to 1.0m and 2.5m.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_26",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 81,
+   "size_mb": 8.393,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    21
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_29",
+  "category": "pdf",
+  "file_name": "Addiction_and_Substance_Use_Disorders__Neuroscience__the_Opioid_Crisis__and_the_Case_for_Harm_Reduction_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Addiction_and_Substance_Use_Disorders__Neuroscience__the_Opioid_Crisis__and_the_Case_for_Harm_Reduction_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text describes the efficacy of Medication-Assisted Treatment (MAT), noting it reduces all-cause mortality by 50% and overdose mortality at 1 year by 59%. How does Figure 6 ('Public Health and Mortality Reductions via Non-Abstinence Interventions') visually represent these MAT statistics numerically, and what additional intervention metric (specifically regarding disease transmission) does the chart provide that is absent from this specific text fact?",
+  "gold_standard": "Figure 6 represents the MAT statistics as negative values to denote the reductions, showing -50 for 'All-cause mortality (MAT)' and -59 for 'Overdose mortality at 1 year (MAT)'. Additionally, the chart provides a metric for 'HIV/HCV Transmission (SSPs)', showing a -50 value for disease transmission reduction, which is not mentioned in the text fact about MAT.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_29",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 1.16,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    23
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_34",
+  "category": "pdf",
+  "file_name": "Agentic_Commerce__How_AI_Is_Transforming_the_Way_We_Shop_and_Purchase_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/software_it/Agentic_Commerce__How_AI_Is_Transforming_the_Way_We_Shop_and_Purchase_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text states that global e-commerce sales reached approximately $150 billion in 1999. By integrating this historical fact with the 2026 projections from Figure 1 ('Projected Leap in Global E-commerce Sales (2020-2026)'), what is the absolute difference in total sales value between the 1999 historical figure and the 2026 projection?",
+  "gold_standard": "The text notes that 1999 global e-commerce sales were $150 billion ($0.15 trillion). Figure 1 shows that the projected global sales for 2026 is $8.5 trillion. Therefore, the absolute difference in total value between 1999 and the 2026 projection is $8.35 trillion (or $8,350 billion).",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_34",
+   "dataset": "SynthDocBench",
+   "domain": "software_it",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 37,
+   "size_mb": 1.531,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    4
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_112",
+  "category": "pdf",
+  "file_name": "Decentralized_Finance_and_Digital_Assets__Regulation__Adoption__and_the_Road_Ahead_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Decentralized_Finance_and_Digital_Assets__Regulation__Adoption__and_the_Road_Ahead_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "Based on the historical context provided in the text regarding the 2016 smart contract vulnerability, and the 2022 data in Figure 11: 2022 Cryptocurrency Hacks by Platform Type (Billions USD), what is the monetary difference between the amount stolen in the 2016 DAO hack and the total stolen from DeFi protocols in 2022?",
+  "gold_standard": "According to the text, the 2016 DAO hack resulted in a $50 million theft. Figure 11 shows that in 2022, $2.54 billion ($2,540 million) was stolen from Decentralized Finance (DeFi) Protocols. Therefore, the total amount stolen from DeFi protocols in 2022 was $2.49 billion greater than the amount stolen in the 2016 DAO hack.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_112",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 68,
+   "size_mb": 0.995,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    55
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_115",
+  "category": "pdf",
+  "file_name": "Decision-Making_Under_Deep_Uncertainty__Behavioral_Science_and_Its_Implications_for_Policy_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Decision-Making_Under_Deep_Uncertainty__Behavioral_Science_and_Its_Implications_for_Policy_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text notes that implementing structured debiasing techniques like reference class forecasting results in a 40 percent reduction in forecasting errors for cost overruns and timeline delays. By integrating this with Figure 3 ('Impact of Reference Class Forecasting on Error Rates (40% Reduction)'), what were the exact initial error rate values for cost overruns and timeline delays before this reduction was applied, and what are their final values?",
+  "gold_standard": "According to the metadata in Figure 3, the initial error rate for cost overruns was 102, which was reduced to a final value of 59. The initial error rate for timeline delays was 98, which was reduced to a final value of 61.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_115",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 34,
+   "size_mb": 1.312,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    10
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_120",
+  "category": "pdf",
+  "file_name": "Deep-Sea_Ecosystems_and_Marine_Biodiversity__Exploration__Vulnerability__and_Mining_Threats_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Deep-Sea_Ecosystems_and_Marine_Biodiversity__Exploration__Vulnerability__and_Mining_Threats_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text states that global conservation frameworks aim to protect 30 percent of the ocean by 2030. Based on Figure 14 ('Projected Growth in High-Seas Marine Protection (30x30 Initiative)'), does the most optimistic projection confirm that this target will be met, and what is the projected maximum protection level?",
+  "gold_standard": "No, the chart shows that the target will not be fully met. According to Figure 14, even with optimistic additions, the 'Optimistic Projection' only reaches a total of 27.5%, which falls 2.5% short of the 30% goal mentioned in the text.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_120",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 71,
+   "size_mb": 1.393,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    67
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_127",
+  "category": "pdf",
+  "file_name": "Democratic_Backsliding_Around_the_World__Patterns__Causes__and_What_Can_Be_Done_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Democratic_Backsliding_Around_the_World__Patterns__Causes__and_What_Can_Be_Done_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text notes that between 2012 and 2022, the Political Polarization Index rose significantly in several nations, explicitly mentioning ending scores for Turkey, Hungary, Brazil, and the USA. By integrating this context with the trend data in Figure 5 ('Rising Political Polarization Index (2012-2022)'), which of these highlighted countries experienced the steepest relative increase by doubling its score over the decade, and what was its exact starting value?",
+  "gold_standard": "Based on the trend data in Figure 5, Brazil experienced the steepest relative increase. It doubled its polarization score from a starting value of 1.8 in 2012 to reach the 3.6 ending score mentioned in the text.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_127",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 59,
+   "size_mb": 6.656,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    20
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_136",
+  "category": "pdf",
+  "file_name": "Demographic_Collapse__Falling_Birth_Rates__Population_Decline__and_Economic_Consequences_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Demographic_Collapse__Falling_Birth_Rates__Population_Decline__and_Economic_Consequences_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text mentions that by the end of 2023, South Korea's total fertility rate crashed to 0.72. Using the historical data from Figure 1 ('South Korea's Rapid Demographic Shift (1960-1983)'), what was the total numerical decrease in South Korea's fertility rate between 1960 and 2023?",
+  "gold_standard": "According to Figure 1, South Korea's fertility rate was 6.0 in 1960. Subtracting the 2023 rate of 0.72 provided in the text, the total numerical decrease in the fertility rate over this 63-year period is 5.28 children per woman.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_136",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 49,
+   "size_mb": 6.786,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    9
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_137",
+  "category": "pdf",
+  "file_name": "Demographic_Collapse__Falling_Birth_Rates__Population_Decline__and_Economic_Consequences_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Demographic_Collapse__Falling_Birth_Rates__Population_Decline__and_Economic_Consequences_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text provides the national average age for first-time mothers in the United States for 1970 and 2022. How does Figure 3 ('Average Age of First-Time Mothers: 1970 vs. 2022') expand on this data regarding the United States, and what is the difference in the 2022 average age between the national data described in the text and the specific regional subgroup shown in the chart?",
+  "gold_standard": "While the text only provides the US national average (27.3 years in 2022), Figure 3 expands on this by including a specific subgroup for 'US Major Urban Centers.' The chart shows the 2022 average age for these urban centers is 30.5 years, which is 3.2 years higher than the national average of 27.3 years mentioned in the text.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_137",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 49,
+   "size_mb": 6.786,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    21
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_153",
+  "category": "pdf",
+  "file_name": "Extreme_Heat__Urban_Heat_Islands__and_the_Limits_of_Adaptation_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Extreme_Heat__Urban_Heat_Islands__and_the_Limits_of_Adaptation_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text describes the August 2003 European heat wave as a historic five-sigma event that resulted in an estimated 70,000 fatalities. According to Figure 12 ('European Heatwave Mortality: 2003 vs 2022'), how many fatalities occurred during the 2022 heatwave, and does the chart suggest that modern adaptation has drastically eliminated heatwave mortality compared to the 2003 baseline?",
+  "gold_standard": "The text establishes the 2003 heat wave as a historically severe event causing 70,000 deaths. Figure 12 shows that the 2022 heatwave still resulted in 61,000 fatalities. This confirms that while there was a slight decrease, modern adaptation has not drastically eliminated mortality, demonstrating the limits of human adaptation compared to the extreme 2003 baseline.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_153",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 61,
+   "size_mb": 7.151,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    36
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_157",
+  "category": "pdf",
+  "file_name": "Federated_Learning_and_Privacy-Preserving_Machine_Learning_in_Sensitive_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/software_it/Federated_Learning_and_Privacy-Preserving_Machine_Learning_in_Sensitive_Domains_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text notes that Homomorphic Encryption imposes a massive computational bottleneck with a maximum operational overhead multiplier of up to 1,000,000x compared to plaintext processing. According to Figure 9 ('Reduction of Fully Homomorphic Encryption (FHE) Overhead'), what specific hardware technology is projected to help solve this bottleneck by 2032, and what will the new overhead value be?",
+  "gold_standard": "By 2032, Figure 9 shows that '2032 Photonic Chips' are projected to reduce the FHE overhead to just 5x, a massive decrease from the 1,000,000x maximum bottleneck currently described in the text.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_157",
+   "dataset": "SynthDocBench",
+   "domain": "software_it",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 89,
+   "size_mb": 7.959,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    84
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_160",
+  "category": "pdf",
+  "file_name": "Forced_Displacement_and_the_Global_Refugee_Crisis__Drivers__Policies__and_Human_Costs_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Forced_Displacement_and_the_Global_Refugee_Crisis__Drivers__Policies__and_Human_Costs_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text notes that developing nations bear an asymmetrical burden, sheltering about 76% of displaced populations, and specifically mentions that 22.8 million refugees are in nations with a GDP per capita between $0 and $5,000. Based on Figure 5 ('Global Refugee Population Distribution by Host Nation GDP per Capita (Millions)'), how many additional refugees are hosted by lower-middle income nations in the $5k-$15k bracket, and what is the combined total for these two lowest income brackets?",
+  "gold_standard": "According to Figure 5, an additional 7.6 million refugees are hosted by nations in the $5k-$15k bracket. Combined with the 22.8 million in the $0-$5k bracket mentioned in the text, these two lowest income brackets host a total of 30.4 million refugees.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_160",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 57,
+   "size_mb": 1.34,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    29
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_193",
+  "category": "pdf",
+  "file_name": "Humanoid_Robots_Enter_the_Workforce__Technology__Capabilities__and_Societal_Implications_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Humanoid_Robots_Enter_the_Workforce__Technology__Capabilities__and_Societal_Implications_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text states that the 1939 humanoid robot Elektro weighed 265 pounds. By integrating this historical fact with the data in Figure 8 ('Weights of Leading Humanoid Robots'), how much lighter is the heaviest modern leading humanoid robot compared to Elektro?",
+  "gold_standard": "According to Figure 8, the heaviest modern leading humanoid robot is Boston Dynamics' Atlas, which weighs 196 pounds. Compared to the 1939 Elektro robot, which the text states weighed 265 pounds, Atlas is 69 pounds lighter.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_193",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 56,
+   "size_mb": 1.534,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    40
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_225",
+  "category": "pdf",
+  "file_name": "Moral_Psychology_and_Moral_Development__How_Ethical_Intuitions_Form__Vary__and_Can_Be_Changed_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Moral_Psychology_and_Moral_Development__How_Ethical_Intuitions_Form__Vary__and_Can_Be_Changed_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text claims that Strong Liberals largely reject Loyalty, Authority, and Sanctity (scoring around 1.4-1.6), while Strong Conservatives display an evenly distributed moral matrix, scoring consistently around 3.05 to 3.1 across all measured foundations. Looking at Figure 4 ('Average Moral Foundation Scores by Political Group'), what are the exact scores for both groups on the 'Loyalty' foundation, and does the chart confirm the text's claim about conservative consistency across all six foundations?",
+  "gold_standard": "According to Figure 4, Strong Liberals score exactly 1.6 on the Loyalty foundation, while Strong Conservatives score 3.1. The chart confirms the text's claim about conservative consistency, showing that Conservatives score exactly 3.1 across all six measured foundations (Care, Fairness, Loyalty, Authority, Sanctity, and Liberty).",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_225",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 53,
+   "size_mb": 1.186,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    21
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_297",
+  "category": "pdf",
+  "file_name": "Retrieval-Augmented_Generation__Grounding_AI_Outputs_in_Real-World_Knowledge_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Retrieval-Augmented_Generation__Grounding_AI_Outputs_in_Real-World_Knowledge_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text states that training a frontier large language model frequently exceeds $100 million in compute costs. Does Figure 5 ('Distribution of Compute Costs for Fine-Tuning 70B Parameter Models') confirm these exact costs for enterprise projects, or does it add nuance about a different type of model training?",
+  "gold_standard": "Figure 5 adds nuance by illustrating that fine-tuning an existing model is vastly cheaper than the $100 million required to train a frontier model from scratch (as stated in the text). The chart shows that for fine-tuning a 70B parameter model, the peak compute cost falls squarely in the $60k-$80k bracket (representing 45 projects), which is a fraction of the cost of training a frontier model.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_297",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 56,
+   "size_mb": 1.201,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    24
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_315",
+  "category": "pdf",
+  "file_name": "Software_Supply_Chain_Security__Risks__Attacks__and_Defense_Strategies_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/software_it/Software_Supply_Chain_Security__Risks__Attacks__and_Defense_Strategies_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_verify_with_chart",
+  "test_query": "The text states that pre-existing open-source and third-party components comprise up to 80% of modern software codebases. Does Figure 10 ('Commercial Codebases Containing Open-Source Components') confirm this exact 80% figure, or does it add nuance regarding the prevalence of open-source components?",
+  "gold_standard": "The chart adds nuance by showing a higher figure for a different metric. While the text states that open-source components make up to 80% of the actual code *volume* within modern codebases, Figure 10 shows that 96% of commercial codebases *contain* open-source components, illustrating that almost all commercial software relies on it to some degree, even if it doesn't make up 80% of every individual codebase.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_315",
+   "dataset": "SynthDocBench",
+   "domain": "software_it",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 72,
+   "size_mb": 1.047,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    59
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_344",
+  "category": "pdf",
+  "file_name": "The_AI_Chip_Race__GPU__TPU__and_Custom_Silicon_Architectures_at_Scale_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/The_AI_Chip_Race__GPU__TPU__and_Custom_Silicon_Architectures_at_Scale_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text notes that both NVIDIA and Google have high software ecosystem lock-in, but contrast sharply on Total Cost of Ownership (TCO) reduction, with NVIDIA placing a low priority on it. How does Figure 3 ('Strategic Economic Models: NVIDIA vs. AMD vs. Google') complement this text by quantifying their TCO reduction scores and revealing their contrasting approaches to Hardware Profit Margin?",
+  "gold_standard": "While the text qualitatively describes their TCO priorities, Figure 3 quantifies this by giving Google a top score of 3 for TCO Reduction compared to NVIDIA's lowest score of 1. Furthermore, the chart reveals a new dimension not explicitly detailed in the text: Google has a low Hardware Profit Margin score of 1, whereas NVIDIA prioritizes it with a high score of 3.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_344",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 46,
+   "size_mb": 4.865,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    11
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_364",
+  "category": "pdf",
+  "file_name": "The_Global_Housing_Crisis__Land_Economics__Financialization__and_the_Affordability_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/The_Global_Housing_Crisis__Land_Economics__Financialization__and_the_Affordability_Collapse_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text notes that the global urban population is projected to grow by 2.5 billion by a specific year, intensifying the housing crisis. According to Figure 16 ('Projected Global Sea Level Rise (Inches)'), what will be the projected global sea level rise in inches during that exact same year?",
+  "gold_standard": "The text states that the urban population will grow by 2.5 billion by the year 2050. Integrating this with Figure 16, the projected global sea level rise for the year 2050 is 11 inches.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_364",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 34,
+   "size_mb": 8.322,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    34
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_404",
+  "category": "pdf",
+  "file_name": "The_Science_of_Consciousness__Theories__Experiments__and_the_Hard_Problem_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/The_Science_of_Consciousness__Theories__Experiments__and_the_Hard_Problem_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_compare_representations",
+  "test_query": "The text explicitly details the compatibility scores of Giulio Tononi's Integrated Information Theory (IIT) with various philosophical stances, noting its uniquely high alignment with Panpsychism. When looking at Figure 3 ('Alignment Between Scientific Models and Philosophical Entities'), how do the compatibility scores for Panpsychism in the other two scientific frameworks (Global Workspace and Predictive Processing) compare to IIT's score?",
+  "gold_standard": "The text notes that Integrated Information Theory (IIT) has a high compatibility score of 85 with Panpsychism. Figure 3 reveals a stark contrast with the other frameworks, showing that both Global Workspace and Predictive Processing have drastically lower compatibility scores of only 10 with Panpsychism.",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_404",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 40,
+   "size_mb": 1.244,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    5
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__cross_modal_v2_421",
+  "category": "pdf",
+  "file_name": "Wealth_Concentration_and_Generational_Inequality__The_Economics_of_a_Divided_Society_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Wealth_Concentration_and_Generational_Inequality__The_Economics_of_a_Divided_Society_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "cross_modal_integrate_sources",
+  "test_query": "The text states that the bottom 50 percent of the global population collectively owns a mere 1.2 percent of global wealth. According to Figure 12 ('Total U.S. Household Wealth Distribution'), how does the wealth share of the bottom 50 percent of U.S. households compare to this global statistic?",
+  "gold_standard": "According to Figure 12, the bottom 50% of U.S. households hold 2.6% of total U.S. wealth. By integrating these sources, we can see that while wealth inequality is extreme in both cases, the bottom half of the U.S. population holds a slightly larger share of their national wealth (2.6%) compared to the bottom half of the global population's share of global wealth (1.2%).",
+  "source": {
+   "qa_id": "SynthDocBench:cross_modal_v2_421",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 45,
+   "size_mb": 1.627,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": [
+    31
+   ],
+   "answer_source_types": [
+    "text",
+    "chart"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_0",
+  "category": "pdf",
+  "file_name": "ADHD__Neurodivergence__and_Identity__Diagnosis_Debates_and_the_Neurodiversity_Movement_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/ADHD__Neurodivergence__and_Identity__Diagnosis_Debates_and_the_Neurodiversity_Movement_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "The conceptualization of ADHD has evolved significantly since Sir George Frederic Still first described the behavior of 43 children as a 'defect of moral control' in 1902. How did the medical understanding and naming of the condition change between its first biological validation in 1937 and its formal DSM-II recognition in 1968? Furthermore, how did the diagnostic criteria established in the 1994 DSM-IV historically impact diagnosis rates, and what modern event between 2020 and 2021 mirrored this specific historical surge?",
+  "gold_standard": "Between 1937, when psychiatrist Charles Bradley provided the first empirical evidence of a biological basis by administering the stimulant Benzedrine to 30 children to improve their academic performance and emotional regulation, and 1968, the condition evolved to be formally recognized by the American Psychiatric Association in the DSM-II under the diagnosis 'Hyperkinetic Reaction of Childhood.' Decades later, the 1994 DSM-IV established criteria requiring 6 out of 9 symptoms of either inattention or hyperactivity-impulsivity, which historically drove a massive expansion in diagnoses. This historical impact was directly mirrored between 2020 and 2021, when the COVID-19 pandemic and digital discourse drove a 1.0% surge in adult ADHD diagnostic rates.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_0",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 33,
+   "size_mb": 1.716,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_4",
+  "category": "pdf",
+  "file_name": "AI-Accelerated_Materials_Discovery__New_Superconductors__Batteries__and_Smart_Surfaces_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/AI-Accelerated_Materials_Discovery__New_Superconductors__Batteries__and_Smart_Surfaces_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "Researchers are currently navigating a chemical universe containing over 10^100 possible crystalline structures, a scale that historically limited traditional quantum mechanical simulations to only a few dozen atoms due to specific scaling issues. How does the volume of Google DeepMind's recent AI predictions compare to the sizes of the largest and smallest major high-throughput materials databases? Additionally, what is the exact mathematical scaling limitation that made traditional methods inadequate for this vast structural space?",
+  "gold_standard": "Traditional Density Functional Theory (DFT) calculations scale cubically with the number of atoms, which severely limited simulations to only a few dozen atoms when trying to explore the 10^100 possible crystalline structures. In contrast, modern AI vastly accelerates this process: Google DeepMind's GNoME predicted 2.2 million new crystal structures. This single AI prediction effort dwarfs the smallest major database, the Materials Project (150,000 entries), and rivals the historically accumulated volume of the dominant database, AFLOW, which contains 3.5 million entries.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_4",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 44,
+   "size_mb": 1.187,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_16",
+  "category": "pdf",
+  "file_name": "AI_Sovereignty_and_National_AI_Strategies__The_Global_Race_for_Domestic_AI_Capability_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/AI_Sovereignty_and_National_AI_Strategies__The_Global_Race_for_Domestic_AI_Capability_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "Although 'compute' is a mandatory pillar for true AI sovereignty, fulfilling this requirement necessitates overcoming massive physical infrastructure and manufacturing bottlenecks. Quantitatively, how do the power demands per server rack and the energy distribution in an optimized facility compare between sovereign AI clusters and legacy data centers? Additionally, based on the advanced logic manufacturing scores for sub-5nm chips, why must the United States rely on specific performance thresholds like 4,800 TOPS for export controls rather than leveraging its own domestic manufacturing supremacy to restrict rival nations?",
+  "gold_standard": "Fulfilling the 'compute' pillar of AI sovereignty requires a massive infrastructure shift, as sovereign AI clusters demand 40 to 120 kW per server rack, which is significantly higher than the 5 to 10 kW required for legacy data centers. In an optimized sovereign AI facility with a Power Usage Effectiveness (PUE) of 1.1, 91% of this massive energy footprint is efficiently directed to computing equipment, leaving only 9% for cooling and infrastructure overhead. Regarding manufacturing bottlenecks, the US cannot leverage domestic supremacy because it scores only a 3 out of 10 in Advanced Logic Manufacturing (<5nm), while Taiwan holds a monopoly with a score of 10, and China scores a 4. Consequently, the US must rely on supply chain leverage by implementing export controls targeting microchips capable of performing over 4,800 Tera Operations Per Second (TOPS) to restrict rival nations' access to cutting-edge hardware.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_16",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 50,
+   "size_mb": 6.631,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_27",
+  "category": "pdf",
+  "file_name": "Addiction_and_Substance_Use_Disorders__Neuroscience__the_Opioid_Crisis__and_the_Case_for_Harm_Reduction_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Addiction_and_Substance_Use_Disorders__Neuroscience__the_Opioid_Crisis__and_the_Case_for_Harm_Reduction_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Between 2011 and 2021, the global landscape of drug use disorders underwent significant changes, consistently outpacing population growth. Considering the staggering percentage increase in global drug use disorders during this decade and the resulting 2021 totals, how did the economic and mortality burden of the opioid epidemic specifically manifest in the United States around the end of this period (2020-2021)? Furthermore, looking back at the beginning of this timeline in 2011, what specific localized evidence demonstrated the efficacy of harm reduction facilities in preventing fatal overdoses?",
+  "gold_standard": "Between 2011 and 2021, the number of people globally suffering from drug use disorders increased by 23%, resulting in 39.5 million individuals suffering from these disorders by 2021. Near the end of this timeline, the United States experienced a massive burden from the opioid epidemic: economically, it cost the equivalent of 7% of the US Gross Domestic Product in 2020, and in terms of mortality, synthetic opioids accounted for 70,000 overdose deaths in 2021. Conversely, at the beginning of this decade, a 2011 Lancet study provided strong evidence for harm reduction, showing that fatal overdoses decreased by 35% within a 500-meter radius of Vancouver's Insite supervised injection facility, compared to only a 9% decrease in the rest of the city.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_27",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 1.16,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_52",
+  "category": "pdf",
+  "file_name": "Asset_Bubbles_and_Financial_Stability__Risks_Across_Equity__Real_Estate__and_Venture_Capital_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Asset_Bubbles_and_Financial_Stability__Risks_Across_Equity__Real_Estate__and_Venture_Capital_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "Modern financial stability analysis relies heavily on quantitative metrics, ranging from macroeconomic debt profiles to the structural weighting of the Composite Speculative Bubble Index and equity market concentration. How do the specific debt-to-GDP ratios and credit gaps of China and the Eurozone quantitatively contrast to demonstrate their polarized risk states? Furthermore, given the specific percentage weights assigned to behavioral heuristics versus fundamental disconnects in the bubble index, what exact volumes of data are ingested to track these behavioral drivers, and what was the precise statistical breakdown of capital concentration in the S&P 500 by early 2024?",
+  "gold_standard": "China and the Eurozone exhibit highly polarized quantitative risk states: China has a high-risk profile with a 295% total debt-to-GDP ratio and a positive 12.5% credit-to-GDP gap, whereas the Eurozone maintains a low-risk environment with a 205% total debt-to-GDP ratio and a negative credit-to-GDP gap of -1.5%. In tracking speculative bubbles, the Composite Speculative Bubble Index assigns a 60% weight to behavioral heuristics (like sentiment and herding) and only 40% to fundamental disconnects. To measure these heavily weighted behavioral drivers, analysts ingest 50 million units of unstructured text data from retail investor social media posts, which is 20 times greater than the 2.5 million financial news articles analyzed. Meanwhile, quantitative analysis of equity concentration shows that by early 2024, the top 10 mega-cap stocks in the S&P 500 accounted for 33% of the index's total market capitalization, leaving 67% for the remaining 490 stocks.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_52",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 31,
+   "size_mb": 6.635,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_105",
+  "category": "pdf",
+  "file_name": "Dark_Matter__Cosmological_Tensions__and_Anomalies_Challenging_the_Standard_Model_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Dark_Matter__Cosmological_Tensions__and_Anomalies_Challenging_the_Standard_Model_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Tracing the timeline of our understanding of the universe, how does the chronological sequence of early cosmological events—from the initial singularity to the epoch that produced the 2.725 Kelvin radiation we observe today—compare to the historical timeline of human discoveries in the 1970s? Specifically, what major theoretical framework matured and what conflicting astrophysical observation was made during that same decade, and what subsequent particle discovery in 2012 completed the aforementioned theoretical framework?",
+  "gold_standard": "The cosmological timeline begins with a hot, dense singularity approximately 13.8 billion years ago, followed roughly 380,000 years later by the epoch of recombination, which produced the Cosmic Microwave Background radiation that currently permeates the universe at 2.725 Kelvin. Fast forward to human history in the 1970s, two major contrasting developments occurred: the Standard Model of Particle Physics reached its mature theoretical form, while Vera Rubin and Kent Ford's observations of the Andromeda galaxy revealed a massive 155 km/s velocity gap at a 30 kpc radial distance, challenging standard physics. Later, in 2012, the Standard Model framework was further solidified by the discovery of the Higgs boson, measuring approximately 125.1 GeV, at the Large Hadron Collider.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_105",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 50,
+   "size_mb": 1.479,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_118",
+  "category": "pdf",
+  "file_name": "Deep-Sea_Ecosystems_and_Marine_Biodiversity__Exploration__Vulnerability__and_Mining_Threats_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Deep-Sea_Ecosystems_and_Marine_Biodiversity__Exploration__Vulnerability__and_Mining_Threats_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "The deep sea constitutes 95 percent of the planet's habitable biosphere by volume and represents a massive carbon sink, yet it receives very little surface carbon, prompting unique biological adaptations in its upper zones. Given the severe energy limitations of this environment, what percentage of surface carbon actually reaches the deep seafloor, and what specific adaptation is utilized by the vast majority of pelagic organisms in the zone that extends from 200 to 4,000 meters? Furthermore, considering that the subsequent depth zone covers half of the global ocean floor, what are the respective speeds of the robotic vehicles used to acoustically map versus systematically sample these massive, nutrient-poor environments?",
+  "gold_standard": "Only 1 to 3 percent of surface carbon production reaches the deep seafloor, which stores roughly 38,000 gigatons of carbon. To survive in this energy-limited environment, an estimated 90 percent of pelagic organisms in the bathyal zone (200 to 4,000 meters) possess some form of bioluminescence. Below this, the abyssal zone (4,000 to 6,000 meters) covers 50 percent of the global ocean floor; exploring these vast areas requires Autonomous Underwater Vehicles (AUVs) traveling at 3 knots for high-resolution acoustic mapping, and tethered Remotely Operated Vehicles (ROVs) operating at a much slower 0.5 knots for systematic sampling.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_118",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 71,
+   "size_mb": 1.393,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_125",
+  "category": "pdf",
+  "file_name": "Deglobalization_and_the_New_Trade_Architecture__Blocs__Decoupling__and_Reshoring_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Deglobalization_and_the_New_Trade_Architecture__Blocs__Decoupling__and_Reshoring_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_reception",
+  "test_query": "China's December 11, 2001 accession to the WTO left a massive legacy on the global economy by fundamentally rewiring global manufacturing and helping drive global trade to an all-time historical peak by 2008. However, how did the subsequent geopolitical impact of China's 2015 industrial policy shift and the UK's June 2016 Brexit vote influence the structural nature of global trade restrictions by 2022? Furthermore, what specific types of state interventions became the dominant form of these new restrictions as a result of this shifting global reception to free trade?",
+  "gold_standard": "China's 2001 WTO accession left a legacy of accelerated global economic integration, pushing global trade from 39% in 1990 to an all-time peak of 61% of GDP in 2008. However, the global reception to this integration eventually soured, leading to a protectionist impact driven by China's 2015 'Made in China 2025' initiative for high-tech dominance and the UK's June 2016 Brexit vote rejecting regional integration. As a direct impact of these nationalist shifts, the structural nature of trade protectionism fundamentally changed by 2022, with the majority (51%) of new global trade restrictions taking the form of state subsidies, export controls, and localized industrial policies, thereby eclipsing traditional import tariffs.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_125",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 34,
+   "size_mb": 5.396,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_147",
+  "category": "pdf",
+  "file_name": "Ethics_of_Global_Health_Resource_Allocation__Fairness__Scarcity__and_the_Distribution_of_Life-Saving_Interventions_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Ethics_of_Global_Health_Resource_Allocation__Fairness__Scarcity__and_the_Distribution_of_Life-Saving_Interventions_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical",
+  "test_query": "How did the criteria for medical resource allocation and ethical standards evolve from the formalization of triage in 1792 to the civilian allocation panels of the 1960s? Specifically, contrast the prioritization methods used during the French Revolutionary Wars and the 1943 North African campaign, and explain how the public exposure of the 1962 Seattle hemodialysis panel compared to the post-WWII establishment of ethical experimentation standards.",
+  "gold_standard": "In 1792, Dominique Jean Larrey formalized medical triage during the French Revolutionary Wars by prioritizing treatment based on objective injury severity rather than military rank. By the 1943 North African campaign, this approach shifted to military utility, where scarce penicillin was allocated to soldiers with venereal diseases instead of those with battle wounds to ensure a faster return to combat. Following WWII, ethical standards were formalized in 1947 with the drafting of the Nuremberg Code in response to Nazi medical experiments, establishing 10 foundational standards that prioritized voluntary, informed consent. However, by 1962, resource allocation shifted toward highly subjective civilian judgments when the Seattle Artificial Kidney Center formed an anonymous committee of seven lay members to allocate scarce hemodialysis machines based on patients' perceived social worth. This subjective approach faced severe public backlash after journalist Shana Alexander exposed the panel in a 1962 Life magazine article, famously dubbing them the 'God Committee'.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_147",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 75,
+   "size_mb": 1.207,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_148",
+  "category": "pdf",
+  "file_name": "Ethics_of_Global_Health_Resource_Allocation__Fairness__Scarcity__and_the_Distribution_of_Life-Saving_Interventions_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Ethics_of_Global_Health_Resource_Allocation__Fairness__Scarcity__and_the_Distribution_of_Life-Saving_Interventions_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical",
+  "test_query": "In the context of global health disparities, how do the mortality statistics of the 2014-2016 West African Ebola Epidemic and the baseline life expectancy gap between high- and low-income nations illustrate systemic inequities? Furthermore, given the stark contrast in mid-2021 COVID-19 vaccine distribution rates, how do the mathematical outcomes of a strict egalitarian model compare to a prioritarian multiplier approach when attempting to resolve these shortages?",
+  "gold_standard": "Systemic inequities in global health are starkly illustrated by a 17-year gap in average life expectancy at birth between high-income nations (80 years) and low-income countries (63 years). These baseline disparities are exacerbated during crises, as seen during the 2014-2016 West African Ebola Epidemic where Liberia recorded 4,810 deaths, nearly double the 2,544 deaths in Guinea, and again in mid-2021 when high-income countries administered 100 COVID-19 vaccine doses per 100 people compared to just 2 doses per 100 in low-income countries. When attempting to resolve such shortages mathematically, a strict egalitarian model proves practically ineffective, as it would leave 88% of the population unvaccinated while only 12% receive the vaccine. In contrast, a prioritarian model offers a viable mathematical compromise by applying a multiplier that doubles the health units for disadvantaged groups from 600 to 1,200, successfully shifting the allocation priority away from advantaged groups, who remain at 1,000 units.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_148",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 75,
+   "size_mb": 1.207,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_163",
+  "category": "pdf",
+  "file_name": "GLP-1_Drugs_and_the_Science_of_Metabolic_Disease_Treatment_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/GLP-1_Drugs_and_the_Science_of_Metabolic_Disease_Treatment_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "Epidemiological data from the United States reveals a statistical gap where adult obesity prevalence (41.9 percent) is notably higher than the prevalence of metabolic syndrome (34 percent). Based on the quantitative clinical criteria required to diagnose both conditions, including the specific biochemical thresholds for metabolic syndrome, how are these two diagnoses technically differentiated? Furthermore, what specific quantitative outcomes do modern GLP-1 medications achieve that make them clinically efficacious for treating these intersecting metabolic populations?",
+  "gold_standard": "The statistical gap exists because obesity and metabolic syndrome are diagnosed using vastly different quantitative criteria. Obesity is defined solely by a single metric: having a Body Mass Index (BMI) of 30 kg/m^2 or higher. In contrast, a clinical diagnosis of metabolic syndrome requires a patient to present with at least three out of five specific abnormalities: waist circumference >102cm (men) or >88cm (women), blood pressure >130/85 mmHg, elevated fasting blood sugar, triglycerides >150 mg/dL, and HDL cholesterol <40 mg/dL (men) or <50 mg/dL (women). Modern GLP-1 medications are clinically efficacious for these populations because they achieve 15 to 22 percent body weight loss (directly addressing the BMI criteria for obesity) while also regulating blood glucose and improving overall cardiovascular health (addressing the biochemical abnormalities of metabolic syndrome).",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_163",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 82,
+   "size_mb": 1.456,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_180",
+  "category": "pdf",
+  "file_name": "Healthcare_System_Reform__Pathways_to_Universal_Coverage_in_Aging_Societies_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/Healthcare_System_Reform__Pathways_to_Universal_Coverage_in_Aging_Societies_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Considering the historical timeline of Universal Health Coverage, how does Japan's early achievement of UHC contrast with the current global progress toward the United Nations' 2030 target? Furthermore, how does the demographic evolution Japan experienced between 2000 and 2020 compare to the projected global demographic shift from 2020 to 2050, and what does this suggest about the timeline for global healthcare strain?",
+  "gold_standard": "Japan established its national health insurance system and achieved UHC relatively early in 1961, whereas global progress toward the UN's Sustainable Development Goal Target 3.8 of UHC by 2030 is currently stagnating, as evidenced by a 2021 WHO UHC Service Coverage Index score of just 68 out of 100. Furthermore, Japan's population aged 65 and older surged from 17% in 2000 to 28% in 2020 (while the under-65 population declined from 83% to 72%), meaning Japan had already historically surpassed the 16.0% benchmark that the global population is only projected to reach by 2050 (growing from 9.3% in 2020). This indicates that the world is heading toward the same rapid demographic inversion that Japan has already navigated, severely threatening the 2030 UHC timeline.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_180",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 63,
+   "size_mb": 7.339,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_187",
+  "category": "pdf",
+  "file_name": "Human_Cognitive_Enhancement__Pharmacology__Genetics__and_the_Ethics_of_Boosting_Intelligence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Human_Cognitive_Enhancement__Pharmacology__Genetics__and_the_Ethics_of_Boosting_Intelligence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "From a quantitative perspective, what specific neurochemical mechanisms and percentage increases explain the extreme efficacy of amphetamines, and how do these pharmacological methods contrast in cost and duration with neurotechnology interventions? Additionally, how do the varying epidemiological estimates of non-medical prescription stimulant use among US college students compare to the projected financial growth of the global cognitive enhancement market from 2023 to 2030?",
+  "gold_standard": "The extreme efficacy of amphetamines is quantitatively explained by a peak surge resulting in a 1000% increase in extracellular dopamine levels compared to baseline, with vesicular disruption and transporter reversal contributing a massive +600% to this increase. While these pharmacological methods are acute/reversible and low cost, they contrast sharply with neurotechnology interventions (such as tDCS and BCIs), which offer continuous or lifelong cognitive boosts to processing speed and bandwidth at a moderate to high cost. The massive scale of this usage is reflected in varying epidemiological estimates for US college students: surveys indicate approximately 17% admit to off-label use (exceeding 30% in highly competitive environments), while a donut chart detailing epidemiological studies estimates usage at 22.5%. This massive user base is driving significant financial growth, with the global cognitive enhancement market valued at approximately $4.6 billion in 2023 and projected to accelerate to an estimated $14.5 billion by the year 2030.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_187",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 55,
+   "size_mb": 1.145,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_193",
+  "category": "pdf",
+  "file_name": "Humanoid_Robots_Enter_the_Workforce__Technology__Capabilities__and_Societal_Implications_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Humanoid_Robots_Enter_the_Workforce__Technology__Capabilities__and_Societal_Implications_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "Modern humanoid robots have achieved significant physical optimization, such as the 71% weight reduction seen between 1996 and 2024, but how does their current mechanical complexity compare to both traditional robotics and human anatomy? Furthermore, considering that a humanoid typically features a total of 50 Degrees of Freedom, how is this complexity distributed between the robot's main body and its hands, and what specific engineering gap remains when comparing these robotic hands to biological human hands?",
+  "gold_standard": "While modern humanoids have optimized their physical weight—dropping 71% from the 210 kg Honda P2 to the 60 kg Figure 01—their total mechanical complexity of 50 Degrees of Freedom (DoF) remains significantly higher than the 6 DoF found in traditional robotic arms. This complexity is heavily concentrated in the extremities, with multi-fingered dexterity utilizing 24 of the 50 total DoF, leaving the Optimus robot's main body with 28 DoF. A profound engineering gap remains when comparing this to human anatomy: an entire 28 DoF robotic main body barely exceeds the mechanical complexity of a single biological human hand (27 DoF), and current robotic hands, such as those on Optimus, possess only 11 DoF compared to the human hand's 27 DoF.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_193",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 56,
+   "size_mb": 1.534,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_210",
+  "category": "pdf",
+  "file_name": "Is_the_AI_Bubble_Real__Evaluating_Hype__Valuations__and_the_Risk_of_a_Market_Correction_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Is_the_AI_Bubble_Real__Evaluating_Hype__Valuations__and_the_Risk_of_a_Market_Correction_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Looking at the timeline of venture capital from 2022 to 2024, how did the broader global startup funding environment in 2023 contrast with the trajectory of generative AI investments during that same year? Furthermore, how do the specific developmental timelines of OpenAI and Mistral AI between 2022 and 2024 illustrate the rapid financial acceleration within this sector?",
+  "gold_standard": "In 2023, the broader global startup funding environment experienced a severe 38% year-over-year contraction, falling to $285 billion. In stark contrast to this timeline, generative AI investments surged by 260% compared to 2022, reaching $29.1 billion across roughly 700 deals in 2023. This rapid acceleration is exemplified by OpenAI, which secured a $10 billion investment from Microsoft in January 2023, pushing its valuation to $86 billion by late 2023 as its revenue scaled explosively from $0 in 2022 to a $3.4 billion annualized run rate by 2024. Similarly, Mistral AI, which was founded in early 2023, reached a $2 billion valuation in just ten months and hit a $6 billion valuation by mid-2024, highlighting the unprecedented speed of growth in the sector during this timeline.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_210",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 37,
+   "size_mb": 1.496,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_247",
+  "category": "pdf",
+  "file_name": "Ocean_Geopolitics__Maritime_Disputes__Deep-Sea_Mining__and_the_Sea_as_Strategic_Arena_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/government/Ocean_Geopolitics__Maritime_Disputes__Deep-Sea_Mining__and_the_Sea_as_Strategic_Arena_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "The world's oceans cover roughly 362 million square kilometers, with Exclusive Economic Zones bringing approximately 39% of this surface under national jurisdiction. Based on these figures, what is the approximate total global area of EEZs, and what specific percentage of this total nationalized ocean territory is controlled by France's 11.69-million-square-kilometer zone? Furthermore, how does the statistical distribution of traditional commercial resources between these EEZs and the High Seas contrast with the specific mineral composition and end-use applications of polymetallic nodules?",
+  "gold_standard": "Based on the provided figures, the total global area of EEZs is approximately 141.18 million square kilometers (calculated as 39% of the ocean's 362 million square kilometers). France controls roughly 8.2% of this total global EEZ area with its world-leading 11.69-million-square-kilometer zone. While traditional resources are heavily concentrated in these nationalized zones—containing 90% of the global commercial fish catch and 87% of known submarine oil and gas reserves compared to just 10% and 13% respectively in the High Seas—polymetallic nodules offer a distinct quantitative resource profile; they supply Cobalt, Nickel, Copper, and Manganese in equal 25-unit weightings that are split exactly evenly (50/50) in end-use application between the Renewable Energy Transition and Electric Vehicles.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_247",
+   "dataset": "SynthDocBench",
+   "domain": "government",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 40,
+   "size_mb": 1.03,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_262",
+  "category": "pdf",
+  "file_name": "Photonic_Computing__How_Light-Based_Systems_Are_Challenging_Silicon_Dominance_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/science/Photonic_Computing__How_Light-Based_Systems_Are_Challenging_Silicon_Dominance_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "Quantitatively speaking, how do the energy costs and bandwidth limitations of traditional electrical I/O interfaces compare to the capabilities of Wavelength Division Multiplexing? Additionally, how do the specific physical properties of optical power distribution within a silicon waveguide explain the massive reduction in data movement and cooling overheads seen in photonic servers?",
+  "gold_standard": "Traditional electrical I/O interfaces are highly inefficient, consuming 10 to 15 picojoules of energy per bit transferred and limiting data transmission to 100 gigabits per second per pin, which contributes to data movement accounting for 30% to 40% of total system power in modern servers. In stark contrast, Wavelength Division Multiplexing allows a single optical fiber or waveguide to carry multiple terabits per second. This shift to optical data transmission nearly eliminates traditional data movement and cooling overheads—dropping them from 83% (500 out of 600 units) in silicon servers to just 10 out of 100 units in photonic servers. This massive quantitative reduction is explained by micro-physics: in a silicon waveguide, optical power intensity is highly concentrated at the core center (1.0 at 0nm) and drops significantly at the cladding (0.1 at 300nm), meaning light travels with minimal energy leakage and heat generation.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_262",
+   "dataset": "SynthDocBench",
+   "domain": "science",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 79,
+   "size_mb": 1.317,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_318",
+  "category": "pdf",
+  "file_name": "Sovereign_Debt_Crisis_in_Emerging_Markets__Debt_Sustainability__Default_Risk__and_Restructuring_Pathways_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/finance/Sovereign_Debt_Crisis_in_Emerging_Markets__Debt_Sustainability__Default_Risk__and_Restructuring_Pathways_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Between the early 1980s and the late 1990s, the timeline of sovereign debt crises evolved significantly from external debt shocks to diverse domestic and private vulnerabilities. How did the catalyst and resolution of Mexico's 1982 crisis compare to its later crisis in late 1994, and what distinct financial instruments or sectors triggered the subsequent crises in Asia (1997) and Russia (1998)? Furthermore, what was the major restructuring milestone achieved in 1989 that addressed the fallout of the initial 1980s crises?",
+  "gold_standard": "Mexico's August 1982 crisis was triggered by an external shock when the US Federal Reserve raised interest rates to 20% in 1981, leading to Mexico's inability to service $80 billion in external debt. In contrast, its late 1994 'Tequila Crisis' was driven internally by short-term dollar-indexed domestic debt (Tesobonos) and required a $50 billion bailout package coordinated by the US and the IMF. The subsequent crises shifted further in nature: the July 1997 Asian Financial Crisis was rooted in excessive private sector borrowing and corporate leverage rather than sovereign profligacy, and Russia's August 1998 default involved $40 billion of domestic, ruble-denominated short-term bonds (GKOs). To address the initial 1980s fallout, the 1989 Brady Plan served as a major timeline milestone, restructuring approximately $160 billion of defaulted bank loans across 18 countries into tradable sovereign bonds.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_318",
+   "dataset": "SynthDocBench",
+   "domain": "finance",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 41,
+   "size_mb": 1.754,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_331",
+  "category": "pdf",
+  "file_name": "State_Fragility_and_Conflict_Prevention__Governance_Deficits__Violence__and_Peacebuilding_Evidence_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/legal/State_Fragility_and_Conflict_Prevention__Governance_Deficits__Violence__and_Peacebuilding_Evidence_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_technical_quantitative",
+  "test_query": "The Fragile States Index utilizes the Conflict Assessment System Tool to triangulate three distinct data streams—an algorithm scanning English articles, quantitative datasets from organizations like the World Bank, and qualitative expert reviews—to evaluate 179 countries on a 0 to 120 scale. Based on the architecture of this index, how are its primary indicators categorized, and what specific quantitative data discrepancies exist regarding Venezuela's pre-crisis baseline? Additionally, how does Lebanon's recent three-year statistical trajectory compare to Venezuela's 14.9-point increase between 2014 and 2022?",
+  "gold_standard": "The Fragile States Index evaluates 179 countries on a 0 to 120 scale using the Conflict Assessment System Tool, which triangulates algorithmic scans, quantitative datasets (World Bank, WHO, UN), and qualitative expert reviews. The architecture of the index deconstructs state failure into twelve primary indicators that are grouped into four main categories: cohesion, economic, political, and social. Regarding Venezuela, there is a discrepancy in the quantitative baseline data: while one metric cites a 2013 score of 81.0, another cites a lower 2014 'pre-crisis' baseline of 76.7, from which the country experienced a severe 14.9-point increase to 91.6 by 2022. Comparatively, Lebanon experienced a highly accelerated statistical trajectory, with its score jumping 6.3 points in just a three-year span (from 85.0 in 2019 to 91.3 in 2022), demonstrating a rapid quantitative deterioration approaching Venezuela's 2022 score.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_331",
+   "dataset": "SynthDocBench",
+   "domain": "legal",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 46,
+   "size_mb": 0.864,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_335",
+  "category": "pdf",
+  "file_name": "Surveillance_Capitalism_and_Digital_Privacy__How_Personal_Data_Became_a_Global_Industry_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Surveillance_Capitalism_and_Digital_Privacy__How_Personal_Data_Became_a_Global_Industry_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_reception",
+  "test_query": "How does Shoshana Zuboff's concept of 'behavioral surplus' explain the collateral user data exploited by early, intrusive systems like Facebook's 2007 Beacon feature? In response to such practices, how has the global regulatory landscape impacted tech companies by 2023, specifically regarding the enforcement action volumes under GDPR and China's PIPL, and the record-breaking financial penalties levied against Meta and Didi Chuxing?",
+  "gold_standard": "Shoshana Zuboff's concept of 'behavioral surplus' describes the collateral data—such as spelling, clicks, location, and time—that users leave behind during digital interactions. This type of data was exploited by early intrusive features like Facebook's 2007 Beacon system, which negatively impacted user experience by tracking and publishing third-party purchases without explicit opt-in consent. The legacy of these invasive practices led to a massive regulatory crackdown, evidenced by GDPR enforcement actions reaching a global high of 550 between 2019 and 2023, and China's PIPL seeing a sharp escalation to 300 actions by 2023. As a result of this strict regulatory reception, major tech companies faced unprecedented financial penalties, with Meta receiving the largest individual data privacy fine to date at $1.3 billion, followed closely by Didi Chuxing at $1.19 billion.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_335",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 75,
+   "size_mb": 1.076,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_336",
+  "category": "pdf",
+  "file_name": "Sustainable_Aviation_Fuels_and_the_Long_Road_to_Net-Zero_Flight_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Sustainable_Aviation_Fuels_and_the_Long_Road_to_Net-Zero_Flight_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Considering the commercial aviation industry's baseline emissions in 2019, what dire projection is forecast for the year 2050 if the sector's decarbonization stagnates while other industries advance? Furthermore, contrasting the global production milestone achieved in 2023 with the ultimate volume required to meet the 2050 net-zero goal, how did a late 2023 transatlantic flight demonstrate technological progress beyond current regulatory blending limits?",
+  "gold_standard": "In 2019, commercial aviation emitted approximately 1.04 billion metric tons of CO2. If the industry's decarbonization stagnates while other sectors progress, aviation could account for up to 22% of total global carbon emissions by 2050. To reach the 2050 net-zero goal, SAF production must scale to 450 billion liters annually, which starkly contrasts with the 2023 production milestone of only 600 million liters (0.2% of global consumption). Despite this massive production shortfall, technological progress was demonstrated in late 2023 when Virgin Atlantic successfully completed a 100% unblended SAF transatlantic flight, proving that aircraft can operate beyond the current regulatory certification limit that restricts SAF to a 50% blend with conventional jet fuel.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_336",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 83,
+   "size_mb": 1.261,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_351",
+  "category": "pdf",
+  "file_name": "The_Carbon_Cost_of_AI__Energy_Consumption__Water_Use__and_the_Path_to_Sustainable_Computing_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/energy/The_Carbon_Cost_of_AI__Energy_Consumption__Water_Use__and_the_Path_to_Sustainable_Computing_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "Between the introduction of AlexNet in 2012 and OpenAI's release of GPT-2 in 2019, the AI industry experienced rapid evolution in both hardware and architecture. How did the growth rate of computational requirements from 2013 to 2016 compare to the hardware efficiency solutions Google introduced in 2015? Additionally, what specific 2017 architectural breakthrough enabled models to overcome scaling bottlenecks, and how did this impact the parameter count of GPT-2 compared to the 2012 AlexNet baseline?",
+  "gold_standard": "From 2013 to 2016, the computational requirements for training state-of-the-art AI models grew exponentially, doubling approximately every 3.4 months and vastly outpacing Moore's Law. To address these growing energy and compute demands, Google deployed its first generation of Tensor Processing Units (TPUs) in 2015, which were custom-designed to maximize the energy efficiency of neural network training. However, the true catalyst for massive model growth was the introduction of the Transformer architecture in 2017 by Google Brain and the University of Toronto; this breakthrough allowed for massive parallelization of training data and removed the primary bottleneck to scaling. Consequently, model sizes exploded, allowing OpenAI's 2019 GPT-2 model to reach 1.5 billion parameters (a tenfold increase over its predecessor in just one year), dwarfing the approximately 60 million parameters of the foundational 2012 AlexNet model.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_351",
+   "dataset": "SynthDocBench",
+   "domain": "energy",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 51,
+   "size_mb": 1.293,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_368",
+  "category": "pdf",
+  "file_name": "The_Global_Mental_Health_Crisis__Scale__Treatment_Gap__and_Emerging_Models_of_Care_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/healthcare/The_Global_Mental_Health_Crisis__Scale__Treatment_Gap__and_Emerging_Models_of_Care_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_legacy",
+  "test_query": "By the mid-twentieth century, the legacy of the asylum model faced severe scrutiny due to its unsustainable financial impact and the massive scale of patient confinement across multiple countries. How did the peak institutional populations in the US, UK, and Italy, combined with the resulting economic strain on US state governments, impact the viability of the asylum model in the early 1950s? Furthermore, what specific medical innovation in 1952 influenced the subsequent policy legacy, paving the way for landmark community-based reforms like the 1963 Community Mental Health Act?",
+  "gold_standard": "The legacy of the asylum model became financially and systemically unsustainable by the early 1950s, driven by massive mid-century institutional populations that included 154,000 psychiatric beds in the UK in 1954, nearly 100,000 patients in Italy, and a historical peak of 558,239 confined individuals in the US in 1955. The economic impact was so severe that some US state governments had to allocate up to one-third of their total operating budgets solely to maintain these psychiatric hospitals. The reception of the asylum model shifted dramatically due to the clinical introduction of Chlorpromazine in 1952, the world's first typical antipsychotic, which provided the biochemical catalyst to make outpatient care a theoretical possibility. This medical breakthrough directly influenced a legacy of community-based policy reforms, notably US President John F. Kennedy's 1963 Community Mental Health Act, which authorised federal funding for 1,500 community centers and aimed to reduce the state hospital population by 50 percent over two decades.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_368",
+   "dataset": "SynthDocBench",
+   "domain": "healthcare",
+   "size_tier": "large",
+   "document_type": "native",
+   "num_pages": 62,
+   "size_mb": 7.142,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_422",
+  "category": "pdf",
+  "file_name": "Vision-Language_Models_and_the_Rise_of_Multimodal_AI_Understanding_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Vision-Language_Models_and_the_Rise_of_Multimodal_AI_Understanding_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_impact_reception",
+  "test_query": "The legacy and impact of AI milestones have evolved from early image recognition victories to watershed commercial applications that surpass human expert baselines. How did the 2012 ImageNet challenge and the subsequent MS COCO dataset influence the early reception and development of computer vision and multimodal systems? Furthermore, how does the 'superhuman' milestone achieved by Microsoft's 152-layer model in 2015 compare to the recent historic crossover achieved by Gemini Ultra on the Overall MMLU benchmark, and what commercial healthcare application demonstrates the real-world impact of GPT-4V's release?",
+  "gold_standard": "In 2012, AlexNet made a massive impact on early computer vision by achieving a 15.3% top-5 error rate on the ImageNet challenge, which proved highly successful by significantly outperforming the 26.2% error rate of traditional machine learning competitors. This early momentum was furthered by the MS COCO dataset, whose legacy between 2015 and 2019 was catalyzing the first wave of multimodal systems, specifically image-captioning and Visual Question Answering. The definition of 'superhuman' AI impact has since evolved dramatically; while Microsoft's 152-layer ResNet achieved a major milestone by surpassing human-level performance on the unimodal ImageNet benchmark in 2015, Gemini Ultra recently achieved a broader historic crossover by outperforming the Human Expert Baseline in the Overall MMLU score (90.0% compared to the baseline's 89.8%). Today, the real-world impact of these advancements is cemented by the watershed release of GPT-4V, which enabled commercial applications such as healthcare diagnostics that combine superhuman image analysis with patient histories.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_422",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 44,
+   "size_mb": 1.135,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ },
+ {
+  "id": "SynthDocBench__complex_v2_423",
+  "category": "pdf",
+  "file_name": "Wealth_Concentration_and_Generational_Inequality__The_Economics_of_a_Divided_Society_gemini_3.1_pro_preview_report.pdf",
+  "file_path": "dataset/pdfbench/unified/pdfs/SynthDocBench/unlabeled_mixed/Wealth_Concentration_and_Generational_Inequality__The_Economics_of_a_Divided_Society_gemini_3.1_pro_preview_report.pdf",
+  "file_exists": true,
+  "query_type": "multi_hop_historical_timeline",
+  "test_query": "How has the relationship between taxation, income, and total wealth evolved from the Great Compression era in 1944 to the modern day, specifically regarding the wealth-to-income ratio since the 1970s and the total global wealth growth from 2000 to 2022? Furthermore, considering the massive wealth surge during the 2020-2021 pandemic, what is the projected scale of the generational wealth transfer expected by 2045?",
+  "gold_standard": "In 1944, during the Great Compression era, the top marginal income tax rate was at an all-time high of 94%. Since the 1970s, the relationship between wealth and income has shifted dramatically, with the wealth-to-income ratio in advanced economies doubling from 300% to 600% today. This shift is reflected in the massive growth of global household wealth, which nearly quadrupled from $117 trillion in 2000 to approximately $454 trillion by the end of 2022. A significant portion of this recent growth was highly concentrated, with the 2020-2021 COVID-19 pandemic period accounting for a $100 trillion surge in just two years. Looking to the future, an estimated $84 trillion of this accumulated wealth is projected to pass from older generations to their descendants by 2045 in what is known as the 'Great Wealth Transfer'.",
+  "source": {
+   "qa_id": "SynthDocBench:complex_v2_423",
+   "dataset": "SynthDocBench",
+   "domain": "unlabeled_mixed",
+   "size_tier": "medium",
+   "document_type": "native",
+   "num_pages": 45,
+   "size_mb": 1.627,
+   "unanswerable": false,
+   "answer_type": null,
+   "answer_pages": null,
+   "answer_source_types": [
+    "text"
+   ]
+  }
+ }
+]

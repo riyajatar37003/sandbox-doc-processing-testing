@@ -1,0 +1,5 @@
+transformers>=4.50,<5
+scikit-learn
+safetensors
+huggingface_hub
+numpy

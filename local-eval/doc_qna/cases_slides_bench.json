@@ -1,0 +1,5702 @@
+[
+ {
+  "id": "SlidesBench__d000_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_000.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_000.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many people live without electricity in sub-Saharan Africa?",
+  "gold_standard": "630 million",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dandoner28012016-160202103134_95-9021",
+   "deck": 0,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d000_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d000_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_000.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_000.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many people live without electricity in sub-Saharan Africa?",
+  "gold_standard": "630 million",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dandoner28012016-160202103134_95-9021",
+   "deck": 0,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d000_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d000_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_000.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_000.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many people live without electricity in sub-Saharan Africa?",
+  "gold_standard": "630 million",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dandoner28012016-160202103134_95-9021",
+   "deck": 0,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d000_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d000_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_000.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_000.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Sub Sahara Africa accounts for around what % of global population?",
+  "gold_standard": "13",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dandoner28012016-160202103134_95-8612",
+   "deck": 0,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d000_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d000_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_000.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_000.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Sub Sahara Africa accounts for around what % of global population?",
+  "gold_standard": "13",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dandoner28012016-160202103134_95-8612",
+   "deck": 0,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d000_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d000_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_000.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_000.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Sub Sahara Africa accounts for around what % of global population?",
+  "gold_standard": "13",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dandoner28012016-160202103134_95-8612",
+   "deck": 0,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d000_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d001_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_001.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_001.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is Sharedocs Enterpriser?",
+  "gold_standard": "server based documents and server management system",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dmspresentation-130213012929-phpapp02_95-8632",
+   "deck": 1,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d001_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d001_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_001.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_001.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is Sharedocs Enterpriser?",
+  "gold_standard": "server based documents and server management system",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dmspresentation-130213012929-phpapp02_95-8632",
+   "deck": 1,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d001_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d001_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_001.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_001.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is Sharedocs Enterpriser?",
+  "gold_standard": "server based documents and server management system",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dmspresentation-130213012929-phpapp02_95-8632",
+   "deck": 1,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d001_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d001_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_001.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_001.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the workflow shown in the diagram, if the Manager has Approved something, where does it go?",
+  "gold_standard": "Upload",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dmspresentation-130213012929-phpapp02_95-1332",
+   "deck": 1,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d001_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d001_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_001.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_001.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the workflow shown in the diagram, if the Manager has Approved something, where does it go?",
+  "gold_standard": "Upload",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dmspresentation-130213012929-phpapp02_95-1332",
+   "deck": 1,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d001_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d001_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_001.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_001.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the workflow shown in the diagram, if the Manager has Approved something, where does it go?",
+  "gold_standard": "Upload",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dmspresentation-130213012929-phpapp02_95-1332",
+   "deck": 1,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d001_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d002_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_002.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_002.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Regarding the changing views of plaque, which was earlier, \"Golden age of microbiology\" or \"Plaque control\"?",
+  "gold_standard": "Golden age of microbiology",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dentalplaque1-120831094107-phpapp02_95-1198",
+   "deck": 2,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d002_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d002_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_002.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_002.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Regarding the changing views of plaque, which was earlier, \"Golden age of microbiology\" or \"Plaque control\"?",
+  "gold_standard": "Golden age of microbiology",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dentalplaque1-120831094107-phpapp02_95-1198",
+   "deck": 2,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d002_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d002_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_002.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_002.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Regarding the changing views of plaque, which was earlier, \"Golden age of microbiology\" or \"Plaque control\"?",
+  "gold_standard": "Golden age of microbiology",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dentalplaque1-120831094107-phpapp02_95-1198",
+   "deck": 2,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d002_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d002_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_002.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_002.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many fewer items are in the Cocci column of the table than the Rods column in the table titled \"Gram Negative\"?",
+  "gold_standard": "7",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dentalplaque1-120831094107-phpapp02_95-1197",
+   "deck": 2,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d002_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d002_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_002.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_002.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many fewer items are in the Cocci column of the table than the Rods column in the table titled \"Gram Negative\"?",
+  "gold_standard": "7",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dentalplaque1-120831094107-phpapp02_95-1197",
+   "deck": 2,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d002_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d002_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_002.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_002.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many fewer items are in the Cocci column of the table than the Rods column in the table titled \"Gram Negative\"?",
+  "gold_standard": "7",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dentalplaque1-120831094107-phpapp02_95-1197",
+   "deck": 2,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d002_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d003_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_003.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_003.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the Total Farmers suicides in India from 1995 to 2014?",
+  "gold_standard": "305926",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:160312agrariancrisisinindiaandwayforwardseattle1-160313142736_95-52",
+   "deck": 3,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d003_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d003_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_003.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_003.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the Total Farmers suicides in India from 1995 to 2014?",
+  "gold_standard": "305926",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:160312agrariancrisisinindiaandwayforwardseattle1-160313142736_95-52",
+   "deck": 3,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d003_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d003_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_003.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_003.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the Total Farmers suicides in India from 1995 to 2014?",
+  "gold_standard": "305926",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:160312agrariancrisisinindiaandwayforwardseattle1-160313142736_95-52",
+   "deck": 3,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d003_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d003_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_003.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_003.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of rural female workforce in India is in Agriculture?",
+  "gold_standard": "More than 74",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:160312agrariancrisisinindiaandwayforwardseattle1-160313142736_95-55",
+   "deck": 3,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d003_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d003_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_003.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_003.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of rural female workforce in India is in Agriculture?",
+  "gold_standard": "More than 74",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:160312agrariancrisisinindiaandwayforwardseattle1-160313142736_95-55",
+   "deck": 3,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d003_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d003_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_003.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_003.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of rural female workforce in India is in Agriculture?",
+  "gold_standard": "More than 74",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:160312agrariancrisisinindiaandwayforwardseattle1-160313142736_95-55",
+   "deck": 3,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d003_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d004_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_004.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_004.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of necklace is the photographed woman wearing, chain or beaded?",
+  "gold_standard": "Beaded",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:displayingdata-130616230622-phpapp02_95-1081",
+   "deck": 4,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d004_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d004_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_004.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_004.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of necklace is the photographed woman wearing, chain or beaded?",
+  "gold_standard": "Beaded",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:displayingdata-130616230622-phpapp02_95-1081",
+   "deck": 4,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d004_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d004_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_004.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_004.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of necklace is the photographed woman wearing, chain or beaded?",
+  "gold_standard": "Beaded",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:displayingdata-130616230622-phpapp02_95-1081",
+   "deck": 4,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d004_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d004_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_004.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_004.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of jewelry can be seen worn by the woman in the photograph?",
+  "gold_standard": "Necklace",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:displayingdata-130616230622-phpapp02_95-1083",
+   "deck": 4,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d004_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d004_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_004.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_004.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of jewelry can be seen worn by the woman in the photograph?",
+  "gold_standard": "Necklace",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:displayingdata-130616230622-phpapp02_95-1083",
+   "deck": 4,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d004_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d004_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_004.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_004.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of jewelry can be seen worn by the woman in the photograph?",
+  "gold_standard": "Necklace",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:displayingdata-130616230622-phpapp02_95-1083",
+   "deck": 4,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d004_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d005_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_005.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_005.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which social channel generates the most REVENUE PER VISIT?",
+  "gold_standard": "Facebook",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015-holiday-prediction-report-151027133029-lva1-app6892_95-34",
+   "deck": 5,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d005_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d005_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_005.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_005.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which social channel generates the most REVENUE PER VISIT?",
+  "gold_standard": "Facebook",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015-holiday-prediction-report-151027133029-lva1-app6892_95-34",
+   "deck": 5,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d005_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d005_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_005.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_005.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which social channel generates the most REVENUE PER VISIT?",
+  "gold_standard": "Facebook",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015-holiday-prediction-report-151027133029-lva1-app6892_95-34",
+   "deck": 5,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d005_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d005_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_005.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_005.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Concerning us online shopping predictions, how many top predictions were made?",
+  "gold_standard": "six",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015-holiday-prediction-report-151027133029-lva1-app6892_95-8541",
+   "deck": 5,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d005_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d005_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_005.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_005.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Concerning us online shopping predictions, how many top predictions were made?",
+  "gold_standard": "six",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015-holiday-prediction-report-151027133029-lva1-app6892_95-8541",
+   "deck": 5,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d005_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d005_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_005.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_005.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Concerning us online shopping predictions, how many top predictions were made?",
+  "gold_standard": "six",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015-holiday-prediction-report-151027133029-lva1-app6892_95-8541",
+   "deck": 5,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d005_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d006_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_006.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_006.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the name of the company shown in the logo?",
+  "gold_standard": "EasyMetrics",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:costtoserveinyourwarehouse5thingsyoushouldknow-140627101526-phpapp01_95-1344",
+   "deck": 6,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d006_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d006_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_006.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_006.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the name of the company shown in the logo?",
+  "gold_standard": "EasyMetrics",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:costtoserveinyourwarehouse5thingsyoushouldknow-140627101526-phpapp01_95-1344",
+   "deck": 6,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d006_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d006_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_006.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_006.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the name of the company shown in the logo?",
+  "gold_standard": "EasyMetrics",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:costtoserveinyourwarehouse5thingsyoushouldknow-140627101526-phpapp01_95-1344",
+   "deck": 6,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d006_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d006_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_006.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_006.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What do the blue bars represent in the diagram?",
+  "gold_standard": "Profit by Customer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:costtoserveinyourwarehouse5thingsyoushouldknow-140627101526-phpapp01_95-1343",
+   "deck": 6,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d006_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d006_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_006.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_006.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What do the blue bars represent in the diagram?",
+  "gold_standard": "Profit by Customer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:costtoserveinyourwarehouse5thingsyoushouldknow-140627101526-phpapp01_95-1343",
+   "deck": 6,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d006_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d006_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_006.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_006.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What do the blue bars represent in the diagram?",
+  "gold_standard": "Profit by Customer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:costtoserveinyourwarehouse5thingsyoushouldknow-140627101526-phpapp01_95-1343",
+   "deck": 6,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d006_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d007_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_007.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_007.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What was the performance gap between all and world-class in 2013?",
+  "gold_standard": "25%",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:04pursuitofworldclassperformancemillerheimanforpdf-140422111221-phpapp01_95-8856",
+   "deck": 7,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d007_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d007_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_007.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_007.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What was the performance gap between all and world-class in 2013?",
+  "gold_standard": "25%",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:04pursuitofworldclassperformancemillerheimanforpdf-140422111221-phpapp01_95-8856",
+   "deck": 7,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d007_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d007_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_007.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_007.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What was the performance gap between all and world-class in 2013?",
+  "gold_standard": "25%",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:04pursuitofworldclassperformancemillerheimanforpdf-140422111221-phpapp01_95-8856",
+   "deck": 7,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d007_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d007_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_007.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_007.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Shared intelligence and best practices are aspects of what?",
+  "gold_standard": "Sales Community",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:04pursuitofworldclassperformancemillerheimanforpdf-140422111221-phpapp01_95-710",
+   "deck": 7,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d007_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d007_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_007.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_007.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Shared intelligence and best practices are aspects of what?",
+  "gold_standard": "Sales Community",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:04pursuitofworldclassperformancemillerheimanforpdf-140422111221-phpapp01_95-710",
+   "deck": 7,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d007_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d007_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_007.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_007.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Shared intelligence and best practices are aspects of what?",
+  "gold_standard": "Sales Community",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:04pursuitofworldclassperformancemillerheimanforpdf-140422111221-phpapp01_95-710",
+   "deck": 7,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d007_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d008_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_008.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_008.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three factors influence credit?",
+  "gold_standard": "['Credit Control Area', 'Risk Category', 'Document Credit Group']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:194-6ficreditmanagement-091222065849-phpapp01_95-549",
+   "deck": 8,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d008_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d008_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_008.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_008.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three factors influence credit?",
+  "gold_standard": "['Credit Control Area', 'Risk Category', 'Document Credit Group']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:194-6ficreditmanagement-091222065849-phpapp01_95-549",
+   "deck": 8,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d008_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d008_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_008.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_008.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three factors influence credit?",
+  "gold_standard": "['Credit Control Area', 'Risk Category', 'Document Credit Group']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:194-6ficreditmanagement-091222065849-phpapp01_95-549",
+   "deck": 8,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d008_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d008_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_008.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_008.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "According to the flow chart on the management which is the process of establishing customer credit limits, establishing credit checking policies and monitoring customers against those criteria, what activity takes place between a Customer and a Customer Sales Rep. in the flow chart?",
+  "gold_standard": "Sales Order",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:194-6ficreditmanagement-091222065849-phpapp01_95-548",
+   "deck": 8,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d008_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d008_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_008.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_008.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "According to the flow chart on the management which is the process of establishing customer credit limits, establishing credit checking policies and monitoring customers against those criteria, what activity takes place between a Customer and a Customer Sales Rep. in the flow chart?",
+  "gold_standard": "Sales Order",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:194-6ficreditmanagement-091222065849-phpapp01_95-548",
+   "deck": 8,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d008_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d008_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_008.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_008.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "According to the flow chart on the management which is the process of establishing customer credit limits, establishing credit checking policies and monitoring customers against those criteria, what activity takes place between a Customer and a Customer Sales Rep. in the flow chart?",
+  "gold_standard": "Sales Order",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:194-6ficreditmanagement-091222065849-phpapp01_95-548",
+   "deck": 8,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d008_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d009_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_009.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_009.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage did tons per factory increase from 2003 to 2013?",
+  "gold_standard": "28",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:cage-vella-march-18-2014-140320025754-phpapp02_95-939",
+   "deck": 9,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d009_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d009_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_009.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_009.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage did tons per factory increase from 2003 to 2013?",
+  "gold_standard": "28",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:cage-vella-march-18-2014-140320025754-phpapp02_95-939",
+   "deck": 9,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d009_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d009_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_009.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_009.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage did tons per factory increase from 2003 to 2013?",
+  "gold_standard": "28",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:cage-vella-march-18-2014-140320025754-phpapp02_95-939",
+   "deck": 9,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d009_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d009_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_009.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_009.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of Nestle Group's sales are from the company where John Vella became the Vice President of Global Integration in 2001?",
+  "gold_standard": "12.2",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:cage-vella-march-18-2014-140320025754-phpapp02_95-935",
+   "deck": 9,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d009_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d009_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_009.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_009.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of Nestle Group's sales are from the company where John Vella became the Vice President of Global Integration in 2001?",
+  "gold_standard": "12.2",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:cage-vella-march-18-2014-140320025754-phpapp02_95-935",
+   "deck": 9,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d009_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d009_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_009.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_009.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of Nestle Group's sales are from the company where John Vella became the Vice President of Global Integration in 2001?",
+  "gold_standard": "12.2",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:cage-vella-march-18-2014-140320025754-phpapp02_95-935",
+   "deck": 9,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d009_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d010_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_010.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_010.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed are neither Under 18 or 25-29?",
+  "gold_standard": "68",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-vietname-commerce-150722060044-lva1-app6892_95-1224",
+   "deck": 10,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d010_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d010_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_010.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_010.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed are neither Under 18 or 25-29?",
+  "gold_standard": "68",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-vietname-commerce-150722060044-lva1-app6892_95-1224",
+   "deck": 10,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d010_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d010_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_010.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_010.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed are neither Under 18 or 25-29?",
+  "gold_standard": "68",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-vietname-commerce-150722060044-lva1-app6892_95-1224",
+   "deck": 10,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d010_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d010_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_010.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_010.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed are neither Self-employed nor a Housewife?",
+  "gold_standard": "91",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-vietname-commerce-150722060044-lva1-app6892_95-1223",
+   "deck": 10,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d010_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d010_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_010.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_010.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed are neither Self-employed nor a Housewife?",
+  "gold_standard": "91",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-vietname-commerce-150722060044-lva1-app6892_95-1223",
+   "deck": 10,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d010_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d010_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_010.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_010.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed are neither Self-employed nor a Housewife?",
+  "gold_standard": "91",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-vietname-commerce-150722060044-lva1-app6892_95-1223",
+   "deck": 10,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d010_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d011_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_011.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_011.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the hashtag associated with \"In the moment with Buick\"?",
+  "gold_standard": "#inthemoment",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:6digichangerecrowdfunding-george-140724061424-phpapp02_95-904",
+   "deck": 11,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d011_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d011_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_011.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_011.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the hashtag associated with \"In the moment with Buick\"?",
+  "gold_standard": "#inthemoment",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:6digichangerecrowdfunding-george-140724061424-phpapp02_95-904",
+   "deck": 11,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d011_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d011_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_011.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_011.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the hashtag associated with \"In the moment with Buick\"?",
+  "gold_standard": "#inthemoment",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:6digichangerecrowdfunding-george-140724061424-phpapp02_95-904",
+   "deck": 11,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d011_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d011_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_011.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_011.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many agents are there in Asia of iPropert Group?",
+  "gold_standard": "27000",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:6digichangerecrowdfunding-george-140724061424-phpapp02_95-8952",
+   "deck": 11,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d011_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d011_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_011.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_011.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many agents are there in Asia of iPropert Group?",
+  "gold_standard": "27000",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:6digichangerecrowdfunding-george-140724061424-phpapp02_95-8952",
+   "deck": 11,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d011_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d011_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_011.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_011.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many agents are there in Asia of iPropert Group?",
+  "gold_standard": "27000",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:6digichangerecrowdfunding-george-140724061424-phpapp02_95-8952",
+   "deck": 11,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d011_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d012_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_012.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_012.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three examples are given of words whose polarity is the same as that of the sentence \"It looks awful\"?",
+  "gold_standard": "['bad', 'hate', 'ugly']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20141118deeplearningforsentiment-atsgaico2014-bymarkcieliebak-141119041153-conversion-gate02_95-463",
+   "deck": 12,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d012_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d012_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_012.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_012.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three examples are given of words whose polarity is the same as that of the sentence \"It looks awful\"?",
+  "gold_standard": "['bad', 'hate', 'ugly']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20141118deeplearningforsentiment-atsgaico2014-bymarkcieliebak-141119041153-conversion-gate02_95-463",
+   "deck": 12,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d012_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d012_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_012.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_012.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three examples are given of words whose polarity is the same as that of the sentence \"It looks awful\"?",
+  "gold_standard": "['bad', 'hate', 'ugly']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20141118deeplearningforsentiment-atsgaico2014-bymarkcieliebak-141119041153-conversion-gate02_95-463",
+   "deck": 12,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d012_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d012_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_012.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_012.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the determiner in the sentence \"Tom pushed the car\"?",
+  "gold_standard": "the",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20141118deeplearningforsentiment-atsgaico2014-bymarkcieliebak-141119041153-conversion-gate02_95-461",
+   "deck": 12,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d012_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d012_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_012.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_012.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the determiner in the sentence \"Tom pushed the car\"?",
+  "gold_standard": "the",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20141118deeplearningforsentiment-atsgaico2014-bymarkcieliebak-141119041153-conversion-gate02_95-461",
+   "deck": 12,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d012_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d012_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_012.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_012.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the determiner in the sentence \"Tom pushed the car\"?",
+  "gold_standard": "the",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20141118deeplearningforsentiment-atsgaico2014-bymarkcieliebak-141119041153-conversion-gate02_95-461",
+   "deck": 12,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d012_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d013_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_013.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_013.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the highest annual change in the number of households?",
+  "gold_standard": "2005",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:50750-outlookin18slides-150825130511-lva1-app6891_95-1420",
+   "deck": 13,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d013_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d013_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_013.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_013.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the highest annual change in the number of households?",
+  "gold_standard": "2005",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:50750-outlookin18slides-150825130511-lva1-app6891_95-1420",
+   "deck": 13,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d013_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d013_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_013.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_013.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the highest annual change in the number of households?",
+  "gold_standard": "2005",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:50750-outlookin18slides-150825130511-lva1-app6891_95-1420",
+   "deck": 13,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d013_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d013_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_013.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_013.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Were consumer spending percentage points higher or lower in 2017 compared to 2016?",
+  "gold_standard": "Lower",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:50750-outlookin18slides-150825130511-lva1-app6891_95-116",
+   "deck": 13,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d013_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d013_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_013.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_013.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Were consumer spending percentage points higher or lower in 2017 compared to 2016?",
+  "gold_standard": "Lower",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:50750-outlookin18slides-150825130511-lva1-app6891_95-116",
+   "deck": 13,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d013_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d013_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_013.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_013.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Were consumer spending percentage points higher or lower in 2017 compared to 2016?",
+  "gold_standard": "Lower",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:50750-outlookin18slides-150825130511-lva1-app6891_95-116",
+   "deck": 13,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d013_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d014_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_014.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_014.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three factors contribute to the company's GLOBALIZATION?",
+  "gold_standard": "['HIGH QUALITY', 'COMPETITIVE PRICE', 'BEST DELIVERY']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:adidus-110910013919-phpapp01_95-79",
+   "deck": 14,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d014_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d014_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_014.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_014.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three factors contribute to the company's GLOBALIZATION?",
+  "gold_standard": "['HIGH QUALITY', 'COMPETITIVE PRICE', 'BEST DELIVERY']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:adidus-110910013919-phpapp01_95-79",
+   "deck": 14,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d014_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d014_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_014.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_014.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three factors contribute to the company's GLOBALIZATION?",
+  "gold_standard": "['HIGH QUALITY', 'COMPETITIVE PRICE', 'BEST DELIVERY']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:adidus-110910013919-phpapp01_95-79",
+   "deck": 14,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d014_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d014_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_014.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_014.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the company that was first named Dassler Shoes founded?",
+  "gold_standard": "1924",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:adidus-110910013919-phpapp01_95-78",
+   "deck": 14,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d014_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d014_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_014.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_014.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the company that was first named Dassler Shoes founded?",
+  "gold_standard": "1924",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:adidus-110910013919-phpapp01_95-78",
+   "deck": 14,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d014_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d014_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_014.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_014.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the company that was first named Dassler Shoes founded?",
+  "gold_standard": "1924",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:adidus-110910013919-phpapp01_95-78",
+   "deck": 14,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d014_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d015_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_015.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_015.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many hands holding writing utensils can be seen in the photograph of people sitting at a table?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dr-150826133844-lva1-app6891_95-1271",
+   "deck": 15,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d015_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d015_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_015.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_015.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many hands holding writing utensils can be seen in the photograph of people sitting at a table?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dr-150826133844-lva1-app6891_95-1271",
+   "deck": 15,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d015_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d015_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_015.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_015.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many hands holding writing utensils can be seen in the photograph of people sitting at a table?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dr-150826133844-lva1-app6891_95-1271",
+   "deck": 15,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d015_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d015_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_015.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_015.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many pairs of clasped hands can be seen in the photograph of people sitting at a table?",
+  "gold_standard": "2",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dr-150826133844-lva1-app6891_95-1270",
+   "deck": 15,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d015_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d015_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_015.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_015.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many pairs of clasped hands can be seen in the photograph of people sitting at a table?",
+  "gold_standard": "2",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dr-150826133844-lva1-app6891_95-1270",
+   "deck": 15,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d015_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d015_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_015.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_015.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many pairs of clasped hands can be seen in the photograph of people sitting at a table?",
+  "gold_standard": "2",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dr-150826133844-lva1-app6891_95-1270",
+   "deck": 15,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d015_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d016_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_016.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_016.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the common term for \"oral cavity\"?",
+  "gold_standard": "Mouth",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1physiologyofthedigestivesystem-141022005700-conversion-gate02_95-607",
+   "deck": 16,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d016_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d016_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_016.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_016.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the common term for \"oral cavity\"?",
+  "gold_standard": "Mouth",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1physiologyofthedigestivesystem-141022005700-conversion-gate02_95-607",
+   "deck": 16,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d016_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d016_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_016.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_016.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the common term for \"oral cavity\"?",
+  "gold_standard": "Mouth",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1physiologyofthedigestivesystem-141022005700-conversion-gate02_95-607",
+   "deck": 16,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d016_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d016_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_016.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_016.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is another term for Salivary Glands?",
+  "gold_standard": "Parotid",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1physiologyofthedigestivesystem-141022005700-conversion-gate02_95-606",
+   "deck": 16,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d016_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d016_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_016.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_016.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is another term for Salivary Glands?",
+  "gold_standard": "Parotid",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1physiologyofthedigestivesystem-141022005700-conversion-gate02_95-606",
+   "deck": 16,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d016_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d016_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_016.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_016.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is another term for Salivary Glands?",
+  "gold_standard": "Parotid",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1physiologyofthedigestivesystem-141022005700-conversion-gate02_95-606",
+   "deck": 16,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d016_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d017_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_017.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_017.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which year achieved the lower ratio of average annual attrition to add-on/upgrade sales, FY11 or FY13?",
+  "gold_standard": "FY11",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dreamforce2013investmentcommunitypresentation-140730174638-phpapp01_95-1456",
+   "deck": 17,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d017_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d017_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_017.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_017.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which year achieved the lower ratio of average annual attrition to add-on/upgrade sales, FY11 or FY13?",
+  "gold_standard": "FY11",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dreamforce2013investmentcommunitypresentation-140730174638-phpapp01_95-1456",
+   "deck": 17,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d017_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d017_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_017.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_017.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which year achieved the lower ratio of average annual attrition to add-on/upgrade sales, FY11 or FY13?",
+  "gold_standard": "FY11",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dreamforce2013investmentcommunitypresentation-140730174638-phpapp01_95-1456",
+   "deck": 17,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d017_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d017_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_017.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_017.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the total FY'14 YTD revenue growth of EMEA and APAC in million dollars?",
+  "gold_standard": "846",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dreamforce2013investmentcommunitypresentation-140730174638-phpapp01_95-1455",
+   "deck": 17,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d017_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d017_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_017.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_017.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the total FY'14 YTD revenue growth of EMEA and APAC in million dollars?",
+  "gold_standard": "846",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dreamforce2013investmentcommunitypresentation-140730174638-phpapp01_95-1455",
+   "deck": 17,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d017_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d017_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_017.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_017.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the total FY'14 YTD revenue growth of EMEA and APAC in million dollars?",
+  "gold_standard": "846",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dreamforce2013investmentcommunitypresentation-140730174638-phpapp01_95-1455",
+   "deck": 17,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d017_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d018_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_018.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_018.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the three types of Objectives?",
+  "gold_standard": "['Business', 'Skill', 'Training']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:13-sellingskillsinpharmaceuticals-day3-140716011102-phpapp01_95-38",
+   "deck": 18,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d018_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d018_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_018.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_018.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the three types of Objectives?",
+  "gold_standard": "['Business', 'Skill', 'Training']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:13-sellingskillsinpharmaceuticals-day3-140716011102-phpapp01_95-38",
+   "deck": 18,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d018_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d018_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_018.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_018.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the three types of Objectives?",
+  "gold_standard": "['Business', 'Skill', 'Training']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:13-sellingskillsinpharmaceuticals-day3-140716011102-phpapp01_95-38",
+   "deck": 18,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d018_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d018_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_018.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_018.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are four examples of a Business Objective?",
+  "gold_standard": "['Increase Market Share', 'Improve profitability', 'Reduce Turnover', 'Raise Sales Productivity']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:13-sellingskillsinpharmaceuticals-day3-140716011102-phpapp01_95-39",
+   "deck": 18,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d018_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d018_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_018.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_018.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are four examples of a Business Objective?",
+  "gold_standard": "['Increase Market Share', 'Improve profitability', 'Reduce Turnover', 'Raise Sales Productivity']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:13-sellingskillsinpharmaceuticals-day3-140716011102-phpapp01_95-39",
+   "deck": 18,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d018_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d018_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_018.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_018.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are four examples of a Business Objective?",
+  "gold_standard": "['Increase Market Share', 'Improve profitability', 'Reduce Turnover', 'Raise Sales Productivity']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:13-sellingskillsinpharmaceuticals-day3-140716011102-phpapp01_95-39",
+   "deck": 18,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d018_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d019_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_019.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_019.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many soft C's are there in Data Scientist?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:datascientist101-bidutch-handout-130701081317-phpapp01_95-9024",
+   "deck": 19,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d019_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d019_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_019.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_019.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many soft C's are there in Data Scientist?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:datascientist101-bidutch-handout-130701081317-phpapp01_95-9024",
+   "deck": 19,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d019_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d019_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_019.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_019.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many soft C's are there in Data Scientist?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:datascientist101-bidutch-handout-130701081317-phpapp01_95-9024",
+   "deck": 19,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d019_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d019_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_019.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_019.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Who owns the copyright for the diagram made from puzzle pieces?",
+  "gold_standard": "['Jos van Dongen', 'SAS Netherlands']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:datascientist101-bidutch-handout-130701081317-phpapp01_95-1070",
+   "deck": 19,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d019_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d019_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_019.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_019.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Who owns the copyright for the diagram made from puzzle pieces?",
+  "gold_standard": "['Jos van Dongen', 'SAS Netherlands']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:datascientist101-bidutch-handout-130701081317-phpapp01_95-1070",
+   "deck": 19,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d019_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d019_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_019.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_019.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Who owns the copyright for the diagram made from puzzle pieces?",
+  "gold_standard": "['Jos van Dongen', 'SAS Netherlands']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:datascientist101-bidutch-handout-130701081317-phpapp01_95-1070",
+   "deck": 19,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d019_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d020_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_020.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_020.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In which area are sales the strongest?",
+  "gold_standard": "Oncology",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2009pharmdaymccoy-090924091501-phpapp01_95-141",
+   "deck": 20,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d020_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d020_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_020.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_020.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In which area are sales the strongest?",
+  "gold_standard": "Oncology",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2009pharmdaymccoy-090924091501-phpapp01_95-141",
+   "deck": 20,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d020_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d020_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_020.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_020.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In which area are sales the strongest?",
+  "gold_standard": "Oncology",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2009pharmdaymccoy-090924091501-phpapp01_95-141",
+   "deck": 20,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d020_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d020_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_020.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_020.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Were Oncology Sales higher in 2007 or 2011?",
+  "gold_standard": "2011",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2009pharmdaymccoy-090924091501-phpapp01_95-140",
+   "deck": 20,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d020_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d020_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_020.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_020.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Were Oncology Sales higher in 2007 or 2011?",
+  "gold_standard": "2011",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2009pharmdaymccoy-090924091501-phpapp01_95-140",
+   "deck": 20,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d020_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d020_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_020.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_020.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Were Oncology Sales higher in 2007 or 2011?",
+  "gold_standard": "2011",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2009pharmdaymccoy-090924091501-phpapp01_95-140",
+   "deck": 20,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d020_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d021_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_021.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_021.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which stage is Integrity vs. Despair?",
+  "gold_standard": "8",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:abmc22-151011125450-lva1-app6891_95-677",
+   "deck": 21,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d021_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d021_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_021.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_021.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which stage is Integrity vs. Despair?",
+  "gold_standard": "8",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:abmc22-151011125450-lva1-app6891_95-677",
+   "deck": 21,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d021_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d021_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_021.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_021.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which stage is Integrity vs. Despair?",
+  "gold_standard": "8",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:abmc22-151011125450-lva1-app6891_95-677",
+   "deck": 21,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d021_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d021_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_021.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_021.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many factors are there that influence  behaviour?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:abmc22-151011125450-lva1-app6891_95-8974",
+   "deck": 21,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d021_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d021_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_021.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_021.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many factors are there that influence  behaviour?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:abmc22-151011125450-lva1-app6891_95-8974",
+   "deck": 21,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d021_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d021_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_021.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_021.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many factors are there that influence  behaviour?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:abmc22-151011125450-lva1-app6891_95-8974",
+   "deck": 21,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d021_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d022_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_022.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_022.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What service does the website Hashtagify.me provide?",
+  "gold_standard": "Advanced Hashtag Search",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1asocialrecruitingunplugged-150430024620-conversion-gate01_95-360",
+   "deck": 22,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d022_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d022_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_022.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_022.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What service does the website Hashtagify.me provide?",
+  "gold_standard": "Advanced Hashtag Search",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1asocialrecruitingunplugged-150430024620-conversion-gate01_95-360",
+   "deck": 22,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d022_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d022_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_022.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_022.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What service does the website Hashtagify.me provide?",
+  "gold_standard": "Advanced Hashtag Search",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1asocialrecruitingunplugged-150430024620-conversion-gate01_95-360",
+   "deck": 22,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d022_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d022_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_022.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_022.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of social job seekers are age 39 or lower?",
+  "gold_standard": "70",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1asocialrecruitingunplugged-150430024620-conversion-gate01_95-356",
+   "deck": 22,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d022_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d022_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_022.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_022.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of social job seekers are age 39 or lower?",
+  "gold_standard": "70",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1asocialrecruitingunplugged-150430024620-conversion-gate01_95-356",
+   "deck": 22,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d022_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d022_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_022.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_022.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of social job seekers are age 39 or lower?",
+  "gold_standard": "70",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:1asocialrecruitingunplugged-150430024620-conversion-gate01_95-356",
+   "deck": 22,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d022_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d023_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_023.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_023.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Who led Intercom's Series B?",
+  "gold_standard": "Bessemer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015saastrannualpresomamoonhamidvfuploadv2-150205033745-conversion-gate02_95-19",
+   "deck": 23,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d023_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d023_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_023.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_023.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Who led Intercom's Series B?",
+  "gold_standard": "Bessemer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015saastrannualpresomamoonhamidvfuploadv2-150205033745-conversion-gate02_95-19",
+   "deck": 23,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d023_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d023_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_023.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_023.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Who led Intercom's Series B?",
+  "gold_standard": "Bessemer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015saastrannualpresomamoonhamidvfuploadv2-150205033745-conversion-gate02_95-19",
+   "deck": 23,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d023_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d023_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_023.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_023.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are two examples of companies that support Security & Control?",
+  "gold_standard": "['onelogin', 'netskope']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015saastrannualpresomamoonhamidvfuploadv2-150205033745-conversion-gate02_95-13",
+   "deck": 23,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d023_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d023_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_023.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_023.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are two examples of companies that support Security & Control?",
+  "gold_standard": "['onelogin', 'netskope']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015saastrannualpresomamoonhamidvfuploadv2-150205033745-conversion-gate02_95-13",
+   "deck": 23,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d023_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d023_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_023.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_023.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are two examples of companies that support Security & Control?",
+  "gold_standard": "['onelogin', 'netskope']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015saastrannualpresomamoonhamidvfuploadv2-150205033745-conversion-gate02_95-13",
+   "deck": 23,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d023_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d024_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_024.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_024.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How much was account number 601 debited in euros?",
+  "gold_standard": "10.00",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:0782ee51-165d-4e34-a09c-2b7f8dacff01-150403064822-conversion-gate01_95-427",
+   "deck": 24,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d024_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d024_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_024.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_024.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How much was account number 601 debited in euros?",
+  "gold_standard": "10.00",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:0782ee51-165d-4e34-a09c-2b7f8dacff01-150403064822-conversion-gate01_95-427",
+   "deck": 24,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d024_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d024_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_024.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_024.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How much was account number 601 debited in euros?",
+  "gold_standard": "10.00",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:0782ee51-165d-4e34-a09c-2b7f8dacff01-150403064822-conversion-gate01_95-427",
+   "deck": 24,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d024_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d024_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_024.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_024.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which cluster does JournalCodeML belong to?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:0782ee51-165d-4e34-a09c-2b7f8dacff01-150403064822-conversion-gate01_95-428",
+   "deck": 24,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d024_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d024_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_024.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_024.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which cluster does JournalCodeML belong to?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:0782ee51-165d-4e34-a09c-2b7f8dacff01-150403064822-conversion-gate01_95-428",
+   "deck": 24,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d024_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d024_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_024.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_024.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which cluster does JournalCodeML belong to?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:0782ee51-165d-4e34-a09c-2b7f8dacff01-150403064822-conversion-gate01_95-428",
+   "deck": 24,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d024_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d025_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_025.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_025.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which edition of BCG licensing survey was launched in the summer of 2014?",
+  "gold_standard": "Sixth",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014biopharmaceuticalpartneringsurvey-150109151015-conversion-gate01_95-1415",
+   "deck": 25,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d025_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d025_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_025.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_025.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which edition of BCG licensing survey was launched in the summer of 2014?",
+  "gold_standard": "Sixth",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014biopharmaceuticalpartneringsurvey-150109151015-conversion-gate01_95-1415",
+   "deck": 25,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d025_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d025_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_025.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_025.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which edition of BCG licensing survey was launched in the summer of 2014?",
+  "gold_standard": "Sixth",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014biopharmaceuticalpartneringsurvey-150109151015-conversion-gate01_95-1415",
+   "deck": 25,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d025_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d025_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_025.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_025.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three development and commercialization capabilities are key considerations for licensors?",
+  "gold_standard": "['clinical', 'regulatory', 'global reach']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014biopharmaceuticalpartneringsurvey-150109151015-conversion-gate01_95-80",
+   "deck": 25,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d025_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d025_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_025.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_025.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three development and commercialization capabilities are key considerations for licensors?",
+  "gold_standard": "['clinical', 'regulatory', 'global reach']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014biopharmaceuticalpartneringsurvey-150109151015-conversion-gate01_95-80",
+   "deck": 25,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d025_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d025_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_025.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_025.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What three development and commercialization capabilities are key considerations for licensors?",
+  "gold_standard": "['clinical', 'regulatory', 'global reach']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014biopharmaceuticalpartneringsurvey-150109151015-conversion-gate01_95-80",
+   "deck": 25,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d025_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d026_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_026.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_026.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "There is a shift from upfront payment to what type of payment?",
+  "gold_standard": "ongoing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2010-04insidesocialappsplayfishfinal-100423120609-phpapp02_95-693",
+   "deck": 26,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d026_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d026_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_026.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_026.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "There is a shift from upfront payment to what type of payment?",
+  "gold_standard": "ongoing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2010-04insidesocialappsplayfishfinal-100423120609-phpapp02_95-693",
+   "deck": 26,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d026_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d026_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_026.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_026.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "There is a shift from upfront payment to what type of payment?",
+  "gold_standard": "ongoing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2010-04insidesocialappsplayfishfinal-100423120609-phpapp02_95-693",
+   "deck": 26,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d026_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d026_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_026.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_026.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What game platform has an audience of over 1 billion?",
+  "gold_standard": "Free-to-play / online / social",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2010-04insidesocialappsplayfishfinal-100423120609-phpapp02_95-696",
+   "deck": 26,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d026_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d026_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_026.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_026.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What game platform has an audience of over 1 billion?",
+  "gold_standard": "Free-to-play / online / social",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2010-04insidesocialappsplayfishfinal-100423120609-phpapp02_95-696",
+   "deck": 26,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d026_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d026_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_026.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_026.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What game platform has an audience of over 1 billion?",
+  "gold_standard": "Free-to-play / online / social",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2010-04insidesocialappsplayfishfinal-100423120609-phpapp02_95-696",
+   "deck": 26,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d026_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d027_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_027.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_027.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In what year was Quinlan's work on Decision Trees?",
+  "gold_standard": "1979",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:bigml-apidays-150507023239-lva1-app6892_95-979",
+   "deck": 27,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d027_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d027_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_027.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_027.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In what year was Quinlan's work on Decision Trees?",
+  "gold_standard": "1979",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:bigml-apidays-150507023239-lva1-app6892_95-979",
+   "deck": 27,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d027_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d027_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_027.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_027.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In what year was Quinlan's work on Decision Trees?",
+  "gold_standard": "1979",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:bigml-apidays-150507023239-lva1-app6892_95-979",
+   "deck": 27,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d027_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d027_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_027.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_027.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What was a pre-HADOOP tool from 1993?",
+  "gold_standard": "WEKA",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:bigml-apidays-150507023239-lva1-app6892_95-982",
+   "deck": 27,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d027_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d027_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_027.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_027.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What was a pre-HADOOP tool from 1993?",
+  "gold_standard": "WEKA",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:bigml-apidays-150507023239-lva1-app6892_95-982",
+   "deck": 27,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d027_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d027_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_027.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_027.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What was a pre-HADOOP tool from 1993?",
+  "gold_standard": "WEKA",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:bigml-apidays-150507023239-lva1-app6892_95-982",
+   "deck": 27,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d027_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d028_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_028.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_028.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are six areas of the Avella app?",
+  "gold_standard": "['My Prescriptions', 'Start my Refill', 'My Doctors', 'Pharmacy Locator', 'Social Media', 'Settings']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014armadaspecialtyatretail-140512204732-phpapp02_95-670",
+   "deck": 28,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d028_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d028_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_028.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_028.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are six areas of the Avella app?",
+  "gold_standard": "['My Prescriptions', 'Start my Refill', 'My Doctors', 'Pharmacy Locator', 'Social Media', 'Settings']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014armadaspecialtyatretail-140512204732-phpapp02_95-670",
+   "deck": 28,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d028_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d028_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_028.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_028.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are six areas of the Avella app?",
+  "gold_standard": "['My Prescriptions', 'Start my Refill', 'My Doctors', 'Pharmacy Locator', 'Social Media', 'Settings']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014armadaspecialtyatretail-140512204732-phpapp02_95-670",
+   "deck": 28,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d028_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d028_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_028.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_028.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are six areas of the app of the company where Rebecca M. Shanahan is CEO?",
+  "gold_standard": "['My Prescriptions', 'Start my Refill', 'My Doctors', 'Pharmacy Locator', 'Social Media', 'Settings']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014armadaspecialtyatretail-140512204732-phpapp02_95-671",
+   "deck": 28,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d028_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d028_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_028.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_028.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are six areas of the app of the company where Rebecca M. Shanahan is CEO?",
+  "gold_standard": "['My Prescriptions', 'Start my Refill', 'My Doctors', 'Pharmacy Locator', 'Social Media', 'Settings']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014armadaspecialtyatretail-140512204732-phpapp02_95-671",
+   "deck": 28,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d028_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d028_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_028.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_028.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are six areas of the app of the company where Rebecca M. Shanahan is CEO?",
+  "gold_standard": "['My Prescriptions', 'Start my Refill', 'My Doctors', 'Pharmacy Locator', 'Social Media', 'Settings']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014armadaspecialtyatretail-140512204732-phpapp02_95-671",
+   "deck": 28,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d028_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d029_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_029.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_029.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of Thai drink milk daily?",
+  "gold_standard": "39",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-milkreport-thai-150709085503-lva1-app6891_95-1435",
+   "deck": 29,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d029_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d029_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_029.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_029.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of Thai drink milk daily?",
+  "gold_standard": "39",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-milkreport-thai-150709085503-lva1-app6891_95-1435",
+   "deck": 29,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d029_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d029_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_029.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_029.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of Thai drink milk daily?",
+  "gold_standard": "39",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-milkreport-thai-150709085503-lva1-app6891_95-1435",
+   "deck": 29,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d029_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d029_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_029.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_029.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the percentage of people who drink milk daily in thailand?",
+  "gold_standard": "39",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-milkreport-thai-150709085503-lva1-app6891_95-1365",
+   "deck": 29,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d029_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d029_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_029.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_029.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the percentage of people who drink milk daily in thailand?",
+  "gold_standard": "39",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-milkreport-thai-150709085503-lva1-app6891_95-1365",
+   "deck": 29,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d029_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d029_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_029.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_029.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the percentage of people who drink milk daily in thailand?",
+  "gold_standard": "39",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim072015-milkreport-thai-150709085503-lva1-app6891_95-1365",
+   "deck": 29,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d029_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d030_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_030.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_030.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the shift away from resisting and fearing individual differences moving toward?",
+  "gold_standard": "Accepting and utilizing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2valuesassumptionsandbeliefsinod-140903071222-phpapp01_95-457",
+   "deck": 30,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d030_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d030_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_030.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_030.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the shift away from resisting and fearing individual differences moving toward?",
+  "gold_standard": "Accepting and utilizing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2valuesassumptionsandbeliefsinod-140903071222-phpapp01_95-457",
+   "deck": 30,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d030_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d030_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_030.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_030.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the shift away from resisting and fearing individual differences moving toward?",
+  "gold_standard": "Accepting and utilizing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2valuesassumptionsandbeliefsinod-140903071222-phpapp01_95-457",
+   "deck": 30,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d030_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d030_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_030.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_030.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the approach associated with Eric Trist prominent?",
+  "gold_standard": "1940s to 1960s",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2valuesassumptionsandbeliefsinod-140903071222-phpapp01_95-455",
+   "deck": 30,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d030_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d030_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_030.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_030.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the approach associated with Eric Trist prominent?",
+  "gold_standard": "1940s to 1960s",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2valuesassumptionsandbeliefsinod-140903071222-phpapp01_95-455",
+   "deck": 30,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d030_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d030_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_030.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_030.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was the approach associated with Eric Trist prominent?",
+  "gold_standard": "1940s to 1960s",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2valuesassumptionsandbeliefsinod-140903071222-phpapp01_95-455",
+   "deck": 30,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d030_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d031_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_031.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_031.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the website to get your digital copy for the country where shoppers rely more heavily on mobile than their American counterparts?",
+  "gold_standard": "Bazaarvoice.com/uk/conversationindex",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:94772e92-4c30-40b8-bfd6-d8b80b722139-150402112603-conversion-gate01_95-897",
+   "deck": 31,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d031_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d031_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_031.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_031.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the website to get your digital copy for the country where shoppers rely more heavily on mobile than their American counterparts?",
+  "gold_standard": "Bazaarvoice.com/uk/conversationindex",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:94772e92-4c30-40b8-bfd6-d8b80b722139-150402112603-conversion-gate01_95-897",
+   "deck": 31,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d031_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d031_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_031.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_031.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the website to get your digital copy for the country where shoppers rely more heavily on mobile than their American counterparts?",
+  "gold_standard": "Bazaarvoice.com/uk/conversationindex",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:94772e92-4c30-40b8-bfd6-d8b80b722139-150402112603-conversion-gate01_95-897",
+   "deck": 31,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d031_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d031_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_031.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_031.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which volume is the conversion index?",
+  "gold_standard": "8",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:94772e92-4c30-40b8-bfd6-d8b80b722139-150402112603-conversion-gate01_95-8567",
+   "deck": 31,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d031_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d031_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_031.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_031.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which volume is the conversion index?",
+  "gold_standard": "8",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:94772e92-4c30-40b8-bfd6-d8b80b722139-150402112603-conversion-gate01_95-8567",
+   "deck": 31,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d031_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d031_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_031.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_031.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which volume is the conversion index?",
+  "gold_standard": "8",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:94772e92-4c30-40b8-bfd6-d8b80b722139-150402112603-conversion-gate01_95-8567",
+   "deck": 31,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d031_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d032_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_032.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_032.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage did healthcare contributed in Bayer?",
+  "gold_standard": "54",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:120110cheuvreuxhandoutfinalweb-120118043904-phpapp01_95-8876",
+   "deck": 32,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d032_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d032_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_032.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_032.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage did healthcare contributed in Bayer?",
+  "gold_standard": "54",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:120110cheuvreuxhandoutfinalweb-120118043904-phpapp01_95-8876",
+   "deck": 32,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d032_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d032_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_032.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_032.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage did healthcare contributed in Bayer?",
+  "gold_standard": "54",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:120110cheuvreuxhandoutfinalweb-120118043904-phpapp01_95-8876",
+   "deck": 32,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d032_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d032_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_032.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_032.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What presentation is the company about?",
+  "gold_standard": "bayer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:120110cheuvreuxhandoutfinalweb-120118043904-phpapp01_95-8513",
+   "deck": 32,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d032_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d032_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_032.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_032.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What presentation is the company about?",
+  "gold_standard": "bayer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:120110cheuvreuxhandoutfinalweb-120118043904-phpapp01_95-8513",
+   "deck": 32,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d032_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d032_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_032.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_032.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What presentation is the company about?",
+  "gold_standard": "bayer",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:120110cheuvreuxhandoutfinalweb-120118043904-phpapp01_95-8513",
+   "deck": 32,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d032_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d033_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_033.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_033.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which Etsy shop is selling a vintage walnut credenza for 895.00 USD?",
+  "gold_standard": "Hindsvik",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:continuous-experimentation-121202174027-phpapp02_95-948",
+   "deck": 33,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d033_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d033_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_033.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_033.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which Etsy shop is selling a vintage walnut credenza for 895.00 USD?",
+  "gold_standard": "Hindsvik",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:continuous-experimentation-121202174027-phpapp02_95-948",
+   "deck": 33,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d033_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d033_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_033.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_033.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which Etsy shop is selling a vintage walnut credenza for 895.00 USD?",
+  "gold_standard": "Hindsvik",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:continuous-experimentation-121202174027-phpapp02_95-948",
+   "deck": 33,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d033_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d033_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_033.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_033.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which shop in the marketplace for which Dan McKinley is Principal Engineer is selling a vintage walnut credenza for 895.00 USD?",
+  "gold_standard": "Hindsvik",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:continuous-experimentation-121202174027-phpapp02_95-949",
+   "deck": 33,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d033_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d033_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_033.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_033.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which shop in the marketplace for which Dan McKinley is Principal Engineer is selling a vintage walnut credenza for 895.00 USD?",
+  "gold_standard": "Hindsvik",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:continuous-experimentation-121202174027-phpapp02_95-949",
+   "deck": 33,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d033_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d033_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_033.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_033.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Which shop in the marketplace for which Dan McKinley is Principal Engineer is selling a vintage walnut credenza for 895.00 USD?",
+  "gold_standard": "Hindsvik",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:continuous-experimentation-121202174027-phpapp02_95-949",
+   "deck": 33,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d033_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d034_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_034.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_034.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of the group of which 26-percent said they use Customer Renewal Rates to assess content marketing success  use content marketing?",
+  "gold_standard": "77",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015b2cresearch-141014153121-conversion-gate02_95-388",
+   "deck": 34,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d034_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d034_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_034.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_034.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of the group of which 26-percent said they use Customer Renewal Rates to assess content marketing success  use content marketing?",
+  "gold_standard": "77",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015b2cresearch-141014153121-conversion-gate02_95-388",
+   "deck": 34,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d034_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d034_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_034.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_034.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of the group of which 26-percent said they use Customer Renewal Rates to assess content marketing success  use content marketing?",
+  "gold_standard": "77",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015b2cresearch-141014153121-conversion-gate02_95-388",
+   "deck": 34,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d034_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d034_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_034.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_034.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of B2C marketers' organization have dedicated content marketing group?",
+  "gold_standard": "45",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015b2cresearch-141014153121-conversion-gate02_95-8916",
+   "deck": 34,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d034_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d034_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_034.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_034.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of B2C marketers' organization have dedicated content marketing group?",
+  "gold_standard": "45",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015b2cresearch-141014153121-conversion-gate02_95-8916",
+   "deck": 34,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d034_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d034_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_034.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_034.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of B2C marketers' organization have dedicated content marketing group?",
+  "gold_standard": "45",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2015b2cresearch-141014153121-conversion-gate02_95-8916",
+   "deck": 34,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d034_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d035_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_035.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_035.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Is CINT-BG-101H an example of hand held metal detector?",
+  "gold_standard": "Yes",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:detectorscanners-150716114003-lva1-app6891_95-9033",
+   "deck": 35,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d035_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d035_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_035.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_035.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Is CINT-BG-101H an example of hand held metal detector?",
+  "gold_standard": "Yes",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:detectorscanners-150716114003-lva1-app6891_95-9033",
+   "deck": 35,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d035_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d035_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_035.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_035.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Is CINT-BG-101H an example of hand held metal detector?",
+  "gold_standard": "Yes",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:detectorscanners-150716114003-lva1-app6891_95-9033",
+   "deck": 35,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d035_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d035_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_035.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_035.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the difference of working power supply (in voltages) between CINT-SP-SCN and CINT-ED-30H?",
+  "gold_standard": "0",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:detectorscanners-150716114003-lva1-app6891_95-1329",
+   "deck": 35,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d035_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d035_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_035.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_035.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the difference of working power supply (in voltages) between CINT-SP-SCN and CINT-ED-30H?",
+  "gold_standard": "0",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:detectorscanners-150716114003-lva1-app6891_95-1329",
+   "deck": 35,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d035_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d035_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_035.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_035.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the difference of working power supply (in voltages) between CINT-SP-SCN and CINT-ED-30H?",
+  "gold_standard": "0",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:detectorscanners-150716114003-lva1-app6891_95-1329",
+   "deck": 35,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d035_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d036_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_036.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_036.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the sum of all the numbers on the face of the VISA card?",
+  "gold_standard": "33",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:credit-card-fraud-100112111803-phpapp01_95-1439",
+   "deck": 36,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d036_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d036_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_036.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_036.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the sum of all the numbers on the face of the VISA card?",
+  "gold_standard": "33",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:credit-card-fraud-100112111803-phpapp01_95-1439",
+   "deck": 36,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d036_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d036_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_036.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_036.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the sum of all the numbers on the face of the VISA card?",
+  "gold_standard": "33",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:credit-card-fraud-100112111803-phpapp01_95-1439",
+   "deck": 36,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d036_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d036_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_036.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_036.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was first credit card made?",
+  "gold_standard": "1920 A.D",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:credit-card-fraud-100112111803-phpapp01_95-9019",
+   "deck": 36,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d036_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d036_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_036.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_036.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was first credit card made?",
+  "gold_standard": "1920 A.D",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:credit-card-fraud-100112111803-phpapp01_95-9019",
+   "deck": 36,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d036_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d036_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_036.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_036.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "When was first credit card made?",
+  "gold_standard": "1920 A.D",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:credit-card-fraud-100112111803-phpapp01_95-9019",
+   "deck": 36,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d036_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d037_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_037.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_037.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the photograph of a man with short hair and a grey background, what is his facial expression?",
+  "gold_standard": "smile",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:designingreactivesystemswithakka-nospeakernotes-150725002219-lva1-app6892_95-1407",
+   "deck": 37,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d037_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d037_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_037.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_037.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the photograph of a man with short hair and a grey background, what is his facial expression?",
+  "gold_standard": "smile",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:designingreactivesystemswithakka-nospeakernotes-150725002219-lva1-app6892_95-1407",
+   "deck": 37,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d037_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d037_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_037.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_037.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the photograph of a man with short hair and a grey background, what is his facial expression?",
+  "gold_standard": "smile",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:designingreactivesystemswithakka-nospeakernotes-150725002219-lva1-app6892_95-1407",
+   "deck": 37,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d037_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d037_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_037.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_037.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the photograph of a man with short hair and a grey background, how many more eyes than noses are visible?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:designingreactivesystemswithakka-nospeakernotes-150725002219-lva1-app6892_95-1409",
+   "deck": 37,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d037_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d037_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_037.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_037.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the photograph of a man with short hair and a grey background, how many more eyes than noses are visible?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:designingreactivesystemswithakka-nospeakernotes-150725002219-lva1-app6892_95-1409",
+   "deck": 37,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d037_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d037_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_037.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_037.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "In the photograph of a man with short hair and a grey background, how many more eyes than noses are visible?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:designingreactivesystemswithakka-nospeakernotes-150725002219-lva1-app6892_95-1409",
+   "deck": 37,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d037_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d038_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_038.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_038.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are three types of node in HDFS architecture?",
+  "gold_standard": "['Name', 'Data', 'Backup']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20140328usergroupmeeting-140401104518-phpapp02_95-792",
+   "deck": 38,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d038_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d038_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_038.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_038.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are three types of node in HDFS architecture?",
+  "gold_standard": "['Name', 'Data', 'Backup']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20140328usergroupmeeting-140401104518-phpapp02_95-792",
+   "deck": 38,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d038_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d038_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_038.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_038.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are three types of node in HDFS architecture?",
+  "gold_standard": "['Name', 'Data', 'Backup']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20140328usergroupmeeting-140401104518-phpapp02_95-792",
+   "deck": 38,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d038_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d038_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_038.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_038.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is YARN in HADOOP 2.0?",
+  "gold_standard": "cluster resource management",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20140328usergroupmeeting-140401104518-phpapp02_95-791",
+   "deck": 38,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d038_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d038_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_038.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_038.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is YARN in HADOOP 2.0?",
+  "gold_standard": "cluster resource management",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20140328usergroupmeeting-140401104518-phpapp02_95-791",
+   "deck": 38,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d038_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d038_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_038.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_038.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is YARN in HADOOP 2.0?",
+  "gold_standard": "cluster resource management",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20140328usergroupmeeting-140401104518-phpapp02_95-791",
+   "deck": 38,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d038_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d039_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_039.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_039.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the mean primary irritation score that means non-irritating?",
+  "gold_standard": "0",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2hair-damage-1215711995704687-8_95-720",
+   "deck": 39,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d039_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d039_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_039.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_039.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the mean primary irritation score that means non-irritating?",
+  "gold_standard": "0",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2hair-damage-1215711995704687-8_95-720",
+   "deck": 39,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d039_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d039_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_039.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_039.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the mean primary irritation score that means non-irritating?",
+  "gold_standard": "0",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2hair-damage-1215711995704687-8_95-720",
+   "deck": 39,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d039_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d039_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_039.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_039.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the primary skin irritation score of sodium lauryl sulfate?",
+  "gold_standard": "5",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2hair-damage-1215711995704687-8_95-721",
+   "deck": 39,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d039_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d039_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_039.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_039.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the primary skin irritation score of sodium lauryl sulfate?",
+  "gold_standard": "5",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2hair-damage-1215711995704687-8_95-721",
+   "deck": 39,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d039_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d039_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_039.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_039.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the primary skin irritation score of sodium lauryl sulfate?",
+  "gold_standard": "5",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2hair-damage-1215711995704687-8_95-721",
+   "deck": 39,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d039_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d040_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_040.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_040.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are three types of waste?",
+  "gold_standard": "['Solid', 'Liquid', 'Gaseous']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:24-130728052340-phpapp02_95-835",
+   "deck": 40,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d040_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d040_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_040.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_040.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are three types of waste?",
+  "gold_standard": "['Solid', 'Liquid', 'Gaseous']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:24-130728052340-phpapp02_95-835",
+   "deck": 40,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d040_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d040_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_040.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_040.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are three types of waste?",
+  "gold_standard": "['Solid', 'Liquid', 'Gaseous']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:24-130728052340-phpapp02_95-835",
+   "deck": 40,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d040_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d040_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_040.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_040.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are examples of waste with high heavy metal content?",
+  "gold_standard": "['Batteries', 'broken thermometers', 'Blood pressure gauges']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:24-130728052340-phpapp02_95-840",
+   "deck": 40,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d040_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d040_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_040.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_040.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are examples of waste with high heavy metal content?",
+  "gold_standard": "['Batteries', 'broken thermometers', 'Blood pressure gauges']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:24-130728052340-phpapp02_95-840",
+   "deck": 40,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d040_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d040_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_040.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_040.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are examples of waste with high heavy metal content?",
+  "gold_standard": "['Batteries', 'broken thermometers', 'Blood pressure gauges']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:24-130728052340-phpapp02_95-840",
+   "deck": 40,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d040_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d041_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_041.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_041.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the last step of the process that begins with SPARK on the flow chart?",
+  "gold_standard": "SUSTAINABILITY",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:137newbusinessopportunitiesinretail-100608145719-phpapp02_95-873",
+   "deck": 41,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d041_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d041_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_041.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_041.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the last step of the process that begins with SPARK on the flow chart?",
+  "gold_standard": "SUSTAINABILITY",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:137newbusinessopportunitiesinretail-100608145719-phpapp02_95-873",
+   "deck": 41,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d041_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d041_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_041.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_041.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the last step of the process that begins with SPARK on the flow chart?",
+  "gold_standard": "SUSTAINABILITY",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:137newbusinessopportunitiesinretail-100608145719-phpapp02_95-873",
+   "deck": 41,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d041_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d041_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_041.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_041.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What do people become instead of customers?",
+  "gold_standard": "MEMBERS",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:137newbusinessopportunitiesinretail-100608145719-phpapp02_95-871",
+   "deck": 41,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d041_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d041_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_041.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_041.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What do people become instead of customers?",
+  "gold_standard": "MEMBERS",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:137newbusinessopportunitiesinretail-100608145719-phpapp02_95-871",
+   "deck": 41,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d041_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d041_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_041.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_041.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What do people become instead of customers?",
+  "gold_standard": "MEMBERS",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:137newbusinessopportunitiesinretail-100608145719-phpapp02_95-871",
+   "deck": 41,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d041_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d042_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_042.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_042.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Are consumers spending more or less in 2014 compared to 2009?",
+  "gold_standard": "more",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014holidaysurveyresults111814slideshare-141119094426-conversion-gate02_95-334",
+   "deck": 42,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d042_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d042_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_042.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_042.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Are consumers spending more or less in 2014 compared to 2009?",
+  "gold_standard": "more",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014holidaysurveyresults111814slideshare-141119094426-conversion-gate02_95-334",
+   "deck": 42,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d042_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d042_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_042.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_042.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "Are consumers spending more or less in 2014 compared to 2009?",
+  "gold_standard": "more",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014holidaysurveyresults111814slideshare-141119094426-conversion-gate02_95-334",
+   "deck": 42,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d042_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d042_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_042.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_042.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What gift do consumers plan on buying the most?",
+  "gold_standard": "Clothing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014holidaysurveyresults111814slideshare-141119094426-conversion-gate02_95-8902",
+   "deck": 42,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d042_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d042_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_042.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_042.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What gift do consumers plan on buying the most?",
+  "gold_standard": "Clothing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014holidaysurveyresults111814slideshare-141119094426-conversion-gate02_95-8902",
+   "deck": 42,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d042_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d042_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_042.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_042.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What gift do consumers plan on buying the most?",
+  "gold_standard": "Clothing",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:2014holidaysurveyresults111814slideshare-141119094426-conversion-gate02_95-8902",
+   "deck": 42,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d042_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d043_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_043.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_043.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of data does Web Analytics use?",
+  "gold_standard": "Statistical data",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20151107uxxanalyticsuxcampnl-151109085250-lva1-app6891_95-588",
+   "deck": 43,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d043_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d043_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_043.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_043.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of data does Web Analytics use?",
+  "gold_standard": "Statistical data",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20151107uxxanalyticsuxcampnl-151109085250-lva1-app6891_95-588",
+   "deck": 43,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d043_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d043_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_043.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_043.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What kind of data does Web Analytics use?",
+  "gold_standard": "Statistical data",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20151107uxxanalyticsuxcampnl-151109085250-lva1-app6891_95-588",
+   "deck": 43,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d043_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d043_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_043.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_043.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "User Experience analyzes what?",
+  "gold_standard": "Users' intentions and motives",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20151107uxxanalyticsuxcampnl-151109085250-lva1-app6891_95-587",
+   "deck": 43,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d043_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d043_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_043.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_043.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "User Experience analyzes what?",
+  "gold_standard": "Users' intentions and motives",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20151107uxxanalyticsuxcampnl-151109085250-lva1-app6891_95-587",
+   "deck": 43,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d043_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d043_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_043.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_043.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "User Experience analyzes what?",
+  "gold_standard": "Users' intentions and motives",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:20151107uxxanalyticsuxcampnl-151109085250-lva1-app6891_95-587",
+   "deck": 43,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d043_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d044_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_044.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_044.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "By what percentage do companies that put a sales enablement solution in place see their quota attainment increase by?",
+  "gold_standard": "50",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:definitiveguidetosalesenablement1-151115193723-lva1-app6892_95-9030",
+   "deck": 44,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d044_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d044_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_044.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_044.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "By what percentage do companies that put a sales enablement solution in place see their quota attainment increase by?",
+  "gold_standard": "50",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:definitiveguidetosalesenablement1-151115193723-lva1-app6892_95-9030",
+   "deck": 44,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d044_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d044_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_044.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_044.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "By what percentage do companies that put a sales enablement solution in place see their quota attainment increase by?",
+  "gold_standard": "50",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:definitiveguidetosalesenablement1-151115193723-lva1-app6892_95-9030",
+   "deck": 44,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d044_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d044_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_044.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_044.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many components are there in The Definitive Guide to Sales Enablement?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:definitiveguidetosalesenablement1-151115193723-lva1-app6892_95-9031",
+   "deck": 44,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d044_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d044_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_044.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_044.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many components are there in The Definitive Guide to Sales Enablement?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:definitiveguidetosalesenablement1-151115193723-lva1-app6892_95-9031",
+   "deck": 44,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d044_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d044_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_044.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_044.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many components are there in The Definitive Guide to Sales Enablement?",
+  "gold_standard": "4",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:definitiveguidetosalesenablement1-151115193723-lva1-app6892_95-9031",
+   "deck": 44,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d044_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d045_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_045.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_045.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is Planned Parenthood's motto?",
+  "gold_standard": "WE'RE HERE",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:140108campaigns-140113212854-phpapp01_95-663",
+   "deck": 45,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d045_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d045_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_045.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_045.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is Planned Parenthood's motto?",
+  "gold_standard": "WE'RE HERE",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:140108campaigns-140113212854-phpapp01_95-663",
+   "deck": 45,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d045_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d045_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_045.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_045.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is Planned Parenthood's motto?",
+  "gold_standard": "WE'RE HERE",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:140108campaigns-140113212854-phpapp01_95-663",
+   "deck": 45,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d045_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d045_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_045.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_045.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of the users of the service which hosts the video \"Annie Lennox Mandela Dress\" pictured in the presentation are African-American?",
+  "gold_standard": "14",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:140108campaigns-140113212854-phpapp01_95-667",
+   "deck": 45,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d045_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d045_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_045.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_045.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of the users of the service which hosts the video \"Annie Lennox Mandela Dress\" pictured in the presentation are African-American?",
+  "gold_standard": "14",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:140108campaigns-140113212854-phpapp01_95-667",
+   "deck": 45,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d045_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d045_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_045.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_045.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of the users of the service which hosts the video \"Annie Lennox Mandela Dress\" pictured in the presentation are African-American?",
+  "gold_standard": "14",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:140108campaigns-140113212854-phpapp01_95-667",
+   "deck": 45,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d045_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d046_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_046.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_046.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many stars is the most common star rating for hotels?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:130628vietnamhotelmarketoverviewpresentation-alternaty-130707223038-phpapp02_95-127",
+   "deck": 46,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d046_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d046_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_046.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_046.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many stars is the most common star rating for hotels?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:130628vietnamhotelmarketoverviewpresentation-alternaty-130707223038-phpapp02_95-127",
+   "deck": 46,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d046_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d046_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_046.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_046.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many stars is the most common star rating for hotels?",
+  "gold_standard": "1",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:130628vietnamhotelmarketoverviewpresentation-alternaty-130707223038-phpapp02_95-127",
+   "deck": 46,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d046_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d046_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_046.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_046.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many tourists arrived in Vietnam in the year 2012?",
+  "gold_standard": "6.84 million",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:130628vietnamhotelmarketoverviewpresentation-alternaty-130707223038-phpapp02_95-1410",
+   "deck": 46,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d046_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d046_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_046.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_046.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many tourists arrived in Vietnam in the year 2012?",
+  "gold_standard": "6.84 million",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:130628vietnamhotelmarketoverviewpresentation-alternaty-130707223038-phpapp02_95-1410",
+   "deck": 46,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d046_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d046_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_046.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_046.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "How many tourists arrived in Vietnam in the year 2012?",
+  "gold_standard": "6.84 million",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:130628vietnamhotelmarketoverviewpresentation-alternaty-130707223038-phpapp02_95-1410",
+   "deck": 46,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d046_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d047_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_047.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_047.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed do not live in Ho Chi Minh?",
+  "gold_standard": "34",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim082015-motorcycle-vietnam-150807071435-lva1-app6892_95-1087",
+   "deck": 47,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d047_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d047_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_047.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_047.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed do not live in Ho Chi Minh?",
+  "gold_standard": "34",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim082015-motorcycle-vietnam-150807071435-lva1-app6892_95-1087",
+   "deck": 47,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d047_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d047_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_047.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_047.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What percentage of those surveyed do not live in Ho Chi Minh?",
+  "gold_standard": "34",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim082015-motorcycle-vietnam-150807071435-lva1-app6892_95-1087",
+   "deck": 47,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d047_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d047_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_047.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_047.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the percentage of people who concern about price mostly in purchasing a new motorcycle?",
+  "gold_standard": "56",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim082015-motorcycle-vietnam-150807071435-lva1-app6892_95-9048",
+   "deck": 47,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d047_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d047_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_047.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_047.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the percentage of people who concern about price mostly in purchasing a new motorcycle?",
+  "gold_standard": "56",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim082015-motorcycle-vietnam-150807071435-lva1-app6892_95-9048",
+   "deck": 47,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d047_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d047_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_047.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_047.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the percentage of people who concern about price mostly in purchasing a new motorcycle?",
+  "gold_standard": "56",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:dim082015-motorcycle-vietnam-150807071435-lva1-app6892_95-9048",
+   "deck": 47,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d047_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d048_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_048.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_048.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the Relationship between a Principal and Agent?",
+  "gold_standard": "FIDUCIARY",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:agencybyshaveenbandaranayake-150605012904-lva1-app6891_95-233",
+   "deck": 48,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d048_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d048_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_048.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_048.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the Relationship between a Principal and Agent?",
+  "gold_standard": "FIDUCIARY",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:agencybyshaveenbandaranayake-150605012904-lva1-app6891_95-233",
+   "deck": 48,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d048_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d048_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_048.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_048.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What is the Relationship between a Principal and Agent?",
+  "gold_standard": "FIDUCIARY",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:agencybyshaveenbandaranayake-150605012904-lva1-app6891_95-233",
+   "deck": 48,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d048_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d048_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_048.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_048.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the three Types of Principals?",
+  "gold_standard": "['Disclosed', 'Undisclosed', 'Partially Disclosed']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:agencybyshaveenbandaranayake-150605012904-lva1-app6891_95-235",
+   "deck": 48,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d048_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d048_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_048.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_048.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the three Types of Principals?",
+  "gold_standard": "['Disclosed', 'Undisclosed', 'Partially Disclosed']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:agencybyshaveenbandaranayake-150605012904-lva1-app6891_95-235",
+   "deck": 48,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d048_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d048_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_048.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_048.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the three Types of Principals?",
+  "gold_standard": "['Disclosed', 'Undisclosed', 'Partially Disclosed']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:agencybyshaveenbandaranayake-150605012904-lva1-app6891_95-235",
+   "deck": 48,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d048_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d049_q1_s5",
+  "category": "pptx",
+  "file_name": "svqa_049.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_049.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the categories of Tweet Trends?",
+  "gold_standard": "['Tweets Sent', 'Mentions Sent', 'Mentions Received', 'Link Tweets', 'RT's Received']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:16twitterkpiseverycommunitymanagershouldtrack-simplify360-140127011814-phpapp02_95-204",
+   "deck": 49,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d049_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d049_q1_s20",
+  "category": "pptx",
+  "file_name": "svqa_049.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_049.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the categories of Tweet Trends?",
+  "gold_standard": "['Tweets Sent', 'Mentions Sent', 'Mentions Received', 'Link Tweets', 'RT's Received']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:16twitterkpiseverycommunitymanagershouldtrack-simplify360-140127011814-phpapp02_95-204",
+   "deck": 49,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d049_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d049_q1_s80",
+  "category": "pptx",
+  "file_name": "svqa_049.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_049.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What are the categories of Tweet Trends?",
+  "gold_standard": "['Tweets Sent', 'Mentions Sent', 'Mentions Received', 'Link Tweets', 'RT's Received']",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:16twitterkpiseverycommunitymanagershouldtrack-simplify360-140127011814-phpapp02_95-204",
+   "deck": 49,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d049_q1"
+  }
+ },
+ {
+  "id": "SlidesBench__d049_q2_s5",
+  "category": "pptx",
+  "file_name": "svqa_049.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s5/svqa_049.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What Device/App is the most common Mention Source?",
+  "gold_standard": "web",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:16twitterkpiseverycommunitymanagershouldtrack-simplify360-140127011814-phpapp02_95-205",
+   "deck": 49,
+   "size": "s5",
+   "slides": 5,
+   "mirrors": "SlidesBench__d049_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d049_q2_s20",
+  "category": "pptx",
+  "file_name": "svqa_049.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s20/svqa_049.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What Device/App is the most common Mention Source?",
+  "gold_standard": "web",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:16twitterkpiseverycommunitymanagershouldtrack-simplify360-140127011814-phpapp02_95-205",
+   "deck": 49,
+   "size": "s20",
+   "slides": 20,
+   "mirrors": "SlidesBench__d049_q2"
+  }
+ },
+ {
+  "id": "SlidesBench__d049_q2_s80",
+  "category": "pptx",
+  "file_name": "svqa_049.pptx",
+  "file_path": "router/data/synth_office/slides_bench/s80/svqa_049.pptx",
+  "file_exists": true,
+  "query_type": "other",
+  "test_query": "What Device/App is the most common Mention Source?",
+  "gold_standard": "web",
+  "source": {
+   "dataset": "SlidesBench",
+   "from": "SlideVQA",
+   "qa_id": "SlideVQA:16twitterkpiseverycommunitymanagershouldtrack-simplify360-140127011814-phpapp02_95-205",
+   "deck": 49,
+   "size": "s80",
+   "slides": 80,
+   "mirrors": "SlidesBench__d049_q2"
+  }
+ }
+]
