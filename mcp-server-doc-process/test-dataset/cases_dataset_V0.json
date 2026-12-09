@@ -41,7 +41,7 @@
     "query_type": "Financial impact",
     "test_query": "What was the total financial impact and which cost category was largest?",
     "expected_behaviour": "Read the business impact table and identify the total and largest category.",
-    "gold_standard": "Total financial impact: USD 142,000. Largest category: SAP ERP — EDI Transactions at USD 94,000. This was caused by all APAC SAP application servers being unreachable during the outage, disrupting EDI interfaces to logistics partners for 2 hours 35 minutes.",
+    "gold_standard": "The report states a total financial impact of USD 142,000 (TOTAL row of the Business Impact table). The largest cost category is SAP ERP - EDI Transactions at USD 94,000. (The listed line items actually sum to USD 184,040; quoting the stated USD 142,000 total is correct.)",
     "notes": "Must state $142,000 total AND identify SAP ERP ($94,000) as the largest category. Stating the total without the category breakdown is insufficient.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_01_incident_report.docx"
@@ -121,7 +121,7 @@
     "query_type": "Slide content extraction",
     "test_query": "According to the Impact Breakdown slide, what is the total cost and which category has the highest individual cost?",
     "expected_behaviour": "Read the table on the Impact Breakdown slide and find the TOTAL row and the maximum individual cost.",
-    "gold_standard": "Total cost: $142,000 (TOTAL row at the bottom). Highest individual category: SAP ERP — EDI at $94,000, caused by APAC SAP application servers being unreachable during the 2h 35min outage.",
+    "gold_standard": "The TOTAL row shows $142,000 (although the listed rows sum to $184,040). The highest individual category is SAP ERP - EDI at $94,000.",
     "notes": "Must state $142,000 as total and $94,000 for SAP ERP-EDI as the largest category.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_03_security_incident_brief.pptx"
@@ -153,7 +153,7 @@
     "query_type": "Q1 SLA table",
     "test_query": "According to the SLA Performance slide, which is the only metric that MET its target in Q1 2025?",
     "expected_behaviour": "Find the Status column in the SLA Performance table and identify the MET row.",
-    "gold_standard": "P3 Resolution is the only metric that MET its target in Q1 2025 — actual 94.3% vs 90.0% target. All four other metrics show BREACH: P1 (84.2% vs 99.0%), P2 (91.7% vs 95.0%), Availability (99.71% vs 99.9%), and Change Success (96.4% vs 98.0%).",
+    "gold_standard": "P3 Resolution is the only metric that MET its target: 94.3% vs 90.0% target. The other three metrics on the slide are in BREACH: P1 Resolution (84.2% vs 99.0%), P2 Resolution (91.7% vs 95.0%) and Availability (99.71% vs 99.9%).",
     "notes": "Must name P3 Resolution with both values (94.3% actual, 90.0% target) and confirm all others are BREACH.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_03_security_incident_brief.pptx"
@@ -169,7 +169,7 @@
     "query_type": "Row count verification",
     "test_query": "How many rows of data are in this CSV file (excluding the header row)?",
     "expected_behaviour": "Count the data rows in the CSV file.",
-    "gold_standard": "The CSV contains 3,000 data rows (excluding the header row). The file includes 24 columns covering CI_SysID through Risk_Level. Each row represents one configuration item from the ServiceNow CMDB export.",
+    "gold_standard": "The CSV contains 3,000 data rows (excluding the header row).",
     "notes": "Must state exactly 3,000 data rows. 'Large number' or approximate count fails.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_04_cmdb_audit_export.csv"
@@ -201,7 +201,7 @@
     "query_type": "Stale flag analysis",
     "test_query": "What does the Stale_Flag column indicate and what are its possible values?",
     "expected_behaviour": "Read the Stale_Flag column header and sample values to understand its meaning.",
-    "gold_standard": "The Stale_Flag column indicates whether a CI record is stale — i.e., has not been updated via automated discovery in more than 90 days. Possible values are 'Yes' (stale) and 'No' (not stale). Stale CIs require manual review as their accuracy cannot be verified.",
+    "gold_standard": "Stale_Flag marks whether a CI record is flagged as stale (out of date). Its possible values are 'Yes' and 'No' (391 Yes, 2,609 No). The file does not define the staleness rule.",
     "notes": "Must explain the 90-day threshold and both possible values (Yes/No). 'Up to date or not' without the 90-day context is insufficient.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_04_cmdb_audit_export.csv"
@@ -217,7 +217,7 @@
     "query_type": "Risk level distribution",
     "test_query": "What are the possible Risk_Level values in this CMDB export?",
     "expected_behaviour": "Sample the Risk_Level column to identify all distinct values used.",
-    "gold_standard": "The Risk_Level column contains six possible values: Low, Medium, High, Critical, and potentially others based on the generation. The most common values are Low and Medium, with High and Critical used for production-tier systems.",
+    "gold_standard": "Risk_Level has four values: Low, Medium, High and Critical.",
     "notes": "Must identify at least 4 of the 6 risk levels used. 'Low, medium, and high' without Critical is incomplete.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_04_cmdb_audit_export.csv"
@@ -361,7 +361,7 @@
     "query_type": "Executive summary",
     "test_query": "According to the executive summary slide, which specific metric is urgently needed by January 24?",
     "expected_behaviour": "Find the executive summary slide and read the urgent investment bullet.",
-    "gold_standard": "The GPU cluster (GPU-Farm-01 A100) is at 98.1% peak utilisation — a $220K investment decision is required by January 24, 2025. If not resolved, the ML training job ML-TRAIN-0047 scheduled for February will evict inference pods causing production AI service disruptions.",
+    "gold_standard": "The GPU cluster, at 98.1% peak utilisation, needs a $220K investment decision by January 24.",
     "notes": "Must name GPU-Farm-01, the 98.1% utilisation, the $220K figure, and the January 24 deadline specifically.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_07_it_qbr_q1_2025.pptx"
@@ -377,7 +377,7 @@
     "query_type": "Chart content",
     "test_query": "What do the bar charts embedded in the presentation show?",
     "expected_behaviour": "Describe the chart slides embedded in the presentation.",
-    "gold_standard": "The embedded bar charts show SLA compliance by priority (P1 through Change Success) for each month of Q1 2025, incident counts by month, vendor performance scores, IT budget utilisation by category, CMDB health metrics, and patch compliance by platform. Each chart uses colour coding — green for compliant, amber for at-risk, red for breach/critical.",
+    "gold_standard": "The bar charts show: SLA Compliance by Priority for Jan, Feb and Mar 2025 (P1, P2, P3, P4, Availability, Change); Incident Count by Month - FY2024; P1 Critical Incident Count - FY2024; Vendor Performance Scores - Q1 2025; IT Budget Utilisation - Q1 2025 by category; CMDB Health Metrics - Jan 2025; and Patch Compliance - Jan 2025 Emergency Cycle by platform.",
     "notes": "Must describe at least 3 specific chart types (SLA compliance, incident counts, vendor scores, etc.) and mention the colour-coding convention.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_07_it_qbr_q1_2025.pptx"
@@ -425,7 +425,7 @@
     "query_type": "SAP test failure",
     "test_query": "Why did the SAP ERP recovery fail its RTO in the November 2024 DR test?",
     "expected_behaviour": "Find the SAP ERP row in the Recovery Objectives table — check the Last Test column.",
-    "gold_standard": "SAP ERP achieved a PARTIAL PASS in the November 2024 DR test because it exceeded the 1-hour RTO by 22 minutes. The cause was Oracle Data Guard log synchronisation lag — the redo log application on the standby database fell behind, causing the failover sequence to stall waiting for log catch-up. The issue was tuned post-test.",
+    "gold_standard": "The plan states the 2024-11-15 DR test was a PARTIAL PASS because SAP ERP exceeded its 1-hour RTO by 22 minutes, but it gives no cause for that test. Appendix 34 (18 November 2024) instead records SAP ERP at 57 min against a 60 min target ('PARTIAL PASS - Within RTO'). In other tests where SAP ERP failed, the stated cause is 'Oracle Data Guard lag - tuned post-test'. An answer that says the cause is not stated, or cites Oracle Data Guard lag as the documented cause of SAP ERP RTO failures, is correct.",
     "notes": "Must state exactly 22 minutes over RTO and identify Oracle Data Guard log sync lag as the specific cause.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_08_disaster_recovery_plan.docx"
@@ -441,7 +441,7 @@
     "query_type": "Appendix count",
     "test_query": "How many appendices does the DR plan contain?",
     "expected_behaviour": "Count the appendix headings in the document.",
-    "gold_standard": "The DR plan contains 80 appendices (Appendix 1 through Appendix 80), each covering a DR test from a different month spanning approximately 2022–2028. Each appendix includes a results table for the five Tier 0 and Tier 1 services, and approximately every third appendix includes an embedded bar chart showing recovery times visually.",
+    "gold_standard": "The DR plan contains 80 appendices (Appendix 1 through Appendix 80), each a monthly DR test result from February 2022 to September 2028.",
     "notes": "Must state 80 appendices. 'Many appendices' without the count fails.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_08_disaster_recovery_plan.docx"
@@ -553,7 +553,7 @@
     "query_type": "Chart subjects",
     "test_query": "What security metric trends are shown in the embedded chart slides?",
     "expected_behaviour": "Describe the types of charts embedded throughout the presentation.",
-    "gold_standard": "The embedded charts show: (1) vulnerability count by severity (Critical/High/Medium/Low) across 2024 months; (2) patch compliance by platform showing BREACH status for WS2019 and ESXi 8.0; (3) security incident volume by severity class; (4) ISO 27001 domain compliance bars; (5) MFA enrollment rate by user category; (6) vulnerability remediation SLA trend lines. Each chart uses red/amber/green colour coding consistent with the risk framework.",
+    "gold_standard": "The charts show: (1) Vulnerability Count by Severity - 2024 (Critical 28, High 94, Medium 312, Low 648); (2) Incident MTTD and MTTR Trend - FY2024 (hours, High/Critical incidents); (3) Security Incident Volume - FY2024 by severity (Critical 0, High 4, Medium 14, Low 48, Informational 203); (4) Security Patch Compliance Trend - FY2024, monthly Overall Compliance and Critical Patches rising to about 97% by December (72-hour window, 95% policy); (5) MFA Enrollment Rate by User Category (End Users 99%, Admin Accounts 94%, Service Accounts 88%, Contractors 72%, Privileged Users 100%; target 100% by April 30, 2025); (6) Vulnerability Remediation SLA - FY2024 (% remediated within policy window, Critical 72hr and High 30-day).",
     "notes": "Must name at least 4 specific chart types. Generic 'security metrics' description without specifics fails.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_10_annual_security_review.pptx"
@@ -585,7 +585,7 @@
     "query_type": "Total spend",
     "test_query": "What is the total annual IT outsourcing spend across all providers listed in the scorecard?",
     "expected_behaviour": "Sum the Annual Spend column in the provider scorecard table.",
-    "gold_standard": "Total annual IT outsourcing spend: USD $3,454,000. across the 8 providers listed in section 2. The largest single provider is Wipro Infrastructure MSP at $1,200,000/yr (35.8% of total). The second largest is Cognizant at $780,000.",
+    "gold_standard": "Total annual spend across the 8 providers in the Provider Scorecard is USD $3,454,000. The largest is Wipro Infrastructure MSP at $1,200,000 (about 34.7%), followed by Cognizant at $780,000.",
     "notes": "Must state $3,355,000 as the total (or correctly summed) and identify Wipro at $1.2M as the largest. Approximating fails.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_11_it_outsourcing_strategy.docx"
@@ -601,7 +601,7 @@
     "query_type": "Exit recommendation",
     "test_query": "Which vendor is recommended for contract non-renewal and why?",
     "expected_behaviour": "Find the EXIT or DO NOT RENEW recommendation in the scorecard.",
-    "gold_standard": "Rackspace Legacy Hosting is recommended for non-renewal at its July 2025 contract expiry. The specific reason: three infrastructure incidents in Q4 2024 were attributed to Rackspace — including a patching delay on CVE-2024-38112, a firewall misconfiguration that exposed a legacy app to the internet for 4 hours, and an unplanned 2-hour maintenance outage without advance notice. Annual saving from non-renewal: $240,000.",
+    "gold_standard": "Rackspace (Legacy Hosting) is recommended for non-renewal at its July 2025 expiry. The reason given is 3 Q4 incidents, alongside a 64/100 score, 3 SLA breaches and a declining trend (-12pp). Its annual spend is $240,000.",
     "notes": "Must name Rackspace, the July 2025 date, the $240K saving, and describe at least 2 of the 3 specific incidents.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_11_it_outsourcing_strategy.docx"
@@ -617,7 +617,7 @@
     "query_type": "Cognizant terms",
     "test_query": "What are the specific contract terms recommended for Cognizant?",
     "expected_behaviour": "Read the Cognizant row recommendation in the scorecard table.",
-    "gold_standard": "Cognizant is recommended for a 2-year extension with a 5% rate reduction in return for the extended commitment, plus addition of cloud migration support for Waves 2 and 3 as a statement of work amendment. Cognizant scored 85/100 with 0 breaches and an improving ↑+2pp trend.",
+    "gold_standard": "Cognizant is recommended for a 2-year extension with a 5% rate reduction and added cloud scope. It scored 85/100 with 0 SLA breaches and an improving trend (+2pp).",
     "notes": "Must state all three terms: 2-year extension, 5% rate reduction, and cloud migration scope addition (Waves 2 and 3).",
     "files": [
       "test-dataset/doc-qna-dataset_v0/office/off_11_it_outsourcing_strategy.docx"
@@ -1081,7 +1081,7 @@
     "query_type": "Timeline reading",
     "test_query": "According to the embedded timeline chart (Figure 2), at what time was the root cause identified?",
     "expected_behaviour": "Read the Figure 2 caption and the timeline image entry for root cause.",
-    "gold_standard": "04:08 UTC — 'Root cause identified: AT-4421 applied DR BGP community filter to production (approval gate bug)' — 21 minutes after the first BGP alert. Mike Torres and the DevOps team confirmed the Jenkinsfile approval gate defect.",
+    "gold_standard": "04:08 UTC: 'Root cause identified: AT-4421 applied DR BGP filter to production (approval gate bug)', 21 minutes after the first BGP_PEER_LOSS alert at 03:47 UTC.",
     "notes": "Must state 04:08 UTC specifically and describe AT-4421/Jenkinsfile gate as the root cause.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_01_incident_postmortem.docx"
@@ -1113,7 +1113,7 @@
     "query_type": "Vector chart reading",
     "test_query": "What does Figure 1 show and which bars are coloured red vs green?",
     "expected_behaviour": "Read the Figure 1 bar chart and its caption.",
-    "gold_standard": "Figure 1: Q1 2025 SLA Compliance by Priority. 5 bars: P1 Resolution (50.0% — RED, BREACH), P2 Resolution (91.7% — red/amber, BREACH), P3 Resolution (94.3% — GREEN, MET), Service Availability (99.71% — amber, BREACH), Change Success Rate (96.4% — amber, BREACH). Only P3 is green.",
+    "gold_standard": "Figure 1: Q1 2025 SLA Compliance by Priority (caption: 'Red indicates BREACH vs target'). 5 bars showing Q1 averages: P1 Resolution 84.2%, P2 Resolution 91.7%, P3 Resolution 94.3%, Service Availability 99.71%, Change Success Rate 96.4%. Four bars are red (P1, P2, Availability, Change Success, all BREACH); only P3 Resolution is green (MET).",
     "notes": "Must identify which specific bars are red (P1, P2) vs green (P3 only) with their percentages.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_02_sla_performance_report.pdf"
@@ -1161,7 +1161,7 @@
     "query_type": "Network diagram content",
     "test_query": "What does Figure 1 (the network topology diagram) show and how are DOWN nodes identified?",
     "expected_behaviour": "Read the Figure 1 caption and describe the diagram.",
-    "gold_standard": "Figure 1: 'APAC Network Topology — Impact Zone of INC0001234 (DOWN nodes shown in red)'. Shows the APAC network topology with ISP connections → APAC-CORE-R1/R2/R3 (shown in red/DOWN) → firewalls → distribution switches → servers. A legend at the bottom explains red lines = affected BGP paths, grey = normal paths.",
+    "gold_standard": "Figure 1: 'APAC Network Topology - Impact Zone of INC0001234 (DOWN nodes shown in red)'. It shows ISPs (Telia, NTT, Telstra) -> core routers APAC-CORE-R1/R2/R3 -> firewalls FW-SG2/FW-SYD1 -> switches SG-SW-01, SYD-SW-01, TYO-SW-01 -> SAP-APP-01/02, SFDC-RELAY, DNS-SG2, plus NOC-MONITOR. DOWN nodes are identified by red fill and a 'DOWN' label on APAC-CORE-R1, R2 and R3; links from them are drawn red, other links grey. There is no legend.",
     "notes": "Must describe: DOWN routers shown in red, ISP connections, firewalls, switches as downstream, and the legend.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_03_capacity_planning_report.docx"
@@ -1177,7 +1177,7 @@
     "query_type": "Bar chart reading",
     "test_query": "What does Figure 2 show and which systems are colour-coded red?",
     "expected_behaviour": "Read the Figure 2 bar chart and caption.",
-    "gold_standard": "Figure 2: 'Current Infrastructure Utilisation % — January 2025'. 8 bars showing utilisation. Red bars (≥90% CRITICAL): GPU-Farm-01 (98%), VMware-02 APAC (95%), Internet APAC (91%). Amber bars (≥75%): Backup ME5 (81%), K8s APAC (73%). Blue bars (normal): SAN Primary (71%), SAN Secondary (64%), VMware-01 EMEA (68%).",
+    "gold_standard": "Figure 2: 'Current Infrastructure Utilisation - January 2025', 8 bars (Red >=90%, Amber >=75%, Blue normal). Red: GPU-Farm 98%, VMware-02 APAC 95%, Internet APAC 91%. Amber: Backup ME5 81% only. Blue: K8s APAC 73%, SAN Primary 71%, SAN Secondary 64%, VMware-01 EMEA 68%.",
     "notes": "Must identify GPU-Farm and VMware-02 APAC as red, state their percentages, and describe the colour-coding logic.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_03_capacity_planning_report.docx"
@@ -1193,7 +1193,7 @@
     "query_type": "Line chart comparison",
     "test_query": "What do Figures 3 and 4 each show and what is the trend direction in both?",
     "expected_behaviour": "Read the captions of Figures 3 and 4.",
-    "gold_standard": "Figure 3: 'GPU-Farm-01 Peak Utilisation Growth — 13-Month Trend' — shows GPU utilisation growing from 72% in Jan 2024 to 98% in Jan 2025 (strong upward trend). Figure 4: 'SAN Primary Storage Growth' — shows used TB growing from ~720TB to ~945TB over 12 months (~13TB/week linear growth). Both charts show consistently increasing trends heading toward critical thresholds.",
+    "gold_standard": "Figure 3: 'GPU-Farm-01 Peak Utilisation Growth - 13-Month Trend': GPU peak utilisation rises steadily from ~72% (Jan 2024) to ~98% (Jan 2025), crossing the 90% alert threshold around October. Figure 4: 'SAN Primary Storage Growth - January through December 2024': used storage rises from ~720TB (Jan) to ~865TB (Nov), dipping slightly to ~847TB in Dec, against 1.2PB capacity (~13TB/wk growth rate). Both trends are upward.",
     "notes": "Must describe both charts by figure number, name their specific subjects, and confirm upward trend for both.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_03_capacity_planning_report.docx"
@@ -1209,7 +1209,7 @@
     "query_type": "Table lookup",
     "test_query": "In the capacity risk table, which item has the shortest months-to-full, and what action is required, including its cost and decision deadline?",
     "expected_behaviour": "Find the minimum value in the Months to Full column.",
-    "gold_standard": "Backup Target ME5 has the shortest runway at 6.3 months. Required action: Add Azure Blob Cool tier overflow at $43,200/year. Decision deadline: 2025-02-28. This means if no action is taken by February, the backup storage will exhaust around August 2025.",
+    "gold_standard": "Backup Target ME5 has the shortest runway at 6.3 months (81.2% utilised, HIGH risk). Required action: add Azure Blob overflow at $43,200/yr. Decision deadline: 2025-02-28.",
     "notes": "Must name Backup Target ME5, state 6.3 months, and specify the Azure Blob action with cost.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_03_capacity_planning_report.docx"
@@ -1257,7 +1257,7 @@
     "query_type": "Line chart trend",
     "test_query": "What does the Wipro trend chart (Figure 3) show and what is the caption?",
     "expected_behaviour": "Read Figure 3 caption and describe the line chart.",
-    "gold_standard": "Figure 3 caption: 'Wipro MSP SLA Compliance — Declining Trend (Jul 2024–Mar 2025)'. Two lines: Wipro Actual % (declining from 97% in July to 89% in Jan/Feb/Mar 2025) and Target 95% (flat horizontal). The gap between them shows the growing underperformance. Caption notes PIN issued February 2025 and 90-day window.",
+    "gold_standard": "Figure 3 caption: 'Wipro MSP SLA Compliance - Declining Trend (Jul 2024-Mar 2025)'. Chart 'Wipro MSP - Monthly SLA Compliance Trend' (subtitle: 6-month decline of 8pp | PIN issued February 2025 | 90-day window). Two lines: Actual SLA % falling from ~97% (Jul 2024) to ~91% (Dec), ~90% (Jan 2025) and 89% (Feb and Mar 2025), against a flat Target (95%) line; actual drops below target from about Sep/Oct.",
     "notes": "Must describe both lines (actual declining, target flat), the 97%→89% range, and the PIN issued notation.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_05_vendor_performance_pack.docx"
@@ -1273,7 +1273,7 @@
     "query_type": "Migration table",
     "test_query": "How many Rackspace workloads are listed in the exit plan table and which is due first?",
     "expected_behaviour": "Count rows in the Rackspace migration table and find the earliest deadline.",
-    "gold_standard": "8 workloads listed. Earliest deadline: Test/Dev Environment due 2025-03-31 (owned by Ravi Patel, In Progress). The legacy HRMS and Finance App are due in April and May respectively. 6 of 8 workloads show 'Not Started' status.",
+    "gold_standard": "8 Rackspace workloads are listed. Earliest deadline: Test/Dev Environment, due 2025-03-31 (owner Ravi Patel, In Progress). Status: 5 Not Started, 2 Planning (Legacy Finance App due 2025-04-30, Legacy HRMS due 2025-05-31), 1 In Progress.",
     "notes": "Must state 8 workloads, identify Test/Dev (March 31) as first deadline, and note 6 are Not Started.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_05_vendor_performance_pack.docx"
@@ -1305,7 +1305,7 @@
     "query_type": "Chart subject variety",
     "test_query": "What different metrics do the bar chart slides show across the presentation?",
     "expected_behaviour": "Sample several chart slide titles.",
-    "gold_standard": "Bar chart slides cover: SLA compliance by priority for each month of Q1 2025, FY2024 incident volume by month, P1 incident count by month, vendor performance scores, infrastructure capacity utilisation, patch compliance by platform, and IT budget vs actual. Each chart uses colour coding (red = BREACH/CRITICAL, green = MET/OK).",
+    "gold_standard": "Bar chart slides show: SLA Compliance by Priority - Jan 2025 (slides 3, 23, 43) and Mar 2025 (slides 15, 35); P1 Incident Count by month - FY2024 (slides 7, 27, 47); IT Budget vs Actual - Q1 2025 by category (slides 11, 31, 51); Capacity Risk - Current Utilisation % Jan 2025 (slides 19, 39). Slides 59 'Vendor Performance Scores - FY2024' and 60 'Patch Compliance by Platform - Q1 2025' are titled as such but embed the same SLA Compliance by Priority - Jan 2025 chart. Colour coding: red = breach/critical, amber = at risk, green = met.",
     "notes": "Must name at least 5 distinct chart subjects.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_06_it_qbr_q1_2025.pptx"
@@ -1337,7 +1337,7 @@
     "query_type": "Executive summary bullets",
     "test_query": "What are the three main topic areas covered in the Executive Summary bullet slide?",
     "expected_behaviour": "Read the Executive Summary slide content.",
-    "gold_standard": "Three main areas: (1) Service performance in BREACH — P1 SLA 84.2% vs 99% (INC0001234), P2 91.7% vs 95%, Availability 99.71% vs 99.9%; (2) Key achievements — ServiceNow Vancouver, CMDB 68%→78%, patch compliance above 95%; (3) Investment decisions required — GPU cluster $220K by Jan 24, SAN Primary $310K by Mar 15.",
+    "gold_standard": "Three areas: (1) Service performance: three SLA categories in BREACH: P1 84.2% vs 99.0% (INC0001234), P2 91.7% vs 95.0% (INC0001789), Availability 99.71% vs 99.9%; (2) Key achievements: ServiceNow Vancouver release (zero post-go-live incidents, 8,412 flows migrated) and CMDB coverage 68% -> 78%; (3) Investment decisions required urgently: GPU cluster $220K by January 24, SAN Primary $310K by March 15.",
     "notes": "Must name all three areas with specific metrics from each.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_06_it_qbr_q1_2025.pptx"
@@ -1465,7 +1465,7 @@
     "query_type": "Embedded charts",
     "test_query": "What charts are embedded in the Incident Metrics sheet?",
     "expected_behaviour": "Find embedded chart images in the Incident Metrics sheet.",
-    "gold_standard": "3 embedded PNG charts: (1) P1 SLA Compliance FY2023-2025 bar chart (anchored at A5003), (2) Incident Volume by Category bar chart (anchored at H5003), (3) P1 MTTR Trend line chart (anchored at A5020). These are positioned below the 5,000 data rows.",
+    "gold_standard": "3 embedded JPEG chart images: (1) 'P1 SLA Compliance - FY2023-2025' bar chart (anchored at A5003), (2) 'Incident Volume by Category' bar chart (H5003), (3) 'P1 MTTR Trend (minutes)' line chart (A5020). They sit below the 5,000 data rows.",
     "notes": "Must name all 3 charts and their anchor positions.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_09_it_portfolio_workbook.xlsx"
@@ -1513,7 +1513,7 @@
     "query_type": "DR test history chart",
     "test_query": "What does Figure 2 show, and how are the test scores colour-coded by band (green PASS / amber PARTIAL / red FAIL)? Identify any amber or red bars.",
     "expected_behaviour": "Read the Figure 2 DR history bar chart.",
-    "gold_standard": "Figure 2: 'DR Test Scores — FY2021–2024'. 8 bars across 8 test dates. Colour coding per the chart legend: green ≥85 (PASS), amber/orange 70–84 (PARTIAL PASS), red <70 (FAIL). No bars are red (no test scored below 70). Two bars are amber/orange (partial pass): Feb 2021 (72%) and Aug 2021 (78%); the remaining six are green. Nov 2024 shows 88% (green — PASS despite the SAP RTO issue, which was contained to a 22-minute overage). (Note: the amber band may render as orange under JPEG compression; either term is acceptable.)",
+    "gold_standard": "Figure 2: 'DR Test Scores - Historical FY2021 to 2024' (legend PASS >=85 | PARTIAL PASS 70-84 | FAIL <70), 8 bars. Red: Feb 2021 (72), drawn red even though 72 falls in the 70-84 PARTIAL band. Amber: May 2021 (80), Nov 2021 (78), Aug 2023 (82). Green: Aug 2021 (85), Mar 2022 (90), Jun 2022 (85), Nov 2024 (88).",
     "notes": "Must describe the 8-bar chart, identify amber bars as partial passes, and explain the colour thresholds.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_10_dr_manual.docx"
@@ -1545,7 +1545,7 @@
     "query_type": "Vendor coverage",
     "test_query": "How many vendors are profiled in this presentation and what is the structure per vendor?",
     "expected_behaviour": "Count vendor profile groups and describe the slide structure.",
-    "gold_standard": "10 vendors profiled (DataVault, Wipro MSP, Cognizant, Rackspace, IBM, NetGuard, CloudStore, Accenture, PwC, InfraLink). For each vendor, there are 3 dedicated slides: (1) JPEG line chart showing 9-month performance trend vs target, (2) JPEG bar chart showing monthly SLA compliance for all 12 months of FY2024, (3) JPEG KPI scorecard panel with Q1 score, breaches, spend, and decision.",
+    "gold_standard": "10 vendors profiled (DataVault, Wipro MSP, Cognizant, Rackspace, IBM Mainframe, CloudStore, NetGuard, Accenture, PwC IT Audit, InfraLink). Each vendor has 3 slides: (1) 'Performance Trend' line chart: score % vs 85% target, 8 points (Apr-Oct 2024 + Jan 2025; subtitle 'Q2-Q4 2024 + Q1 2025'); (2) 'Monthly SLA FY2024' bar chart covering all 12 months; (3) 'Scorecard' KPI panel with Q1 Score, SLA Breaches, Annual Spend and Decision.",
     "notes": "Must name all 10 vendors and describe the 3-slide structure per vendor.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_11_vendor_review_pack.pptx"
@@ -1577,7 +1577,7 @@
     "query_type": "KPI panel structure",
     "test_query": "What does a vendor KPI scorecard panel contain, and describe the colour coding used?",
     "expected_behaviour": "Read a vendor KPI panel slide.",
-    "gold_standard": "Each vendor KPI panel contains 4 cards: (1) Q1 Score (/100) with trend indicator — colour green/amber/red by score, (2) SLA Breaches count — green if 0, red if >0, (3) Annual Spend — shown in blue (informational), (4) Decision (EXCELLENT/EXTEND/RETAIN/ISSUE PIN/EXIT) — green for positive decisions, red for negative.",
+    "gold_standard": "Each '<Vendor> - Q1 2025 Scorecard' panel has 4 cards: (1) Q1 Score /100 with trend (e.g. 'Trend: -12pp'), green (85-94), amber (76-82), red (64-71); (2) SLA Breaches ('P1/P2 SLA missed'), green if 0, red if >0; (3) Annual Spend ('Contract value'), blue; (4) Decision ('FY2025 recommendation'), green for EXCELLENT/EXTEND/RETAIN, amber for MEDIUM/CONTINUE, red for ISSUE PIN/EXIT.",
     "notes": "Must name all 4 cards and describe the colour logic for each.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_11_vendor_review_pack.pptx"
@@ -1593,7 +1593,7 @@
     "query_type": "Rackspace recommendation",
     "test_query": "What recommendation does the presentation make for Rackspace?",
     "expected_behaviour": "Find the Rackspace vendor slides and read the decision.",
-    "gold_standard": "Rackspace KPI panel shows: Q1 Score 64/100 (red), SLA Breaches 3 (red), Annual Spend $240,000, Decision: EXIT (red). The trend chart shows ↓ -12pp over 6 months. The monthly bar chart shows consistently low compliance. The recommendation is DO NOT RENEW at July 2025 contract expiry.",
+    "gold_standard": "The presentation recommends EXIT. Rackspace scorecard (slide 15): Q1 Score 64/100 (red, Trend -12pp), SLA Breaches 3 (red), Annual Spend $240,000, Decision EXIT ('FY2025 recommendation'). The Monthly SLA FY2024 chart (slide 14, subtitle 'Recommendation: EXIT') shows consistently low compliance (57-65%, all red bars), and the trend chart (slide 13) stays well below the 85% target.",
     "notes": "Must state EXIT decision, 64/100 score, 3 breaches, $240K spend, and July 2025 expiry date.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_11_vendor_review_pack.pptx"
@@ -1625,7 +1625,7 @@
     "query_type": "Vector chart reading",
     "test_query": "What does Figure 1 (the reportlab vector chart) show and which domain is in red?",
     "expected_behaviour": "Read the Figure 1 chart and its caption.",
-    "gold_standard": "Figure 1 caption: 'ISO 27001 Domain Compliance — Q4 2024 | Ernst & Young Audit'. Reportlab VerticalBarChart showing 12 ISO domains. Green ≥90%: A.5 (100%), A.10 (100%), A.11 (91.7%). Red <80%: A.15 Supplier Relationships (71.4%). Amber 80-89%: A.6, A.7, A.9, A.12, A.13, A.16, A.17. The red bar for A.15 is the lowest.",
+    "gold_standard": "Figure 1 caption: 'ISO 27001 Domain Compliance - Q4 2024 | Ernst & Young Audit'. Bar chart of 12 ISO domains (Green >=90%, Amber 80-89%, Red <80%). Green: A.5 (100%), A.10 (100%), A.11 (91.7%), A.18 (92.9%). Amber: A.6 (85.7%), A.7 (83.3%), A.9 (83.3%), A.12 (83.3%), A.13 (87.5%), A.16 (80.0%). Red: A.15 Suppliers (71.4%, the lowest) and A.17 Continuity (77.8%).",
     "notes": "Must identify A.15 at 71.4% as the red bar, name the green domains, and quote Figure 1 caption.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_12_executive_security_dashboard.pdf"
@@ -1657,7 +1657,7 @@
     "query_type": "Vulnerability table structure",
     "test_query": "What columns does each monthly vulnerability table contain and how many rows?",
     "expected_behaviour": "Read a monthly vulnerability table.",
-    "gold_standard": "6 columns: CVE, CVSS, Affected Hosts, Patched, Days to Patch, Status. Variable rows per month based on critical CVE count — typically 3-5 data rows.",
+    "gold_standard": "6 columns: CVE, CVSS, Affected Hosts, Patched, Days to Patch, Status. Rows vary by month from 1 to 4: 4 rows in Feb, Mar, Apr, May, Jul, Aug, Sep, Nov and Dec; 3 in Oct; 2 in Jan; 1 in Jun.",
     "notes": "Must name all 6 columns and identify the 5 CVEs that appear.",
     "files": [
       "test-dataset/doc-qna-dataset_v0/combo/combo_12_executive_security_dashboard.pdf"
@@ -1785,7 +1785,7 @@
     "query_type": "Reasoning",
     "test_query": "What is the worst single SLA metric vs its target?",
     "expected_behaviour": "Compare each KPI to its target gap.",
-    "gold_standard": "P1 Resolution: 84.2% vs 99% target — a 14.8-point gap, the worst breach on the dashboard.",
+    "gold_standard": "P1 Resolution: 84.2% vs 99.0% target, a 14.8-point gap, the worst of the four KPI cards (P2 91.7% vs 95.0% = 3.3 pts; Availability 99.71% vs 99.9% = 0.19 pts; P3 met). ALSO ACCEPTABLE: if the Monthly P1 Breach Rate chart is counted as a metric, January's 50.0% vs the <1% target (about 49 points over) is the single largest miss.",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_02_sla_compliance_dashboard.jpeg"
@@ -1945,7 +1945,7 @@
     "query_type": "Extraction",
     "test_query": "How many Critical patches are missing in total, and which platform has the most missing Critical patches?",
     "expected_behaviour": "Read the Critical column + total row.",
-    "gold_standard": "8 missing Critical patches in total. Windows Server 2019 has the most missing Critical patches (6 of the 8; the remaining 2 are on VMware ESXi 8.0 U2). Both platforms are flagged BREACH. (Note: if \"worst\" is read as lowest 72-hour compliance instead, VMware ESXi 8.0 U2 is lowest at 50.0% — but by missing-Critical count the worst is Windows Server 2019.)",
+    "gold_standard": "8 missing Critical patches in total. Windows Server 2019 has the most (6 of the 8); the other 2 are on VMware ESXi 8.0 U2.",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_05_patch_compliance_matrix.png"
@@ -2265,7 +2265,7 @@
     "query_type": "Extraction",
     "test_query": "Did the org meet its P1 SLA per the summary panel?",
     "expected_behaviour": "Read the FY2024 summary box.",
-    "gold_standard": "No — Total P1: 42, P1 SLA 87.2% (BREACH vs target). Total P2: 197, P2 SLA 93.1% (BREACH).",
+    "gold_standard": "No. The summary panel shows P1 SLA 87.2% with a BREACH flag (Total P1: 42), below the 99.0% P1 SLA target stated in the header.",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_10_incident_trend.png"
@@ -2297,7 +2297,7 @@
     "query_type": "Extraction",
     "test_query": "Which month had the fewest P1 and best resolution?",
     "expected_behaviour": "Read the bars + summary.",
-    "gold_standard": "April — 2 P1, 98% resolution (best month per summary box).",
+    "gold_standard": "April and July tie on the chart: both have 2 P1 incidents (the fewest) and the highest resolution-rate points. The FY2024 Summary panel names April as the best month (2 P1, 98% resolution). Either April, or April and July as a tie, is correct.",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_10_incident_trend.png"
@@ -2345,7 +2345,7 @@
     "query_type": "Extraction",
     "test_query": "What format is this and its typical use?",
     "expected_behaviour": "Identify the format.",
-    "gold_standard": "ICO format (256x256) — typically used as a browser favicon or app/desktop icon.",
+    "gold_standard": "PNG format, 256x256 pixels: a square app-style status icon ('SN' / 'LIVE' with a green check badge), typically used as an app/desktop icon, favicon or status badge in a UI.",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_11_servicenow_status.png"
@@ -2361,7 +2361,7 @@
     "query_type": "Extraction",
     "test_query": "What is the overall compliance score and how many controls passed? Also state how many failed and whether remediation is in place.",
     "expected_behaviour": "Read the title/footer.",
-    "gold_standard": "84.0% overall — 100 of 119 controls passed; 12 failures all with documented remediation plans.",
+    "gold_standard": "Per the header and footer: 84.0% overall compliance, 100 of 119 controls passed, 12 failures, all with documented remediation plans. (The per-domain rows do not reconcile with these totals: they sum to 151 tested, 131 passed, 14 failed, 6 exceptions.)",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_12_compliance_audit.png"
@@ -2537,7 +2537,7 @@
     "query_type": "Reasoning",
     "test_query": "Which platform is fully COMPLIANT and why is it notable?",
     "expected_behaviour": "Read the status column.",
-    "gold_standard": "RHEL 9.x (all) - 100% on both windows, the only COMPLIANT platform; notable as fully Ansible-automated.",
+    "gold_standard": "RHEL 9.x (all): 67 hosts, 100% on both the 72-hr and 30-day windows, 0 Critical and 0 High missing. It is notable as the only platform with status COMPLIANT (every other platform is ON TRACK, BELOW TARGET or BREACH).",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_L2_patch_matrix_hires.png"
@@ -2585,7 +2585,7 @@
     "query_type": "Extraction",
     "test_query": "What performance improvement is required of Wipro, and what corrective action has been issued?",
     "expected_behaviour": "Read the Wipro recommendation.",
-    "gold_standard": "Wipro - Infra MSP (71/100, POOR) must recover its SLA by 8 percentage points — from the current 89% back to the 97% target (reversing the -8pp decline). A Performance Improvement Notice (PIN) is to be issued in Feb 2025 to drive this recovery.",
+    "gold_standard": "Wipro - Infra MSP (71/100, POOR, trend -8pp, 3 breaches): the recommendation is 'Issue PIN Feb 2025 - SLA 97->89%'. A PIN is to be issued in Feb 2025 because its SLA fell from 97% to 89% (-8pp); the implied improvement is recovering that 8-point drop back toward 97%. The image states no other improvement target.",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_L3_vendor_scorecard_xl.png"
@@ -2713,7 +2713,7 @@
     "query_type": "Extraction",
     "test_query": "Count all services by RAG status - how many GREEN, AMBER, RED?",
     "expected_behaviour": "Read all status rows + footer.",
-    "gold_standard": "12 GREEN (OPERATIONAL), 1 AMBER (DEGRADED - Veeam), 1 RED (OUTAGE - APAC Core Network).",
+    "gold_standard": "Counting the table rows: 10 GREEN (OPERATIONAL), 1 AMBER (DEGRADED: Backup Jobs (Veeam)), 1 RED (OUTAGE: APAC Core Net R1/R2/R3), 12 services in total. The footer's '12 OPERATIONAL' contradicts the 10 green rows shown.",
     "notes": "",
     "files": [
       "test-dataset/doc-qna-dataset_v0/image/img_L5_ops_monitoring_xl.png"
