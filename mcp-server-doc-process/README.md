@@ -7,6 +7,11 @@ An MCP server that lets Claude Code (or any MCP client) do two things on a Servi
 
 Both are asynchronous: you start a job, then poll `get_result` until it is `done`.
 
+> **Just want the commands?** → **[`RUN.md`](RUN.md)** — exact, copy-paste commands for
+> doc-qna, the judge, and doc-gen, each with the real output it produced.
+> Other docs: [`TESTING.md`](TESTING.md) (the three test routes and what each covers),
+> [`deck_eval_pipeline/COMMANDS.md`](deck_eval_pipeline/COMMANDS.md) (scoring a generated deck).
+
 ## 1. Setup (once)
 
 Requires Python 3.12 and [`uv`](https://docs.astral.sh/uv/) (or plain `python3.12 -m venv`).
@@ -117,4 +122,11 @@ Everything lands in `output/` (created automatically, git-ignore it):
 - **Connection failed**: the server is not running, or something else is on that port (`lsof -ti tcp:8000`). Start it, or use another `PORT` and re-add with the new URL.
 - **`/mcp reconnect` says unavailable**: restart the session instead.
 - **`failed` with a login error**: check `.env.instance`, then run `check_session`.
+- **`failed` with `threads.create did not return a thread id ... "Internal error"`** (it worked before, now fails within a second): the server has been running for days and its OAuth token is stale. The token is fetched once at connect and never refreshed, and `check_session` still says `ok` because it only checks that the cached session exists. Fix:
+  1. Find the old server: `lsof -nP -iTCP:8000 -sTCP:LISTEN`
+  2. Stop it: `kill <pid>`; if it is still there after a few seconds, `kill -9 <pid>`
+  3. Start a fresh one: `PORT=8000 .venv/bin/python server.py`
+  4. Re-run the same request.
+
+  If you start a new server while the old one still holds the port, it fails with `address already in use` in `output/logs/server.log` and the old one keeps answering. Also check that the port matches the URL in your MCP config (`claude mcp list`).
 - **Jobs vanish after a restart**: job state is held in memory; saved results in `output/` stay.

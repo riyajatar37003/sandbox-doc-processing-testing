@@ -89,3 +89,61 @@ def process_one(client: NextWaveClient, source_path: Path, output_dir: Path, tur
         out_path.write_bytes(resp.content)
         log(f"    saved -> {out_path} ({len(resp.content)} bytes)")
     return _dump(True)
+
+
+def main() -> None:
+    """CLI: generate a document from a source file.
+
+        python docgen.py --file report.pdf --format pptx --out-dir out/
+        python docgen.py --file report.pdf --format pptx --instructions "executive audience, 8 slides"
+        python docgen.py --files a.pdf b.pdf --format pdf --out-dir out/
+    """
+    import argparse
+    import sys
+
+    here = Path(__file__).resolve().parent
+    sys.path.insert(0, str(here))
+    from dotenv import load_dotenv
+    load_dotenv(here / ".env.instance")
+
+    ap = argparse.ArgumentParser(description="Generate a PPTX / PDF / DOCX from a source document.")
+    ap.add_argument("--file", help="source document")
+    ap.add_argument("--files", nargs="+", help="several source documents")
+    ap.add_argument("--format", default="pptx", choices=["pptx", "pdf", "docx"],
+                    help="output format (default: pptx)")
+    ap.add_argument("--instructions", default="",
+                    help="extra requirements, e.g. 'executive audience, 8 slides max'")
+    ap.add_argument("--out-dir", default="output/docgen_cli", help="where to save (default: output/docgen_cli)")
+    a = ap.parse_args()
+
+    sources = [Path(f).expanduser() for f in (a.files or ([a.file] if a.file else []))]
+    if not sources:
+        ap.error("need --file or --files")
+    missing = [str(s) for s in sources if not s.is_file()]
+    if missing:
+        sys.exit(f"file not found: {missing[0]}")
+
+    import server as S  # noqa: E402 -- needs the env loaded first
+
+    turns = S._turns_for(a.format, a.instructions)
+    log(f"format={a.format} turns={[t['id'] for t in turns]}"
+        + (f" instructions={a.instructions!r}" if a.instructions else ""))
+
+    out_dir = Path(a.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    failures = 0
+    for i, src in enumerate(sources, 1):
+        log(f"[{i}/{len(sources)}] {src.name}")
+        dump = out_dir / src.stem if len(sources) > 1 else out_dir
+        ok = S._with_account(lambda c, src=src, dump=dump: process_one(
+            c, src, out_dir, turns, dump_dir=dump))
+        failures += 0 if ok else 1
+        log(f"  {'OK' if ok else 'FAILED'}")
+
+    print(f"\n{len(sources) - failures}/{len(sources)} generated -> {out_dir}")
+    print("files:", sorted(p.name for p in out_dir.iterdir()))
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()

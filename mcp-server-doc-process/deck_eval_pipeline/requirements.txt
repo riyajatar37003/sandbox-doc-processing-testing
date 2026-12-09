@@ -1,0 +1,30 @@
+# Deck eval pipeline -- pinned to the versions this pipeline was verified with.
+# Install: python3.10 -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+# structural metrics, PEI, chart/table integrity, gate (no LLM, no rendering)
+python-pptx>=1.0.2
+
+# aesthetics (operates on rendered slide images)
+numpy>=2.2
+opencv-python-headless>=4.8
+scikit-image>=0.25
+scipy>=1.15
+Pillow>=10.0
+
+# coherence + content fidelity (LLM gateway calls)
+requests>=2.31
+urllib3>=2.0
+
+# content fidelity: source PDF -> per-page text
+pymupdf>=1.26
+
+# report export (--csv-out / ppt_eval_metrics.xlsx)
+# NOTE: openpyxl is missing from the upstream EvalPPTXGeneration requirements.txt;
+# without it eval_ppt.py crashes with ModuleNotFoundError AFTER writing the metric JSONs.
+openpyxl>=3.1
+pandas>=2.0
+
+# OPTIONAL -- only for the `usability` aesthetics metric via PP-DocLayout (~1GB download).
+# Without it usability falls back to a grid-based contrast estimate (run_deck_eval.py default).
+# paddlepaddle>=3.0
+# paddleocr>=3.0

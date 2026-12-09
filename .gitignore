@@ -62,3 +62,14 @@ local-eval/doc_qna/router/checkpoints/
 
 # MCP server run output (answers, traces)
 mcp-server-doc-process/output/
+
+# Vendored PP-DocLayout weights (124MB; inference.pdiparams alone is 123MB, over
+# GitHub's 100MB per-file limit). Kept on disk so --paddleocr never re-downloads;
+# layout_detection.py falls back to paddleocr's own download when absent.
+mcp-server-doc-process/deck_eval_pipeline/models/PP-DocLayout_plus-L/
+
+# Large local-only test datasets (GBs; GitHub rejects pushes over 2 GB). Only
+# test-dataset/doc-qna-dataset_v0 and doc-qna-synthdocbench-dataset_v1 are pushed.
+mcp-server-doc-process/test-dataset/SynthDocBench/
+mcp-server-doc-process/test-dataset/SynthDocBench_scanned/
+mcp-server-doc-process/test-dataset/SynthDocBench_scanned_stacked/

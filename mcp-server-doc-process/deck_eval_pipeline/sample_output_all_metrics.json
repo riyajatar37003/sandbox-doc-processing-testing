@@ -1,0 +1,406 @@
+{
+  "deck": "21-00620-INLSR-Vol2_Report-FINAL.pptx",
+  "judge_model": "claude",
+  "structural": {
+    "success": 1.0,
+    "element_overflow": 0.0,
+    "text_overflow": 0.0,
+    "overlap": 0.0,
+    "margin": 0.0,
+    "word_count": 39.625,
+    "font_consistency": 0,
+    "color_contrast": 1.0,
+    "editability": 1.0,
+    "text_density": 0.11712800208387601,
+    "alignment": 1.0,
+    "empty_placeholder": 0.0,
+    "details": {
+      "n_slides": 8,
+      "total_elements": 16,
+      "overflow_count": 0,
+      "text_overflow_count": 0,
+      "text_box_total": 16,
+      "overlap_pairs": 0,
+      "total_pairs": 8,
+      "margin_violations": 0,
+      "margin_body_total": 7,
+      "empty_placeholder_count": 0,
+      "placeholder_total": 16,
+      "per_slide_word_counts": [
+        9,
+        41,
+        35,
+        36,
+        48,
+        47,
+        55,
+        46
+      ],
+      "distinct_fonts": [],
+      "n_fonts": 0,
+      "contrast_runs_checked": 0,
+      "contrast_runs_passing": 0,
+      "text_shape_count": 16,
+      "image_shape_count": 0,
+      "per_slide_text_density": [
+        0.02496650169314926,
+        0.1174205782755926,
+        0.10532742901797343,
+        0.11664037509768169,
+        0.1256127116436572,
+        0.12951372753321178,
+        0.1720348007293566,
+        0.14550789268038553
+      ],
+      "per_slide_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_slide_alignment": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "per_slide_empty_placeholders": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_slide_element_overflow": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_slide_text_overflow": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_slide_margin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_slide_min_edge_in": [
+        null,
+        0.596,
+        0.596,
+        0.596,
+        0.596,
+        0.596,
+        0.596,
+        0.596
+      ],
+      "per_slide_color_contrast": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "per_slide_font_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "chart_table": {
+        "n_charts": 0,
+        "n_tables": 0,
+        "undistinguished_applicable": 0,
+        "legend_applicable": 0,
+        "single_datapoint_applicable": 0,
+        "table_cells_checked": 0,
+        "tables_checked": 0,
+        "flagged_charts": [],
+        "flagged_tables": []
+      }
+    },
+    "chart_series_undistinguished": null,
+    "chart_missing_legend": null,
+    "chart_single_datapoint": null,
+    "table_cell_overflow": null,
+    "table_row_height_imbalance": null
+  },
+  "gate": {
+    "verdict": "ACCEPT",
+    "n_slides": 8,
+    "n_bad_slides": 0,
+    "bad_slides": [],
+    "reasons": [],
+    "warnings": [],
+    "per_slide": [
+      {
+        "slide": 1,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      },
+      {
+        "slide": 2,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      },
+      {
+        "slide": 3,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      },
+      {
+        "slide": 4,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      },
+      {
+        "slide": 5,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      },
+      {
+        "slide": 6,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      },
+      {
+        "slide": 7,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      },
+      {
+        "slide": 8,
+        "ok": true,
+        "issues": [],
+        "warnings": []
+      }
+    ],
+    "_rule_based": true
+  },
+  "verdict": "ACCEPT",
+  "editability_pei": {
+    "level": 3,
+    "level_name": "Structural",
+    "max_attainable_level": 5,
+    "gates": {
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "T4": false
+    },
+    "stop_reason": "Step 4 (L4 gate) failed: no <c:chart> parts found in ppt/charts/ -- nothing to grant native-data credit for",
+    "subcriteria": {
+      "text_object_editability": true,
+      "object_separability": true,
+      "grouping": true,
+      "native_chart_table_editability": false,
+      "narrative_structure": true,
+      "animation_multimedia_support": false
+    },
+    "details": {
+      "text_integrity": {
+        "total_chars": 2402,
+        "n_text_boxes": 16,
+        "n_pictures": 0
+      },
+      "vector_fidelity": {
+        "n_vector_shapes": 0,
+        "n_small_pictures": 0,
+        "n_pictures": 0
+      },
+      "structural_logic": {
+        "grouping_ok": true,
+        "master_inheritance_ok": true,
+        "n_groups": 0,
+        "max_shapes_on_a_slide": 2
+      },
+      "data_native": {
+        "reason": "no <c:chart> parts found in ppt/charts/ -- nothing to grant native-data credit for",
+        "n_charts": 0
+      }
+    }
+  },
+  "aesthetics": {
+    "harmony": {
+      "score": 49.9999997158989,
+      "raw": {
+        "mean_score": 0.999999997532022,
+        "deck_consistency": 3.2140437931140425e-09,
+        "final_score": 99.9999994317978
+      }
+    },
+    "engagement": {
+      "score": 0.6488221811230108,
+      "raw": {
+        "mean": 31.498116245840645,
+        "std": 3.3239134138900055,
+        "pacing_score": 0.645767520591223
+      }
+    },
+    "usability": {
+      "score": 15.870761678417615,
+      "raw": {
+        "mean": 0.7935380839208808,
+        "std": 0.029095579498723215,
+        "min": 0.7278391492850623,
+        "max": 0.8153551941971393,
+        "slide_min_mean": 0.6770043406652727,
+        "slide_max_mean": 0.8753666992316531
+      }
+    },
+    "visual_rhythm": {
+      "score": 150.0,
+      "entropy_component": 50.0,
+      "rmssd_component": 100.0,
+      "raw": {}
+    },
+    "whitespace": {
+      "mean": 0.0,
+      "per_slide": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "score": 0.0
+    },
+    "total_score": 216.51958357543953,
+    "released_components": {
+      "contrast": 15.870761678417615,
+      "colorfulness": 0.6488221811230108,
+      "harmony": 49.9999997158989,
+      "entropy": 50.0,
+      "rmssd": 100.0
+    },
+    "paper_reference": {
+      "harmony": {
+        "value": 49.9999997158989,
+        "paper_min": -2.15,
+        "paper_median": -1.51,
+        "paper_max": -0.35,
+        "band": "top (>= best paper system)",
+        "caveat": "paper band = per-system average over 189 docs, not a per-deck bound"
+      },
+      "engagement": {
+        "value": 0.6488221811230108,
+        "paper_min": 5.93,
+        "paper_median": 7.32,
+        "paper_max": 8.3,
+        "band": "below paper minimum (poor)",
+        "caveat": "paper band = per-system average over 189 docs, not a per-deck bound"
+      },
+      "usability": {
+        "value": 15.870761678417615,
+        "paper_min": 4.13,
+        "paper_median": 4.87,
+        "paper_max": 5.72,
+        "band": "top (>= best paper system)",
+        "caveat": "paper band = per-system average over 189 docs, not a per-deck bound"
+      },
+      "visual_rhythm": {
+        "value": 150.0,
+        "paper_min": 4.57,
+        "paper_median": 9.44,
+        "paper_max": 15.01,
+        "band": "top (>= best paper system)",
+        "caveat": "paper band = per-system average over 189 docs, not a per-deck bound"
+      },
+      "total_score": {
+        "value": 216.51958357543953,
+        "paper_min": 12.63,
+        "paper_median": 19.25,
+        "paper_max": 27.28,
+        "band": "top (>= best paper system)",
+        "caveat": "paper band = per-system average over 189 docs, not a per-deck bound"
+      }
+    },
+    "_paddleocr_used": true
+  },
+  "ve_matrix_quadrant": "Q1: The North Star",
+  "coherence": {
+    "logical_flow": 7,
+    "cognitive_rhythm": 5,
+    "raw_score": 6,
+    "score": 0.6,
+    "reasoning": "The deck follows a sensible arc: title → scope → global environment → structural priorities → digital finance shift → operational metrics → comparative table → executive implications, and the closing slide explicitly ties back to earlier themes (transparency, digital assets, TBML, capacity building). However, the transition from Slide 5 (digital finance) to Slide 6 (a grab-bag of unrelated metrics) to Slide 7 (table summary) feels like appended evidence rather than a built argument, and Slide 7's long jurisdiction list sits awkwardly before the synthesis. On rhythm, the title slide and scope slide provide a low-density on-ramp, but Slides 3–7 run at a fairly constant medium-high density of bullets, with Slides 6 and 7 stacking numbers and long lists back-to-back without a recovery beat before the final implications slide. The variation that exists (light open, denser middle, synthesizing close) reads as a natural artifact of the content rather than deliberate pacing, so it earns a 'weak pulse' rating.",
+    "mode": "text"
+  },
+  "content_fidelity": {
+    "source_file": "source_package.json",
+    "generated_pptx": "/var/folders/tv/4c3sp39140q5_f6gc45jyrj80000gp/T/tmpg1d_4s87/content_eval/slide_text.json",
+    "total_questions": 10,
+    "correct": 2,
+    "not_in_slides": 8,
+    "wrong": 0,
+    "accuracy": 0.2,
+    "by_type": {
+      "concept": {
+        "total": 5,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "data": {
+        "total": 5,
+        "correct": 2,
+        "accuracy": 0.4
+      }
+    },
+    "by_modality": {
+      "text": {
+        "total": 10,
+        "correct": 2,
+        "accuracy": 0.2
+      }
+    },
+    "_accuracy_means": "fraction of source facts recoverable from the slides alone; 'not_in_slides' = fact absent from the deck, 'wrong' = present but misread",
+    "_modalities_measured": [
+      "text"
+    ]
+  }
+}
